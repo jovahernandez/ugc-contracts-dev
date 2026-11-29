@@ -3,7 +3,7 @@
   "declarationId": "e96adcb2-a3ce-4321-8aa7-82e1219c63db",
   "token": "786b040d-b95e-4e60-a45d-65d7d168dfab",
   "createdAt": "2026-11-29T22:15:34.957Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "AZUL MONYERICK CABELLO RÉGULES",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "AZUL MONYERICK CABELLO RÉGULES",
     "email": "bocamiagdl@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "08fae0f6170ae389674d913fa0c21cc82a19cea954f1908e136300048d885264",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-11-29T22:23:31.530Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/CARA0201067H7",
+  "signatureMetadata": {
+    "ip": "189.163.101.127",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-11-29T22:23:37.183Z",
+    "signedAtLocal": "2026-11-29T16:23:37.183Z"
+  },
+  "documentHash": "99202c262ec30d04ac81305293531c663a79151ef1c525f6b0cb307fc765bd4c",
   "auditTrail": [
     {
       "eventId": "be6ee7b2-abbf-4b42-a88e-368d7b1bb7ba",
@@ -66,6 +74,64 @@
         "representante": "AZUL MONYERICK CABELLO RÉGULES"
       },
       "eventHash": "dd83a1c839eba14ebe900f9dae430e1355a50ba0656383cec134e3a434392467"
+    },
+    {
+      "eventId": "9d89e2b0-9c7e-476a-87b8-8e8198ecf008",
+      "uid": "CARA0201067H7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-29T22:15:52.633Z",
+      "timestampLocal": "2026-11-29T22:15:52.633Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.163.101.127",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8,fr;q=0.7,pt;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=CARA0201067H7&nombre_proveedor_razon_social=AZUL+MONYERICK+CABELLO+R%C3%89GULES&nombre_representante_legal=AZUL+MONYERICK+CABELLO+R%C3%89GULES&email=bocamiagdl%40gmail.com",
+      "previousEventHash": "dd83a1c839eba14ebe900f9dae430e1355a50ba0656383cec134e3a434392467",
+      "documentHash": "08fae0f6170ae389674d913fa0c21cc82a19cea954f1908e136300048d885264",
+      "eventHash": "e77d508f5194a3044cdab470eeb5910c5fc4373936e2398e32150173a8a5bb49"
+    },
+    {
+      "eventId": "c7db7ffe-98ca-4df9-b129-81938cd4faa7",
+      "uid": "CARA0201067H7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-29T22:21:03.516Z",
+      "timestampLocal": "2026-11-29T22:21:03.516Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.163.101.127",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8,fr;q=0.7,pt;q=0.6",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "e77d508f5194a3044cdab470eeb5910c5fc4373936e2398e32150173a8a5bb49",
+      "documentHash": "08fae0f6170ae389674d913fa0c21cc82a19cea954f1908e136300048d885264",
+      "eventHash": "fc9955a44e1fddf3ffab1f53311f98557522a61978069ebd6a25ba8f04331c6f"
+    },
+    {
+      "eventId": "27a986c4-bb14-4b6d-9abd-e211808f226c",
+      "uid": "CARA0201067H7",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-11-29T22:23:37.184Z",
+      "timestampLocal": "2026-11-29T16:23:37.184Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.163.101.127",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8,fr;q=0.7,pt;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/786b040d-b95e-4e60-a45d-65d7d168dfab",
+      "previousEventHash": "fc9955a44e1fddf3ffab1f53311f98557522a61978069ebd6a25ba8f04331c6f",
+      "documentHash": "99202c262ec30d04ac81305293531c663a79151ef1c525f6b0cb307fc765bd4c",
+      "signatureHash": "aef0ae76f8b05148f2f9ac33cf6114c59b07853b37a92b7553046c8b2d254842",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-11-29T16:23:31.530Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "441432f5857b187b6f6bd2fb7087e61cbf51085fae11d985c6789a225a6124b4"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-11-29T22:23:37.497Z"
+  }
 }
