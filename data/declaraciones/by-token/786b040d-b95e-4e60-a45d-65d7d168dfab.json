@@ -3,8 +3,18 @@
   "declarationId": "e96adcb2-a3ce-4321-8aa7-82e1219c63db",
   "token": "786b040d-b95e-4e60-a45d-65d7d168dfab",
   "createdAt": "2026-11-29T22:15:34.957Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "AZUL MONYERICK CABELLO RÉGULES",
+    "nombre_representante_legal": "AZUL MONYERICK CABELLO RÉGULES",
+    "email": "bocamiagdl@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "AZUL MONYERICK CABELLO RÉGULES",
+    "nombre_representante_legal": "AZUL MONYERICK CABELLO RÉGULES",
+    "email": "bocamiagdl@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "AZUL MONYERICK CABELLO RÉGULES",
     "nombre_representante_legal": "AZUL MONYERICK CABELLO RÉGULES",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "08fae0f6170ae389674d913fa0c21cc82a19cea954f1908e136300048d885264",
+  "auditTrail": [
+    {
+      "eventId": "be6ee7b2-abbf-4b42-a88e-368d7b1bb7ba",
+      "uid": "CARA0201067H7",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-11-29T22:15:49.594Z",
+      "timestampLocal": "2026-11-29T22:15:49.594Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.163.101.127",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8,fr;q=0.7,pt;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=CARA0201067H7&nombre_proveedor_razon_social=AZUL+MONYERICK+CABELLO+R%C3%89GULES&nombre_representante_legal=AZUL+MONYERICK+CABELLO+R%C3%89GULES&email=bocamiagdl%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "08fae0f6170ae389674d913fa0c21cc82a19cea954f1908e136300048d885264",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "e21d8015b051096c0be8599df5aeb7ae82566122867c87cc6b22c9f1fbb6545c"
+    },
+    {
+      "eventId": "b041827e-894f-4aa2-acde-de7021cc1217",
+      "uid": "CARA0201067H7",
+      "eventType": "document_created",
+      "timestampUtc": "2026-11-29T22:15:49.594Z",
+      "timestampLocal": "2026-11-29T22:15:49.594Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.163.101.127",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8,fr;q=0.7,pt;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=CARA0201067H7&nombre_proveedor_razon_social=AZUL+MONYERICK+CABELLO+R%C3%89GULES&nombre_representante_legal=AZUL+MONYERICK+CABELLO+R%C3%89GULES&email=bocamiagdl%40gmail.com",
+      "previousEventHash": "e21d8015b051096c0be8599df5aeb7ae82566122867c87cc6b22c9f1fbb6545c",
+      "documentHash": "08fae0f6170ae389674d913fa0c21cc82a19cea954f1908e136300048d885264",
+      "metadata": {
+        "proveedor": "AZUL MONYERICK CABELLO RÉGULES",
+        "representante": "AZUL MONYERICK CABELLO RÉGULES"
+      },
+      "eventHash": "dd83a1c839eba14ebe900f9dae430e1355a50ba0656383cec134e3a434392467"
+    }
+  ]
 }
