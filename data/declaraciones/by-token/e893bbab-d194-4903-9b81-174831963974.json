@@ -3,8 +3,18 @@
   "declarationId": "b14eb82f-cdc5-4d14-926a-315ed55cb525",
   "token": "e893bbab-d194-4903-9b81-174831963974",
   "createdAt": "2026-11-30T21:06:28.951Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Lili Andrea Montes De Oca Meza",
+    "nombre_representante_legal": "Lili Andrea Montes De Oca Meza",
+    "email": "lilimontesdeocam@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Lili Andrea Montes De Oca Meza",
+    "nombre_representante_legal": "Lili Andrea Montes De Oca Meza",
+    "email": "lilimontesdeocam@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Lili Andrea Montes De Oca Meza",
     "nombre_representante_legal": "Lili Andrea Montes De Oca Meza",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "a85870fc2d6e7ee812538defe9d6800ec4a8f939be25d78150cd26fbcaa62f2e",
+  "auditTrail": [
+    {
+      "eventId": "299d1946-b8af-4a86-9efa-b7050c14d3b8",
+      "uid": "MOML9401202H3",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-11-30T21:06:36.321Z",
+      "timestampLocal": "2026-11-30T21:06:36.321Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.110.96",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=MOML9401202H3&nombre_proveedor_razon_social=Lili+Andrea+Montes+De+Oca+Meza&nombre_representante_legal=Lili+Andrea+Montes+De+Oca+Meza&email=lilimontesdeocam%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "a85870fc2d6e7ee812538defe9d6800ec4a8f939be25d78150cd26fbcaa62f2e",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "b4ca467863b41effe57f3e7f4bf8adfcebedbdf9f30b461da4c86e0da9236d42"
+    },
+    {
+      "eventId": "d08fc081-8523-48b8-8795-c4e6ed1d7cbb",
+      "uid": "MOML9401202H3",
+      "eventType": "document_created",
+      "timestampUtc": "2026-11-30T21:06:36.321Z",
+      "timestampLocal": "2026-11-30T21:06:36.321Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.110.96",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=MOML9401202H3&nombre_proveedor_razon_social=Lili+Andrea+Montes+De+Oca+Meza&nombre_representante_legal=Lili+Andrea+Montes+De+Oca+Meza&email=lilimontesdeocam%40gmail.com",
+      "previousEventHash": "b4ca467863b41effe57f3e7f4bf8adfcebedbdf9f30b461da4c86e0da9236d42",
+      "documentHash": "a85870fc2d6e7ee812538defe9d6800ec4a8f939be25d78150cd26fbcaa62f2e",
+      "metadata": {
+        "proveedor": "Lili Andrea Montes De Oca Meza",
+        "representante": "Lili Andrea Montes De Oca Meza"
+      },
+      "eventHash": "e6bb80509012611a2fd8c075761c8abc2d890b4975f0bbe65a42ec0ca0e7f935"
+    }
+  ]
 }
