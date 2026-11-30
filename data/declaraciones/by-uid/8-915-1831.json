@@ -3,7 +3,7 @@
   "declarationId": "353ea8ee-d7ba-4952-a4fc-441f9de854e2",
   "token": "fbf71b74-e442-4099-a000-3c680ef8e32d",
   "createdAt": "2026-11-30T19:01:25.951Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Brithany Ryce",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Brithany Ryce",
     "email": "ryce.brithany@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "16d9cac0274206d1b48729848c9c1ddb27ab7fbefa45606a04edea8b8bf51044",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-11-30T19:03:02.216Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/8-915-1831",
+  "signatureMetadata": {
+    "ip": "190.33.3.59",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-11-30T19:03:08.060Z",
+    "signedAtLocal": "2026-11-30T14:03:08.060Z"
+  },
+  "documentHash": "05bd0ecb663c1b43dcf4109eb6c516b8326ab6a2f5a12d90eab7d0a85c4e3f0b",
   "auditTrail": [
     {
       "eventId": "dbee776d-3587-4187-b244-d5795946f87d",
@@ -66,6 +74,49 @@
         "representante": "Brithany Ryce"
       },
       "eventHash": "16728de9761d4213fd350c81fb66954c943952fbe1524f81edde9b6f58f0fe0d"
+    },
+    {
+      "eventId": "bce6d197-4d8a-40cd-a67f-4aeabdc343ae",
+      "uid": "8-915-1831",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-30T19:01:39.113Z",
+      "timestampLocal": "2026-11-30T19:01:39.113Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.33.3.59",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=8-915-1831&nombre_proveedor_razon_social=Brithany+Ryce&nombre_representante_legal=Brithany+Ryce&email=ryce.brithany%40gmail.com",
+      "previousEventHash": "16728de9761d4213fd350c81fb66954c943952fbe1524f81edde9b6f58f0fe0d",
+      "documentHash": "16d9cac0274206d1b48729848c9c1ddb27ab7fbefa45606a04edea8b8bf51044",
+      "eventHash": "99d36ee059a4793c458e9dddce986106c35071bc846c43289dcc0bc8bf3d0d41"
+    },
+    {
+      "eventId": "17126516-49a4-4dca-a798-2fd74df7492e",
+      "uid": "8-915-1831",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-11-30T19:03:08.060Z",
+      "timestampLocal": "2026-11-30T14:03:08.060Z",
+      "timezone": "UTC-5",
+      "ipAddress": "190.33.3.59",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/fbf71b74-e442-4099-a000-3c680ef8e32d",
+      "previousEventHash": "99d36ee059a4793c458e9dddce986106c35071bc846c43289dcc0bc8bf3d0d41",
+      "documentHash": "05bd0ecb663c1b43dcf4109eb6c516b8326ab6a2f5a12d90eab7d0a85c4e3f0b",
+      "signatureHash": "3b82114f02e649d9b0b5cef5f452a3e12955517390b070bc173c779f9507a5c6",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-11-30T14:03:02.216Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "21578cdcb571415de09afab0e3b2512736c11c122c663e696e2f2d844d3c6c46"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-11-30T19:03:08.268Z"
+  }
 }
