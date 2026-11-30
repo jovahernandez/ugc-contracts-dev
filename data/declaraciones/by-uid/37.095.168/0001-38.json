@@ -3,7 +3,7 @@
   "declarationId": "dfdbe4e2-8f4b-4ec9-8056-1b0d332ca5b8",
   "token": "50266766-d9ce-4cd9-98b7-5a0ca05f777d",
   "createdAt": "2026-11-30T18:19:17.211Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "ELISAMA SANTOS CONCEIÃO NEGÓCIOS DIGITAIS LTDA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "ELISAMA SANTOS CONCEIÇÃO",
     "email": "cad.elisama@collaborativos.com.br"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "ead947e77d757b7e74c5735960e1463b4a0e848561ae36d102586f6123000fb0",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-11-30T18:20:13.603Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/37.095.168%2F0001-38",
+  "signatureMetadata": {
+    "ip": "191.15.75.72",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-11-30T18:20:19.302Z",
+    "signedAtLocal": "2026-11-30T15:20:19.302Z"
+  },
+  "documentHash": "0393588f2535e33b89a8feede9c3cc883833699dc79c1d888e22c13962447512",
   "auditTrail": [
     {
       "eventId": "773a0990-aff7-4d71-9d6e-dcb5c98e5cb9",
@@ -118,6 +126,49 @@
         "representante": "ELISAMA SANTOS CONCEIÇÃO"
       },
       "eventHash": "353decc47ec8d15e0c399128fb6c48741ca957a90a87fd6857109ba3e1a163eb"
+    },
+    {
+      "eventId": "8f104c36-5728-4cce-ab6b-ee096ce34221",
+      "uid": "37.095.168/0001-38",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-30T18:19:30.607Z",
+      "timestampLocal": "2026-11-30T18:19:30.607Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.15.75.72",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=37.095.168%2F0001-38&nombre_proveedor_razon_social=ELISAMA+SANTOS+CONCEI%C3%83O+NEG%C3%93CIOS+DIGITAIS+LTDA&nombre_representante_legal=ELISAMA+SANTOS+CONCEI%C3%87%C3%83O&email=cad.elisama%40collaborativos.com.br",
+      "previousEventHash": "353decc47ec8d15e0c399128fb6c48741ca957a90a87fd6857109ba3e1a163eb",
+      "documentHash": "ead947e77d757b7e74c5735960e1463b4a0e848561ae36d102586f6123000fb0",
+      "eventHash": "8a08c08411c2614e7d4498e91bfa34367844133c0351349d8ea7eefa801b8eb7"
+    },
+    {
+      "eventId": "4b671508-2db1-43be-8e4d-9c3c6654865b",
+      "uid": "37.095.168/0001-38",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-11-30T18:20:19.303Z",
+      "timestampLocal": "2026-11-30T15:20:19.303Z",
+      "timezone": "UTC-3",
+      "ipAddress": "191.15.75.72",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/50266766-d9ce-4cd9-98b7-5a0ca05f777d",
+      "previousEventHash": "8a08c08411c2614e7d4498e91bfa34367844133c0351349d8ea7eefa801b8eb7",
+      "documentHash": "0393588f2535e33b89a8feede9c3cc883833699dc79c1d888e22c13962447512",
+      "signatureHash": "ba87dca4284b834b7e261926910189f43aca584b1e5afce0e79831d49be07378",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-11-30T15:20:13.603Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "c7500cb88f1af1d92e12f326b029ecf52d9335af6602382406f6502746335cd8"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-11-30T18:20:19.827Z"
+  }
 }
