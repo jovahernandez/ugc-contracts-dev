@@ -3,7 +3,7 @@
   "declarationId": "59ed2a09-77aa-4126-b5ef-73ff11f33953",
   "token": "ca5643ad-ebd0-4357-97cc-7825727aa27e",
   "createdAt": "2026-11-30T16:10:27.681Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "María Fernanda Espinosa de los Monteros Jáuregui",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "María Fernanda Espinosa de los Monteros Jáuregui",
     "email": "meif.espinosa@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "dbec98b20d89565858cd458846c50bbb7dd35f9dcf24f8627f9a5ea78be3ac4f",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-11-30T16:12:04.799Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/EIJF960522PQ1",
+  "signatureMetadata": {
+    "ip": "200.68.159.130",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-11-30T16:12:08.435Z",
+    "signedAtLocal": "2026-11-30T10:12:08.435Z"
+  },
+  "documentHash": "98bd5e909a3c1a45fba113e7bdc0d480f0e6e6d8b885f2d2ee00962d29b03546",
   "auditTrail": [
     {
       "eventId": "751031ef-73ce-4451-b1f2-0b5fb4ea1354",
@@ -103,6 +111,86 @@
         "representante": "María Fernanda Espinosa de los Monteros Jáuregui"
       },
       "eventHash": "43d832e311cf2c048a03866c65810f7dd19e494549a4ace229c9bb545f064c0f"
+    },
+    {
+      "eventId": "5d4bfbbf-0c05-49e4-a636-a5e0b7a6cff2",
+      "uid": "EIJF960522PQ1",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-11-30T16:10:46.349Z",
+      "timestampLocal": "2026-11-30T16:10:46.349Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.68.159.130",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "43d832e311cf2c048a03866c65810f7dd19e494549a4ace229c9bb545f064c0f",
+      "documentHash": "eca032f1ccc0fdd767806ebc1f60dbe149813e725b28cb5e03d42da7d1a832f4",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "7d3630cf327adbf2288be71462c1e0da59ee60aa6cb63a1e72ad4fda6e4119bb"
+    },
+    {
+      "eventId": "448efe8d-c69f-4c8d-836f-5cdea533a2e3",
+      "uid": "EIJF960522PQ1",
+      "eventType": "document_created",
+      "timestampUtc": "2026-11-30T16:10:46.349Z",
+      "timestampLocal": "2026-11-30T16:10:46.349Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.68.159.130",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "7d3630cf327adbf2288be71462c1e0da59ee60aa6cb63a1e72ad4fda6e4119bb",
+      "documentHash": "eca032f1ccc0fdd767806ebc1f60dbe149813e725b28cb5e03d42da7d1a832f4",
+      "metadata": {
+        "proveedor": "María Fernanda Espinosa de los Monteros Jáuregui",
+        "representante": "María Fernanda Espinosa de los Monteros Jáuregui"
+      },
+      "eventHash": "ba759b2e64cdd724d75e873fa437fd7487195e1a8f2f74cdb9f1e734faa5ada5"
+    },
+    {
+      "eventId": "a24a299f-5a23-413b-9f5f-a1f16fbd3460",
+      "uid": "EIJF960522PQ1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-30T16:10:50.162Z",
+      "timestampLocal": "2026-11-30T16:10:50.162Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.68.159.130",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "ba759b2e64cdd724d75e873fa437fd7487195e1a8f2f74cdb9f1e734faa5ada5",
+      "documentHash": "eca032f1ccc0fdd767806ebc1f60dbe149813e725b28cb5e03d42da7d1a832f4",
+      "eventHash": "acfbbe9d47385ba33e5f9f2ab08b566f3eceeab457f2ef214e3e8b99e6c04d3e"
+    },
+    {
+      "eventId": "21e91594-eada-44e6-9bc3-e276e7396335",
+      "uid": "EIJF960522PQ1",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-11-30T16:12:08.435Z",
+      "timestampLocal": "2026-11-30T10:12:08.435Z",
+      "timezone": "UTC-6",
+      "ipAddress": "200.68.159.130",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "acfbbe9d47385ba33e5f9f2ab08b566f3eceeab457f2ef214e3e8b99e6c04d3e",
+      "documentHash": "98bd5e909a3c1a45fba113e7bdc0d480f0e6e6d8b885f2d2ee00962d29b03546",
+      "signatureHash": "3d7c0934393b74023de6ce2e32d3b2fb90beff2a3233dbc8704641cb2b56ef17",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-11-30T10:12:04.799Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "a476f7ea910cf5e5ff0caad0c5b3b3ce12659e25f9af05db3405e6d5cc3c1905"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 8,
+    "verifiedAt": "2026-11-30T16:12:08.702Z"
+  }
 }
