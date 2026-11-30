@@ -3,8 +3,18 @@
   "declarationId": "597d9b96-2a58-45d9-b121-9bfdb1945f2b",
   "token": "c37348f9-cc61-4641-9e46-926bcf93a066",
   "createdAt": "2026-11-30T16:53:45.587Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "SUSANA MARISOL HERNANDEZ MAGDALENO",
+    "nombre_representante_legal": "JIMENA ARCE",
+    "email": "smarisolhm@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "SUSANA MARISOL HERNANDEZ MAGDALENO",
+    "nombre_representante_legal": "JIMENA ARCE",
+    "email": "smarisolhm@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "SUSANA MARISOL HERNANDEZ MAGDALENO",
     "nombre_representante_legal": "JIMENA ARCE",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "cc2580defc115a07084767b7e13cea57cc0eb5032f4639988167f4825a55237b",
+  "auditTrail": [
+    {
+      "eventId": "419ecf31-d187-43f2-8768-3420862b0bec",
+      "uid": "HEMS8910287E3",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-11-30T16:53:59.142Z",
+      "timestampLocal": "2026-11-30T16:53:59.142Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.175.216.91",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "cc2580defc115a07084767b7e13cea57cc0eb5032f4639988167f4825a55237b",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "51b1bbb724f0bed473643302e384e0a024bde702b871fc50b0431c701229dcae"
+    },
+    {
+      "eventId": "3b53044f-8860-42e0-9a4c-5697fa5dbfc4",
+      "uid": "HEMS8910287E3",
+      "eventType": "document_created",
+      "timestampUtc": "2026-11-30T16:53:59.142Z",
+      "timestampLocal": "2026-11-30T16:53:59.142Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.175.216.91",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "51b1bbb724f0bed473643302e384e0a024bde702b871fc50b0431c701229dcae",
+      "documentHash": "cc2580defc115a07084767b7e13cea57cc0eb5032f4639988167f4825a55237b",
+      "metadata": {
+        "proveedor": "SUSANA MARISOL HERNANDEZ MAGDALENO",
+        "representante": "JIMENA ARCE"
+      },
+      "eventHash": "0564b378634cd4ef0bcc2cc5099aacfd925c7468443fbacd2e6892b95339e7b0"
+    }
+  ]
 }
