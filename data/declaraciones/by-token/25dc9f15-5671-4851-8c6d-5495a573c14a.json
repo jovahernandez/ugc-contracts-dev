@@ -3,7 +3,7 @@
   "declarationId": "9c00cffe-8854-416e-8fcd-8484c7cc3fe5",
   "token": "25dc9f15-5671-4851-8c6d-5495a573c14a",
   "createdAt": "2026-11-26T17:27:40.257Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "FULLFRAME S DE RL DE CV",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Miguel Ángel Urzúa Aréchiga",
     "email": "mariel@fullframe.mx"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "6bed3c9579cc2539190f67a13d32819a4a0add1060825d112c339bfadc7499b2",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-11-30T17:08:21.700Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/FUL160727HF0",
+  "signatureMetadata": {
+    "ip": "201.103.116.132",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-11-30T17:08:25.063Z",
+    "signedAtLocal": "2026-11-30T11:08:25.063Z"
+  },
+  "documentHash": "5eff55a0f114189f568dbe654b3fdc4726e12ff1c84b7d6bf58befb13119e9e3",
   "auditTrail": [
     {
       "eventId": "8ce53d97-e8f0-40e4-8edd-121a08edd245",
@@ -66,6 +74,79 @@
         "representante": "Miguel Ángel Urzúa Aréchiga"
       },
       "eventHash": "b7058d9f43310feaa08861459273631705f19b731eacc410db107edf4dccc43d"
+    },
+    {
+      "eventId": "1ea9b368-cbe9-4ea9-8fdf-7f07e9759a6f",
+      "uid": "FUL160727HF0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-26T17:27:54.858Z",
+      "timestampLocal": "2026-11-26T17:27:54.858Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.103.116.132",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=FUL160727HF0&nombre_proveedor_razon_social=FULLFRAME+S+DE+RL+DE+CV&nombre_representante_legal=Miguel+%C3%81ngel+Urz%C3%BAa+Ar%C3%A9chiga&email=mariel%40fullframe.mx",
+      "previousEventHash": "b7058d9f43310feaa08861459273631705f19b731eacc410db107edf4dccc43d",
+      "documentHash": "6bed3c9579cc2539190f67a13d32819a4a0add1060825d112c339bfadc7499b2",
+      "eventHash": "2c1b32bedb8a6f33fabfc46aff76fc24512b6e7565b28be18bc8875dd5999a53"
+    },
+    {
+      "eventId": "d97da91e-e005-4683-8a25-e182ea59609c",
+      "uid": "FUL160727HF0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-30T17:02:53.932Z",
+      "timestampLocal": "2026-11-30T17:02:53.932Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.103.116.132",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "2c1b32bedb8a6f33fabfc46aff76fc24512b6e7565b28be18bc8875dd5999a53",
+      "documentHash": "6bed3c9579cc2539190f67a13d32819a4a0add1060825d112c339bfadc7499b2",
+      "eventHash": "8c526db35a09742cb9e9db87d23cb3393dd928c9d23f7aa32e4a1ad8fb6426c7"
+    },
+    {
+      "eventId": "2d38cc4b-1e36-41de-b177-855e7d89d77a",
+      "uid": "FUL160727HF0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-11-30T17:07:57.198Z",
+      "timestampLocal": "2026-11-30T17:07:57.198Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.103.116.132",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es-MX;q=0.8,es;q=0.7",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "8c526db35a09742cb9e9db87d23cb3393dd928c9d23f7aa32e4a1ad8fb6426c7",
+      "documentHash": "6bed3c9579cc2539190f67a13d32819a4a0add1060825d112c339bfadc7499b2",
+      "eventHash": "3cfa9f97e7e9f646ed4e82157ef3ab1ea4397872b716725743fb18455541b20f"
+    },
+    {
+      "eventId": "52be904c-8a6e-4675-a411-42f48b8bfade",
+      "uid": "FUL160727HF0",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-11-30T17:08:25.063Z",
+      "timestampLocal": "2026-11-30T11:08:25.063Z",
+      "timezone": "UTC-6",
+      "ipAddress": "201.103.116.132",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es-MX;q=0.8,es;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/25dc9f15-5671-4851-8c6d-5495a573c14a",
+      "previousEventHash": "3cfa9f97e7e9f646ed4e82157ef3ab1ea4397872b716725743fb18455541b20f",
+      "documentHash": "5eff55a0f114189f568dbe654b3fdc4726e12ff1c84b7d6bf58befb13119e9e3",
+      "signatureHash": "fa0b8411f5962eacb0dadef411705f902ae246ed18eebd586cea407deb447219",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-11-30T11:08:21.700Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "82dbc8676330f740d9747f3789e8a1a332d2ba267eaa600005cefa8236b4fa91"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-11-30T17:08:25.698Z"
+  }
 }
