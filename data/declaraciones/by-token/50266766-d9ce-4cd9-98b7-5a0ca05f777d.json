@@ -3,8 +3,18 @@
   "declarationId": "dfdbe4e2-8f4b-4ec9-8056-1b0d332ca5b8",
   "token": "50266766-d9ce-4cd9-98b7-5a0ca05f777d",
   "createdAt": "2026-11-30T18:19:17.211Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "ELISAMA SANTOS CONCEIÃO NEGÓCIOS DIGITAIS LTDA",
+    "nombre_representante_legal": "ELISAMA SANTOS CONCEIÇÃO",
+    "email": "cad.elisama@collaborativos.com.br"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "ELISAMA SANTOS CONCEIÃO NEGÓCIOS DIGITAIS LTDA",
+    "nombre_representante_legal": "ELISAMA SANTOS CONCEIÇÃO",
+    "email": "cad.elisama@collaborativos.com.br"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "ELISAMA SANTOS CONCEIÃO NEGÓCIOS DIGITAIS LTDA",
     "nombre_representante_legal": "ELISAMA SANTOS CONCEIÇÃO",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "c2cd90c44cf71bae944b112e251f37a41bf90c198d12e198004e022a33d03cbd",
+  "auditTrail": [
+    {
+      "eventId": "773a0990-aff7-4d71-9d6e-dcb5c98e5cb9",
+      "uid": "37.095.168/0001-38",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-11-30T18:19:23.876Z",
+      "timestampLocal": "2026-11-30T18:19:23.876Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.15.75.72",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=37.095.168%2F0001-38&nombre_proveedor_razon_social=ELISAMA+SANTOS+CONCEI%C3%83O+NEG%C3%93CIOS+DIGITAIS+LTDA&nombre_representante_legal=ELISAMA+SANTOS+CONCEI%C3%87%C3%83O&email=cad.elisama%40collaborativos.com.br",
+      "previousEventHash": null,
+      "documentHash": "c2cd90c44cf71bae944b112e251f37a41bf90c198d12e198004e022a33d03cbd",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "a8cd7f2670921e99dd0fd1bce155396935b35babad948f274ea8b57f0641b92a"
+    },
+    {
+      "eventId": "04df7c36-591e-4cfb-93f9-cd26e5613ddb",
+      "uid": "37.095.168/0001-38",
+      "eventType": "document_created",
+      "timestampUtc": "2026-11-30T18:19:23.876Z",
+      "timestampLocal": "2026-11-30T18:19:23.876Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.15.75.72",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=37.095.168%2F0001-38&nombre_proveedor_razon_social=ELISAMA+SANTOS+CONCEI%C3%83O+NEG%C3%93CIOS+DIGITAIS+LTDA&nombre_representante_legal=ELISAMA+SANTOS+CONCEI%C3%87%C3%83O&email=cad.elisama%40collaborativos.com.br",
+      "previousEventHash": "a8cd7f2670921e99dd0fd1bce155396935b35babad948f274ea8b57f0641b92a",
+      "documentHash": "c2cd90c44cf71bae944b112e251f37a41bf90c198d12e198004e022a33d03cbd",
+      "metadata": {
+        "proveedor": "ELISAMA SANTOS CONCEIÃO NEGÓCIOS DIGITAIS LTDA",
+        "representante": "ELISAMA SANTOS CONCEIÇÃO"
+      },
+      "eventHash": "50b845daade3bc35b82a85ea137bf408eb357f0115f0ed432a64033ea8cbced3"
+    }
+  ]
 }
