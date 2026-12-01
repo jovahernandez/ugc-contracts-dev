@@ -3,7 +3,7 @@
   "declarationId": "9e45c614-f943-4e5c-b977-954064ff2c67",
   "token": "d93e3d61-5d75-4efe-a02d-76169ac9171b",
   "createdAt": "2026-12-01T20:10:41.191Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "TL AGENCIA DE PUBLICIDADE LTDA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Tatiana Silva Lobo",
     "email": "atendimento@tlagencia.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "5e9d54abaeacadcebad7b7e876ae4593f3db75b448ea479400e1a7b217285057",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-01T20:11:37.131Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/40.213.182%2F0001-01",
+  "signatureMetadata": {
+    "ip": "191.205.200.159",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-01T20:11:42.617Z",
+    "signedAtLocal": "2026-12-01T17:11:42.617Z"
+  },
+  "documentHash": "35554b571f5c1e31c6cce3fab12f28b6bd1646ec27a2e1ace8d0460ffadb244b",
   "auditTrail": [
     {
       "eventId": "3aec8806-880c-412c-92a2-0781191ff593",
@@ -140,6 +148,49 @@
         "representante": "Tatiana Silva Lobo"
       },
       "eventHash": "013bce4b7035fad347f363023051e752fdadcf5426e293990f16cea60f0a5f39"
+    },
+    {
+      "eventId": "05b41321-6b87-4855-8db7-703912f0c35a",
+      "uid": "40.213.182/0001-01",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-01T20:10:57.522Z",
+      "timestampLocal": "2026-12-01T20:10:57.522Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.205.200.159",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt,pt-PT;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=40.213.182%2F0001-01&nombre_proveedor_razon_social=TL+AGENCIA+DE+PUBLICIDADE+LTDA&nombre_representante_legal=Tatiana+Silva+Lobo&email=atendimento%40tlagencia.com",
+      "previousEventHash": "013bce4b7035fad347f363023051e752fdadcf5426e293990f16cea60f0a5f39",
+      "documentHash": "5e9d54abaeacadcebad7b7e876ae4593f3db75b448ea479400e1a7b217285057",
+      "eventHash": "7d41355633119f34a728dfa65810e3105e392da3bd98e604aee0505cc21764d8"
+    },
+    {
+      "eventId": "dc36ee6e-b038-4fd6-9540-784d8239f138",
+      "uid": "40.213.182/0001-01",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-01T20:11:42.617Z",
+      "timestampLocal": "2026-12-01T17:11:42.617Z",
+      "timezone": "UTC-3",
+      "ipAddress": "191.205.200.159",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt,pt-PT;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/d93e3d61-5d75-4efe-a02d-76169ac9171b",
+      "previousEventHash": "7d41355633119f34a728dfa65810e3105e392da3bd98e604aee0505cc21764d8",
+      "documentHash": "35554b571f5c1e31c6cce3fab12f28b6bd1646ec27a2e1ace8d0460ffadb244b",
+      "signatureHash": "709af13ba89ace5f7ea5b52ec60b65b302caf01421cd37aba87e10da6d142318",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-01T17:11:37.131Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "cb35bdcce7326f4beed06677da1c3be304ecd96a2473f257d4ec1370f71a10ee"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 8,
+    "verifiedAt": "2026-12-01T20:11:42.886Z"
+  }
 }
