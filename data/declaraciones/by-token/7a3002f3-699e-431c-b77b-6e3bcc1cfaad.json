@@ -3,8 +3,18 @@
   "declarationId": "66c2696f-1c8e-46eb-bc62-4352e3fd54ee",
   "token": "7a3002f3-699e-431c-b77b-6e3bcc1cfaad",
   "createdAt": "2026-12-01T15:17:55.505Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "WRITE AGENCY LTDA",
+    "nombre_representante_legal": "IGOR GONCALVES BELCHIOR",
+    "email": "contato@wrte.agency"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "WRITE AGENCY LTDA",
+    "nombre_representante_legal": "IGOR GONCALVES BELCHIOR",
+    "email": "contato@wrte.agency"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "WRITE AGENCY LTDA",
     "nombre_representante_legal": "IGOR GONCALVES BELCHIOR",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "f06f532c06649834941dd6a7455e459a9b0248a32852298eb8ecd5edf2567825",
+  "auditTrail": [
+    {
+      "eventId": "206c5a8f-1189-43ff-98d4-d839e77d6aa9",
+      "uid": "32.021.634/0001-17",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-01T15:18:20.660Z",
+      "timestampLocal": "2026-12-01T15:18:20.660Z",
+      "timezone": "UTC+0",
+      "ipAddress": "186.223.171.15",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "f06f532c06649834941dd6a7455e459a9b0248a32852298eb8ecd5edf2567825",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "6f857e1ff1198003aa1d0f10ccc973df4f9af6732a87ceb301111877bacf1dfc"
+    },
+    {
+      "eventId": "e471f830-7e64-4fd0-abee-399f6d5f600d",
+      "uid": "32.021.634/0001-17",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-01T15:18:20.660Z",
+      "timestampLocal": "2026-12-01T15:18:20.660Z",
+      "timezone": "UTC+0",
+      "ipAddress": "186.223.171.15",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "6f857e1ff1198003aa1d0f10ccc973df4f9af6732a87ceb301111877bacf1dfc",
+      "documentHash": "f06f532c06649834941dd6a7455e459a9b0248a32852298eb8ecd5edf2567825",
+      "metadata": {
+        "proveedor": "WRITE AGENCY LTDA",
+        "representante": "IGOR GONCALVES BELCHIOR"
+      },
+      "eventHash": "f5c44101501e184f811a50e54b8a99c82f1c7477d43d55db23a9363e6716342e"
+    }
+  ]
 }
