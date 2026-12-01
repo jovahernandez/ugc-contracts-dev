@@ -3,8 +3,18 @@
   "declarationId": "92c4d5c6-f5eb-445c-9bbd-a8b48a459759",
   "token": "0ab9c725-6b93-4935-b2fb-c7ea748f8958",
   "createdAt": "2026-12-01T17:08:22.132Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "SMAYERHOFFER LTDA",
+    "nombre_representante_legal": "Samantha Mayerhoffer Conti",
+    "email": "samantha@collaborativos.com.br"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "SMAYERHOFFER LTDA",
+    "nombre_representante_legal": "Samantha Mayerhoffer Conti",
+    "email": "samantha@collaborativos.com.br"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "SMAYERHOFFER LTDA",
     "nombre_representante_legal": "Samantha Mayerhoffer Conti",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "e90961a4c371c25793d12257ee039a0af26c01190d4076461b9b7f183f48cee6",
+  "auditTrail": [
+    {
+      "eventId": "a71df345-0eed-46e5-af30-5c41e77ff3f0",
+      "uid": "48.836.623/0001-25",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-01T17:08:29.106Z",
+      "timestampLocal": "2026-12-01T17:08:29.106Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.15.75.72",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=48.836.623%2F0001-25&nombre_proveedor_razon_social=SMAYERHOFFER+LTDA&nombre_representante_legal=Samantha+Mayerhoffer+Conti&email=samantha%40collaborativos.com.br",
+      "previousEventHash": null,
+      "documentHash": "e90961a4c371c25793d12257ee039a0af26c01190d4076461b9b7f183f48cee6",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "199bf294384fd5d3897d6c06cf1ede02edbfeb4ae9a1181a26a342e7e48dbc2d"
+    },
+    {
+      "eventId": "7fd7be19-59a9-4c3a-95a8-7e99229414da",
+      "uid": "48.836.623/0001-25",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-01T17:08:29.106Z",
+      "timestampLocal": "2026-12-01T17:08:29.106Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.15.75.72",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=48.836.623%2F0001-25&nombre_proveedor_razon_social=SMAYERHOFFER+LTDA&nombre_representante_legal=Samantha+Mayerhoffer+Conti&email=samantha%40collaborativos.com.br",
+      "previousEventHash": "199bf294384fd5d3897d6c06cf1ede02edbfeb4ae9a1181a26a342e7e48dbc2d",
+      "documentHash": "e90961a4c371c25793d12257ee039a0af26c01190d4076461b9b7f183f48cee6",
+      "metadata": {
+        "proveedor": "SMAYERHOFFER LTDA",
+        "representante": "Samantha Mayerhoffer Conti"
+      },
+      "eventHash": "bccedf84a04c347e34bea636b45966c61ae7f5d08791a0c7dfad6206e3d021c4"
+    }
+  ]
 }
