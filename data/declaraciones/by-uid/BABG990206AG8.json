@@ -3,7 +3,7 @@
   "declarationId": "fa952c41-bc9e-4e14-a1b1-c3365f551266",
   "token": "e5d58d9f-1a28-49a9-a8d8-0a1a307809df",
   "createdAt": "2026-12-01T22:50:31.540Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Gabriel Ballesteros Benavides",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Gabriel Ballesteros Benavides",
     "email": "gabriel_nstars@neomenmx.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "61397f440c7beddcd6e0363465e07398636432a1796dcfaf792642d967160449",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-01T22:52:04.783Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/BABG990206AG8",
+  "signatureMetadata": {
+    "ip": "189.130.255.77",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-01T22:52:08.127Z",
+    "signedAtLocal": "2026-12-01T16:52:08.127Z"
+  },
+  "documentHash": "86d5ed67f981904694c5aaf86b0e5a691cf1cbbf0a07968a53e76c0e097aa41a",
   "auditTrail": [
     {
       "eventId": "09e31b42-bea4-4b5e-976f-470969867bd0",
@@ -66,6 +74,86 @@
         "representante": "Gabriel Ballesteros Benavides"
       },
       "eventHash": "9bbbd022677241beacad48c3412c20c5fe3011e94295a19638ac0ca199990418"
+    },
+    {
+      "eventId": "6a66c58a-584f-49a9-9ddf-47fde49d6ef4",
+      "uid": "BABG990206AG8",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-01T22:50:39.163Z",
+      "timestampLocal": "2026-12-01T22:50:39.163Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.130.255.77",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=BABG990206AG8&nombre_proveedor_razon_social=Gabriel+Ballesteros+Benavides&nombre_representante_legal=Gabriel+Ballesteros+Benavides&email=gabriel_nstars%40neomenmx.com",
+      "previousEventHash": "9bbbd022677241beacad48c3412c20c5fe3011e94295a19638ac0ca199990418",
+      "documentHash": "1ef1931dccecd34b52ab35795d52680d558f775c4ad43ff637222bb18e079f3b",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "e79ea50c99a2cdb7955202a4a79da8bd15e5547229ec0341bbd482c102ac1167"
+    },
+    {
+      "eventId": "2c1ef387-d780-45bf-ab32-a6cb1ccc2e43",
+      "uid": "BABG990206AG8",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-01T22:50:39.163Z",
+      "timestampLocal": "2026-12-01T22:50:39.163Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.130.255.77",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=BABG990206AG8&nombre_proveedor_razon_social=Gabriel+Ballesteros+Benavides&nombre_representante_legal=Gabriel+Ballesteros+Benavides&email=gabriel_nstars%40neomenmx.com",
+      "previousEventHash": "e79ea50c99a2cdb7955202a4a79da8bd15e5547229ec0341bbd482c102ac1167",
+      "documentHash": "1ef1931dccecd34b52ab35795d52680d558f775c4ad43ff637222bb18e079f3b",
+      "metadata": {
+        "proveedor": "Gabriel Ballesteros Benavides",
+        "representante": "Gabriel Ballesteros Benavides"
+      },
+      "eventHash": "050d8fb4d661363025bef0b3927e5c630e3515592bc807dfe774415936e339f6"
+    },
+    {
+      "eventId": "0815c421-5960-4906-92f9-c12e254fa754",
+      "uid": "BABG990206AG8",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-01T22:50:42.121Z",
+      "timestampLocal": "2026-12-01T22:50:42.121Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.130.255.77",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=BABG990206AG8&nombre_proveedor_razon_social=Gabriel+Ballesteros+Benavides&nombre_representante_legal=Gabriel+Ballesteros+Benavides&email=gabriel_nstars%40neomenmx.com",
+      "previousEventHash": "050d8fb4d661363025bef0b3927e5c630e3515592bc807dfe774415936e339f6",
+      "documentHash": "1ef1931dccecd34b52ab35795d52680d558f775c4ad43ff637222bb18e079f3b",
+      "eventHash": "7ec5d53e95b781fb7d16f1325f4721c4adda965683147de2e5c486dde086fcdf"
+    },
+    {
+      "eventId": "f9e65777-2f14-4180-b43a-0e814dfe4ee7",
+      "uid": "BABG990206AG8",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-01T22:52:08.127Z",
+      "timestampLocal": "2026-12-01T16:52:08.127Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.130.255.77",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/e5d58d9f-1a28-49a9-a8d8-0a1a307809df",
+      "previousEventHash": "7ec5d53e95b781fb7d16f1325f4721c4adda965683147de2e5c486dde086fcdf",
+      "documentHash": "86d5ed67f981904694c5aaf86b0e5a691cf1cbbf0a07968a53e76c0e097aa41a",
+      "signatureHash": "3f465ab15af1eed61b3f6d86162d5a54804cc737121a6838695b753e6c762800",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-01T16:52:04.783Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "626448635b59267d5aadd6912db41670e8b1eb936e27b984971ce9ed6fa44bff"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-01T22:52:08.412Z"
+  }
 }
