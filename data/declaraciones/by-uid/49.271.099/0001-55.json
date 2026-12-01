@@ -3,7 +3,7 @@
   "declarationId": "330f4c26-fc71-4082-b135-8f0a87b345e9",
   "token": "b933dc55-f68a-4ed3-a418-338415cb99d7",
   "createdAt": "2026-12-01T13:34:07.688Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "VISION LAB COMUNICACAO E NEGOCIOS LTDA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Janaina Schmitt Kons",
     "email": "contato@agencialopez.com.br"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "1496b20b3ad6c5f9f7416b5af6df69945bdc8338627c6b156bd3f3ebd349b77d",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-01T13:35:09.200Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/49.271.099%2F0001-55",
+  "signatureMetadata": {
+    "ip": "187.90.215.98",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "signedAtUtc": "2026-12-01T13:35:15.092Z",
+    "signedAtLocal": "2026-12-01T10:35:15.092Z"
+  },
+  "documentHash": "aaa0ada40c276eb4167d96ec5ad8f29c5821fb8bc896380854f5a8c1b6e77a52",
   "auditTrail": [
     {
       "eventId": "4f218d33-5271-417c-8e48-494e7ce126a0",
@@ -66,6 +74,49 @@
         "representante": "Janaina Schmitt Kons"
       },
       "eventHash": "3f2633982b6da2d7719a3bb1692e96ddd252e568d9bf538550c69d34730f22a2"
+    },
+    {
+      "eventId": "76c983c2-d319-4155-9087-ba20aeaffea8",
+      "uid": "49.271.099/0001-55",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-01T13:34:29.964Z",
+      "timestampLocal": "2026-12-01T13:34:29.964Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.90.215.98",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "3f2633982b6da2d7719a3bb1692e96ddd252e568d9bf538550c69d34730f22a2",
+      "documentHash": "1496b20b3ad6c5f9f7416b5af6df69945bdc8338627c6b156bd3f3ebd349b77d",
+      "eventHash": "6c9ce10d3db4bfb7c97314614242cb41715481560491dbe66725f942521000b9"
+    },
+    {
+      "eventId": "dd2eadb1-7144-4b18-beb3-e2b93558c1e2",
+      "uid": "49.271.099/0001-55",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-01T13:35:15.092Z",
+      "timestampLocal": "2026-12-01T10:35:15.092Z",
+      "timezone": "UTC-3",
+      "ipAddress": "187.90.215.98",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "6c9ce10d3db4bfb7c97314614242cb41715481560491dbe66725f942521000b9",
+      "documentHash": "aaa0ada40c276eb4167d96ec5ad8f29c5821fb8bc896380854f5a8c1b6e77a52",
+      "signatureHash": "e1f14934111625b98555383bd03b1986f24f225a48f731e059a24616d7891dd5",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-01T10:35:09.200Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "896a3ffd92295ff05698d7b2e124b4c9ac18483b80d438e463d63f9efd198fd7"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-01T13:35:15.924Z"
+  }
 }
