@@ -3,8 +3,18 @@
   "declarationId": "330f4c26-fc71-4082-b135-8f0a87b345e9",
   "token": "b933dc55-f68a-4ed3-a418-338415cb99d7",
   "createdAt": "2026-12-01T13:34:07.688Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "VISION LAB COMUNICACAO E NEGOCIOS LTDA",
+    "nombre_representante_legal": "Janaina Schmitt Kons",
+    "email": "contato@agencialopez.com.br"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "VISION LAB COMUNICACAO E NEGOCIOS LTDA",
+    "nombre_representante_legal": "Janaina Schmitt Kons",
+    "email": "contato@agencialopez.com.br"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "VISION LAB COMUNICACAO E NEGOCIOS LTDA",
     "nombre_representante_legal": "Janaina Schmitt Kons",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "1496b20b3ad6c5f9f7416b5af6df69945bdc8338627c6b156bd3f3ebd349b77d",
+  "auditTrail": [
+    {
+      "eventId": "4f218d33-5271-417c-8e48-494e7ce126a0",
+      "uid": "49.271.099/0001-55",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-01T13:34:25.860Z",
+      "timestampLocal": "2026-12-01T13:34:25.860Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.90.215.98",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "1496b20b3ad6c5f9f7416b5af6df69945bdc8338627c6b156bd3f3ebd349b77d",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "806265659beb46ccda685bba20661e6655c38d8116ae4c7277fff5951a228107"
+    },
+    {
+      "eventId": "5561d2a6-50f1-46a6-90b7-4c0e0662a805",
+      "uid": "49.271.099/0001-55",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-01T13:34:25.860Z",
+      "timestampLocal": "2026-12-01T13:34:25.860Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.90.215.98",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "806265659beb46ccda685bba20661e6655c38d8116ae4c7277fff5951a228107",
+      "documentHash": "1496b20b3ad6c5f9f7416b5af6df69945bdc8338627c6b156bd3f3ebd349b77d",
+      "metadata": {
+        "proveedor": "VISION LAB COMUNICACAO E NEGOCIOS LTDA",
+        "representante": "Janaina Schmitt Kons"
+      },
+      "eventHash": "3f2633982b6da2d7719a3bb1692e96ddd252e568d9bf538550c69d34730f22a2"
+    }
+  ]
 }
