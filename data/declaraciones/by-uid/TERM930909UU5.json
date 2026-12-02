@@ -3,7 +3,7 @@
   "declarationId": "e34781e2-db2d-417f-a493-50061307ee7d",
   "token": "d38a214a-a8a4-40c4-9f11-929c45c2c868",
   "createdAt": "2026-12-02T09:40:26.985Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Miguel Ángel Teposteco Rodríguez",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Miguel Ángel Teposteco Rodríguez",
     "email": "teposcawsky@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "03eafa60ea89d27e055038c066eff3d74fd5cc80d296623fe506975ab939d1cb",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-02T19:31:18.225Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/TERM930909UU5",
+  "signatureMetadata": {
+    "ip": "187.190.159.84",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-02T19:31:21.569Z",
+    "signedAtLocal": "2026-12-02T13:31:21.569Z"
+  },
+  "documentHash": "7cd7bb4f1940a5180be32f154204d96c339273e39e383369d5060662144c456e",
   "auditTrail": [
     {
       "eventId": "980a1773-2319-473e-b2ec-82c2b90d9b74",
@@ -155,6 +163,79 @@
         "representante": "Miguel Ángel Teposteco Rodríguez"
       },
       "eventHash": "fa8d572760965f59d7ae01ec5ff6c0daf4d6b877a69715ca6b06326a95e974ae"
+    },
+    {
+      "eventId": "5ee4fbaf-963e-45f8-acd3-d146dca365d8",
+      "uid": "TERM930909UU5",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-02T09:40:45.315Z",
+      "timestampLocal": "2026-12-02T09:40:45.315Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.159.84",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TERM930909UU5&nombre_proveedor_razon_social=Miguel+%C3%81ngel+Teposteco+Rodr%C3%ADguez&nombre_representante_legal=Miguel+%C3%81ngel+Teposteco+Rodr%C3%ADguez&email=teposcawsky%40gmail.com",
+      "previousEventHash": "fa8d572760965f59d7ae01ec5ff6c0daf4d6b877a69715ca6b06326a95e974ae",
+      "documentHash": "03eafa60ea89d27e055038c066eff3d74fd5cc80d296623fe506975ab939d1cb",
+      "eventHash": "813d3d3a67b07fcd63314239145846947ddf278b850f2b2ed9dda84e7cb5083c"
+    },
+    {
+      "eventId": "f0e10e5c-0dfb-40f8-aa7e-c9eb993381dc",
+      "uid": "TERM930909UU5",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-02T09:42:21.643Z",
+      "timestampLocal": "2026-12-02T09:42:21.643Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.159.84",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "813d3d3a67b07fcd63314239145846947ddf278b850f2b2ed9dda84e7cb5083c",
+      "documentHash": "03eafa60ea89d27e055038c066eff3d74fd5cc80d296623fe506975ab939d1cb",
+      "eventHash": "9d620889ccd06cc6f3f8df8e66f6b45be340fecace06babf6e005f1eb8a86cef"
+    },
+    {
+      "eventId": "dd954f52-3e5b-4cc2-b3e7-8b3fa193b10e",
+      "uid": "TERM930909UU5",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-02T19:28:30.390Z",
+      "timestampLocal": "2026-12-02T19:28:30.390Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.159.84",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "9d620889ccd06cc6f3f8df8e66f6b45be340fecace06babf6e005f1eb8a86cef",
+      "documentHash": "03eafa60ea89d27e055038c066eff3d74fd5cc80d296623fe506975ab939d1cb",
+      "eventHash": "2d1cd07cffb63b4d1b129bb64d4113ff720a717df91127e03562b5ab68188512"
+    },
+    {
+      "eventId": "ace0428a-adb5-44f1-aa8d-f160f44ec775",
+      "uid": "TERM930909UU5",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-02T19:31:21.569Z",
+      "timestampLocal": "2026-12-02T13:31:21.569Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.190.159.84",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/d38a214a-a8a4-40c4-9f11-929c45c2c868",
+      "previousEventHash": "2d1cd07cffb63b4d1b129bb64d4113ff720a717df91127e03562b5ab68188512",
+      "documentHash": "7cd7bb4f1940a5180be32f154204d96c339273e39e383369d5060662144c456e",
+      "signatureHash": "3fb02656378a07b6e5b75622ccf0527db8d518923f5a0064b5663187d89a8339",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-02T13:31:18.225Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "f19b6d879a2558438a6564b70c406870b3ac1ad4784d159a7c3ff0ec595b321a"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 11,
+    "verifiedAt": "2026-12-02T19:31:21.848Z"
+  }
 }
