@@ -3,8 +3,18 @@
   "declarationId": "eb4ce549-009d-4604-8fcf-c3f7c351b681",
   "token": "33372335-2fed-47dc-ad2a-116862522911",
   "createdAt": "2026-12-02T20:00:47.835Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "MARCELA AYALA VILLANUEVA",
+    "nombre_representante_legal": "Marcela Ayala Villanueva",
+    "email": "marcela.ayala@reachagency.mx"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "MARCELA AYALA VILLANUEVA",
+    "nombre_representante_legal": "Marcela Ayala Villanueva",
+    "email": "marcela.ayala@reachagency.mx"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "MARCELA AYALA VILLANUEVA",
     "nombre_representante_legal": "Marcela Ayala Villanueva",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "ed99074a9cf40bdf83128d4ebf3772306dfc190fee456850e3d37428b18fe5f7",
+  "auditTrail": [
+    {
+      "eventId": "91d835ec-9194-4f72-b662-91e3fee6725a",
+      "uid": "AAVM9312188N3",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T20:00:55.222Z",
+      "timestampLocal": "2026-12-02T20:00:55.222Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.132.112",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "ed99074a9cf40bdf83128d4ebf3772306dfc190fee456850e3d37428b18fe5f7",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "0bc85ab87db774529bdcbdf0093e0b7c1d6cabc2337c9eb47ea5e918488b3f77"
+    },
+    {
+      "eventId": "29585dee-eee5-4d85-9597-d919d68c4b24",
+      "uid": "AAVM9312188N3",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T20:00:55.222Z",
+      "timestampLocal": "2026-12-02T20:00:55.222Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.132.112",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "0bc85ab87db774529bdcbdf0093e0b7c1d6cabc2337c9eb47ea5e918488b3f77",
+      "documentHash": "ed99074a9cf40bdf83128d4ebf3772306dfc190fee456850e3d37428b18fe5f7",
+      "metadata": {
+        "proveedor": "MARCELA AYALA VILLANUEVA",
+        "representante": "Marcela Ayala Villanueva"
+      },
+      "eventHash": "df8084e550ec8b635297a07a0c5d9d9c24586b839d314ce9e3ac280a008b9314"
+    }
+  ]
 }
