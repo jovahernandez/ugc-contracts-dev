@@ -3,8 +3,18 @@
   "declarationId": "7e8044f2-36ef-431c-b56b-c0d26747bef7",
   "token": "090a08b4-1561-40f8-a681-52dc1d5c32e0",
   "createdAt": "2026-12-02T21:38:54.540Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "AMMA MARKETING E AGENCIAMENTO DE IMAGEM LTDA",
+    "nombre_representante_legal": "Alessandra Atra de Menga",
+    "email": "paulo@amma.com.vc"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "AMMA MARKETING E AGENCIAMENTO DE IMAGEM LTDA",
+    "nombre_representante_legal": "Alessandra Atra de Menga",
+    "email": "paulo@amma.com.vc"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "AMMA MARKETING E AGENCIAMENTO DE IMAGEM LTDA",
     "nombre_representante_legal": "Alessandra Atra de Menga",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "40bd733eb82696ca7e315eefea11f96057ebf6b324ef883de4e4f1ee1fd80475",
+  "auditTrail": [
+    {
+      "eventId": "a249334e-1051-44ec-9346-c190b387a3d9",
+      "uid": "15.500.049/0001-80",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T21:39:02.867Z",
+      "timestampLocal": "2026-12-02T21:39:02.867Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.236.238",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=15.500.049%2F0001-80&nombre_proveedor_razon_social=AMMA+MARKETING+E+AGENCIAMENTO+DE+IMAGEM+LTDA&nombre_representante_legal=Alessandra+Atra+de+Menga&email=paulo%40amma.com.vc",
+      "previousEventHash": null,
+      "documentHash": "40bd733eb82696ca7e315eefea11f96057ebf6b324ef883de4e4f1ee1fd80475",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "11aed3ebbe76685380a26dc68040c3c0ad2a4e1442c256ac63a9cf58b0e6feb3"
+    },
+    {
+      "eventId": "b4eb8b0b-49bd-45cf-a7e0-d619f4fb8bbf",
+      "uid": "15.500.049/0001-80",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T21:39:02.867Z",
+      "timestampLocal": "2026-12-02T21:39:02.867Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.236.238",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=15.500.049%2F0001-80&nombre_proveedor_razon_social=AMMA+MARKETING+E+AGENCIAMENTO+DE+IMAGEM+LTDA&nombre_representante_legal=Alessandra+Atra+de+Menga&email=paulo%40amma.com.vc",
+      "previousEventHash": "11aed3ebbe76685380a26dc68040c3c0ad2a4e1442c256ac63a9cf58b0e6feb3",
+      "documentHash": "40bd733eb82696ca7e315eefea11f96057ebf6b324ef883de4e4f1ee1fd80475",
+      "metadata": {
+        "proveedor": "AMMA MARKETING E AGENCIAMENTO DE IMAGEM LTDA",
+        "representante": "Alessandra Atra de Menga"
+      },
+      "eventHash": "72111765ee9dc7abcf0eb11d410e2e170977a2933dd8fc3272800a4e03521e79"
+    }
+  ]
 }
