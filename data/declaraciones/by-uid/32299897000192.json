@@ -3,7 +3,7 @@
   "declarationId": "73a4f602-02ad-4d4c-8106-96702c2cd0a9",
   "token": "06d1b50e-77cd-43bf-b74c-445b0460c7c5",
   "createdAt": "2026-12-02T16:37:52.980Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "CALANGO PRODUCOES ARTISTICAS LTDA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Thiago Elias Lima Campos",
     "email": "eu@calango.tv"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "850d1e3bbf7009d8563fb804b42d53757ea2b9b9b93269677287d66ef4928604",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-02T16:43:20.700Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/32299897000192",
+  "signatureMetadata": {
+    "ip": "207.223.100.146",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "signedAtUtc": "2026-12-02T16:43:24.162Z",
+    "signedAtLocal": "2026-12-02T13:43:24.162Z"
+  },
+  "documentHash": "73b4542284c9fbee1ce13d1ba3093217f5ae502930568085a009d8ad06459f5c",
   "auditTrail": [
     {
       "eventId": "1a795136-f36a-4f20-a147-c4e08e423b0f",
@@ -103,6 +111,86 @@
         "representante": "Thiago Elias Lima Campos"
       },
       "eventHash": "fb92736ba44352c6762d5da4317c2a449a13581d6061392e11deb2d8129bf5a3"
+    },
+    {
+      "eventId": "a82f5bc3-ca43-4f09-b8fb-bb04dab0082d",
+      "uid": "32299897000192",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T16:42:50.775Z",
+      "timestampLocal": "2026-12-02T16:42:50.775Z",
+      "timezone": "UTC+0",
+      "ipAddress": "207.223.100.146",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,es-ES;q=0.5,es;q=0.4",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=32299897000192&nombre_proveedor_razon_social=CALANGO+PRODUCOES+ARTISTICAS+LTDA&nombre_representante_legal=Thiago+Elias+Lima+Campos&email=eu%40calango.tv",
+      "previousEventHash": "fb92736ba44352c6762d5da4317c2a449a13581d6061392e11deb2d8129bf5a3",
+      "documentHash": "7a32081329c6d3952e90952b785cce53319ddbbb828cc5241da3ba4788e7bf2d",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "950590557022e9727bcffac76ea914cf29d8d361c2a5b79921bae3915e1c9ad4"
+    },
+    {
+      "eventId": "ea147601-eafd-49f7-bd80-0892f713ed29",
+      "uid": "32299897000192",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T16:42:50.776Z",
+      "timestampLocal": "2026-12-02T16:42:50.776Z",
+      "timezone": "UTC+0",
+      "ipAddress": "207.223.100.146",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,es-ES;q=0.5,es;q=0.4",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=32299897000192&nombre_proveedor_razon_social=CALANGO+PRODUCOES+ARTISTICAS+LTDA&nombre_representante_legal=Thiago+Elias+Lima+Campos&email=eu%40calango.tv",
+      "previousEventHash": "950590557022e9727bcffac76ea914cf29d8d361c2a5b79921bae3915e1c9ad4",
+      "documentHash": "7a32081329c6d3952e90952b785cce53319ddbbb828cc5241da3ba4788e7bf2d",
+      "metadata": {
+        "proveedor": "CALANGO PRODUCOES ARTISTICAS LTDA",
+        "representante": "Thiago Elias Lima Campos"
+      },
+      "eventHash": "dde8aaa87ec9616c1af6b22c0fed511b1863dc1ec9593e6114669cc02fe339be"
+    },
+    {
+      "eventId": "392104b0-821d-4e79-8f7b-994553bd9f5e",
+      "uid": "32299897000192",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-02T16:42:53.889Z",
+      "timestampLocal": "2026-12-02T16:42:53.889Z",
+      "timezone": "UTC+0",
+      "ipAddress": "207.223.100.146",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,es-ES;q=0.5,es;q=0.4",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=32299897000192&nombre_proveedor_razon_social=CALANGO+PRODUCOES+ARTISTICAS+LTDA&nombre_representante_legal=Thiago+Elias+Lima+Campos&email=eu%40calango.tv",
+      "previousEventHash": "dde8aaa87ec9616c1af6b22c0fed511b1863dc1ec9593e6114669cc02fe339be",
+      "documentHash": "7a32081329c6d3952e90952b785cce53319ddbbb828cc5241da3ba4788e7bf2d",
+      "eventHash": "d5101b98f3fbb177a002a785c562855a859a508678cdb0ecb57150bd2eee463c"
+    },
+    {
+      "eventId": "38c9cade-40ef-49dc-bbbd-5271dd4387a8",
+      "uid": "32299897000192",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-02T16:43:24.162Z",
+      "timestampLocal": "2026-12-02T13:43:24.162Z",
+      "timezone": "UTC-3",
+      "ipAddress": "207.223.100.146",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6,es-ES;q=0.5,es;q=0.4",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/06d1b50e-77cd-43bf-b74c-445b0460c7c5",
+      "previousEventHash": "d5101b98f3fbb177a002a785c562855a859a508678cdb0ecb57150bd2eee463c",
+      "documentHash": "73b4542284c9fbee1ce13d1ba3093217f5ae502930568085a009d8ad06459f5c",
+      "signatureHash": "26036359a5f89c31d910902e4a76fe7c439fdf16d5f537476cfff5457a432253",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-02T13:43:20.700Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "daddbc5f74cf18bc5798fb175ee10b0d7702392ef340c2c9a32f1ccbb27e3243"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 8,
+    "verifiedAt": "2026-12-02T16:43:24.423Z"
+  }
 }
