@@ -3,7 +3,7 @@
   "declarationId": "dc8684d0-1630-41da-9d46-1de788c8b615",
   "token": "a97ef356-9aae-4a71-9c3c-12580f23986f",
   "createdAt": "2026-12-02T18:42:51.415Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "DESPACHO DURANGO",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "MARTIN CASAS ALATRISTE PARLANGE",
     "email": "IRENE@ANFITEATRO.MANAGEMENT"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "bda6e48d5020a9f336025239a64a43ed74ab197e41308e1974501604d550368a",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-02T19:32:16.502Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/DDU160203JY0",
+  "signatureMetadata": {
+    "ip": "187.190.144.59",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-02T19:32:19.995Z",
+    "signedAtLocal": "2026-12-02T13:32:19.995Z"
+  },
+  "documentHash": "fa77ad29ebece13a411d6cec59a88067dc88a501ad7d4e19b50a0c9478f82e5e",
   "auditTrail": [
     {
       "eventId": "3d90f1d2-6def-4961-b267-5d0da8478bea",
@@ -103,6 +111,64 @@
         "representante": "MARTIN CASAS ALATRISTE PARLANGE"
       },
       "eventHash": "3589c47e61d8ada18cf375c54ce5f907b9a90b79fea3b905da89646d3b761a4a"
+    },
+    {
+      "eventId": "27d66f09-c880-4521-b84a-d2ec7aa3e7b5",
+      "uid": "DDU160203JY0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-02T18:43:03.248Z",
+      "timestampLocal": "2026-12-02T18:43:03.248Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.185.146",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-GB,en-US;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=DDU160203JY0&nombre_proveedor_razon_social=DESPACHO+DURANGO&nombre_representante_legal=MARTIN+CASAS+ALATRISTE+PARLANGE&email=IRENE%40ANFITEATRO.MANAGEMENT",
+      "previousEventHash": "3589c47e61d8ada18cf375c54ce5f907b9a90b79fea3b905da89646d3b761a4a",
+      "documentHash": "bda6e48d5020a9f336025239a64a43ed74ab197e41308e1974501604d550368a",
+      "eventHash": "72630d01c6a8fce572055cc7b0ca58fe4f065372c208fe6dcda9935101cb6dd6"
+    },
+    {
+      "eventId": "b0e98ab0-16dd-4e6f-a59e-bb680096de55",
+      "uid": "DDU160203JY0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-02T19:31:54.888Z",
+      "timestampLocal": "2026-12-02T19:31:54.888Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.144.59",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "72630d01c6a8fce572055cc7b0ca58fe4f065372c208fe6dcda9935101cb6dd6",
+      "documentHash": "bda6e48d5020a9f336025239a64a43ed74ab197e41308e1974501604d550368a",
+      "eventHash": "27559ae7016c95d396351328445a8c23f3f7de6188b519a1f5b61ebd73355ae1"
+    },
+    {
+      "eventId": "1277991c-e190-4f3a-b889-b7c213b193ee",
+      "uid": "DDU160203JY0",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-02T19:32:19.995Z",
+      "timestampLocal": "2026-12-02T13:32:19.995Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.190.144.59",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/a97ef356-9aae-4a71-9c3c-12580f23986f",
+      "previousEventHash": "27559ae7016c95d396351328445a8c23f3f7de6188b519a1f5b61ebd73355ae1",
+      "documentHash": "fa77ad29ebece13a411d6cec59a88067dc88a501ad7d4e19b50a0c9478f82e5e",
+      "signatureHash": "5bb90e12efb0e05ceeb515c6701437bf34afd868b6699a8c3d4bb52a1ee7a8b2",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-02T13:32:16.502Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "3c8931c85bef7af95485281fadb6e6ccc99bee640e471d4beffd399e8d408f4a"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-12-02T19:32:20.229Z"
+  }
 }
