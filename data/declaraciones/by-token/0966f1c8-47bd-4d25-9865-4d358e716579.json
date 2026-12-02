@@ -3,8 +3,18 @@
   "declarationId": "cfcb2aa5-3559-45fe-b158-e765e487d65a",
   "token": "0966f1c8-47bd-4d25-9865-4d358e716579",
   "createdAt": "2026-12-02T17:12:00.739Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "INTEGRACION DE MEDIOS DE LA PENINSULA",
+    "nombre_representante_legal": "FERNANDO MORALES MARTINEZ",
+    "email": "FACTURAS@ELMOMENTO.MX"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "INTEGRACION DE MEDIOS DE LA PENINSULA",
+    "nombre_representante_legal": "FERNANDO MORALES MARTINEZ",
+    "email": "FACTURAS@ELMOMENTO.MX"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "INTEGRACION DE MEDIOS DE LA PENINSULA",
     "nombre_representante_legal": "FERNANDO MORALES MARTINEZ",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "97ec2c5512d4482abeb668eed81f8b33584bfc54516d06c9ab285659443486fb",
+  "auditTrail": [
+    {
+      "eventId": "00c879be-7a3b-4c17-a72f-1c97a479169c",
+      "uid": "IMP210705KUA",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T17:12:07.057Z",
+      "timestampLocal": "2026-12-02T17:12:07.057Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.174.81.250",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es;q=0.9,fr-FR;q=0.8,fr;q=0.7,es-419;q=0.6,en;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=IMP210705KUA&nombre_proveedor_razon_social=INTEGRACION+DE+MEDIOS+DE+LA+PENINSULA&nombre_representante_legal=FERNANDO+MORALES+MARTINEZ&email=FACTURAS%40ELMOMENTO.MX",
+      "previousEventHash": null,
+      "documentHash": "97ec2c5512d4482abeb668eed81f8b33584bfc54516d06c9ab285659443486fb",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "07b455050edb5091019eecd7a74e9429bed91456b835e56395993c35d26c5242"
+    },
+    {
+      "eventId": "319f8ede-d8b7-47c0-a694-e6e762314ee9",
+      "uid": "IMP210705KUA",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T17:12:07.057Z",
+      "timestampLocal": "2026-12-02T17:12:07.057Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.174.81.250",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es;q=0.9,fr-FR;q=0.8,fr;q=0.7,es-419;q=0.6,en;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=IMP210705KUA&nombre_proveedor_razon_social=INTEGRACION+DE+MEDIOS+DE+LA+PENINSULA&nombre_representante_legal=FERNANDO+MORALES+MARTINEZ&email=FACTURAS%40ELMOMENTO.MX",
+      "previousEventHash": "07b455050edb5091019eecd7a74e9429bed91456b835e56395993c35d26c5242",
+      "documentHash": "97ec2c5512d4482abeb668eed81f8b33584bfc54516d06c9ab285659443486fb",
+      "metadata": {
+        "proveedor": "INTEGRACION DE MEDIOS DE LA PENINSULA",
+        "representante": "FERNANDO MORALES MARTINEZ"
+      },
+      "eventHash": "995e61214b99a42857d47bb4cb5958f7aa0aaa7bc5276fa780579fdfaff2a864"
+    }
+  ]
 }
