@@ -3,8 +3,18 @@
   "declarationId": "1bdd579d-cd5b-4fd6-988c-b5ad37462392",
   "token": "675e08e7-7c75-469c-9126-8b3d15ae0395",
   "createdAt": "2026-12-02T00:37:46.660Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "EDGAR GABRIEL HERNANDEZ MENDEZ",
+    "nombre_representante_legal": "EDGAR GABRIEL HERNANDEZ MENDEZ",
+    "email": "gabomendezmx@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "EDGAR GABRIEL HERNANDEZ MENDEZ",
+    "nombre_representante_legal": "EDGAR GABRIEL HERNANDEZ MENDEZ",
+    "email": "gabomendezmx@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "EDGAR GABRIEL HERNANDEZ MENDEZ",
     "nombre_representante_legal": "EDGAR GABRIEL HERNANDEZ MENDEZ",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "685bc8725aecc029c3699401d2493582291c53eb050857ff6242d4730df1bbef",
+  "auditTrail": [
+    {
+      "eventId": "eea4ab9a-5a79-4887-a620-c567d5c636bc",
+      "uid": "HEME880112TY3",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T00:37:53.751Z",
+      "timestampLocal": "2026-12-02T00:37:53.751Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.201.79.30",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=HEME880112TY3&nombre_proveedor_razon_social=EDGAR+GABRIEL+HERNANDEZ+MENDEZ&nombre_representante_legal=EDGAR+GABRIEL+HERNANDEZ+MENDEZ&email=gabomendezmx%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "685bc8725aecc029c3699401d2493582291c53eb050857ff6242d4730df1bbef",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "dfd6fa59e2b6b4be53f38aba43d86be7d2ae198682af354bcb6bb06dc12e55ee"
+    },
+    {
+      "eventId": "9ff42679-489b-478e-880c-b4e12b98b19b",
+      "uid": "HEME880112TY3",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T00:37:53.751Z",
+      "timestampLocal": "2026-12-02T00:37:53.751Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.201.79.30",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=HEME880112TY3&nombre_proveedor_razon_social=EDGAR+GABRIEL+HERNANDEZ+MENDEZ&nombre_representante_legal=EDGAR+GABRIEL+HERNANDEZ+MENDEZ&email=gabomendezmx%40gmail.com",
+      "previousEventHash": "dfd6fa59e2b6b4be53f38aba43d86be7d2ae198682af354bcb6bb06dc12e55ee",
+      "documentHash": "685bc8725aecc029c3699401d2493582291c53eb050857ff6242d4730df1bbef",
+      "metadata": {
+        "proveedor": "EDGAR GABRIEL HERNANDEZ MENDEZ",
+        "representante": "EDGAR GABRIEL HERNANDEZ MENDEZ"
+      },
+      "eventHash": "ca3acb63212bd87d0a736f4f1493904754d6ae0d0b174ec4d79e00e9579fb204"
+    }
+  ]
 }
