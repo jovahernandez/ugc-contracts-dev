@@ -3,8 +3,18 @@
   "declarationId": "b004cd60-e15b-4c2d-a071-4f4af0c6305a",
   "token": "fa40eccf-97f5-42a3-a7d8-65350841977f",
   "createdAt": "2026-12-02T00:28:45.184Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Norma Olivia de la O Escamilla",
+    "nombre_representante_legal": "Norma Olivia de la O Escamilla",
+    "email": "dermanas@dermaoclinic.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Norma Olivia de la O Escamilla",
+    "nombre_representante_legal": "Norma Olivia de la O Escamilla",
+    "email": "dermanas@dermaoclinic.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Norma Olivia de la O Escamilla",
     "nombre_representante_legal": "Norma Olivia de la O Escamilla",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "c7aa64722663015e1f3d3b0bbcd9f9a5e5c6daeb77457a1a3a6ce92dbde4012e",
+  "auditTrail": [
+    {
+      "eventId": "7f665528-4c52-40cf-8320-d5f0346edd62",
+      "uid": "OENO9104272F5",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T00:28:51.743Z",
+      "timestampLocal": "2026-12-02T00:28:51.743Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.171.237",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=OENO9104272F5&nombre_proveedor_razon_social=Norma+Olivia+de+la+O+Escamilla&nombre_representante_legal=Norma+Olivia+de+la+O+Escamilla&email=dermanas%40dermaoclinic.com",
+      "previousEventHash": null,
+      "documentHash": "c7aa64722663015e1f3d3b0bbcd9f9a5e5c6daeb77457a1a3a6ce92dbde4012e",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "5e48a877e8e11d574e45d4ae314afb0d79ac024ceb5f7b736b48e185ebd4f629"
+    },
+    {
+      "eventId": "dc851a6b-d12b-42bb-9686-53787c9acfdc",
+      "uid": "OENO9104272F5",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T00:28:51.743Z",
+      "timestampLocal": "2026-12-02T00:28:51.743Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.171.237",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=OENO9104272F5&nombre_proveedor_razon_social=Norma+Olivia+de+la+O+Escamilla&nombre_representante_legal=Norma+Olivia+de+la+O+Escamilla&email=dermanas%40dermaoclinic.com",
+      "previousEventHash": "5e48a877e8e11d574e45d4ae314afb0d79ac024ceb5f7b736b48e185ebd4f629",
+      "documentHash": "c7aa64722663015e1f3d3b0bbcd9f9a5e5c6daeb77457a1a3a6ce92dbde4012e",
+      "metadata": {
+        "proveedor": "Norma Olivia de la O Escamilla",
+        "representante": "Norma Olivia de la O Escamilla"
+      },
+      "eventHash": "0b4d8e210ba1ae69d80612cdcc07ea897686f6c6172e91a1b9b7dbc447b9433d"
+    }
+  ]
 }
