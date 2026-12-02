@@ -3,8 +3,18 @@
   "declarationId": "ff0eef4c-f8d6-4af9-9b25-8dc4ea4d5e7d",
   "token": "8ad15764-687d-4646-80b9-2cf2baafc44b",
   "createdAt": "2026-12-02T18:34:38.434Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "JARANDILLA LTDA",
+    "nombre_representante_legal": "Jessica Emanuelle Rocha Martins",
+    "email": "administrativo@agenciabae.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "JARANDILLA LTDA",
+    "nombre_representante_legal": "Jessica Emanuelle Rocha Martins",
+    "email": "administrativo@agenciabae.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "JARANDILLA LTDA",
     "nombre_representante_legal": "Jessica Emanuelle Rocha Martins",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "f6113ade0673bb90448c17e3890e1ad179bac5dfed016c98e5b5ea3da756aa3f",
+  "auditTrail": [
+    {
+      "eventId": "df553ba6-8385-4866-92a4-d28871b05b7a",
+      "uid": "43.705.641/0001-54",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T18:34:44.585Z",
+      "timestampLocal": "2026-12-02T18:34:44.585Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.188.65.124",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=43.705.641%2F0001-54&nombre_proveedor_razon_social=JARANDILLA+LTDA&nombre_representante_legal=Jessica+Emanuelle+Rocha+Martins&email=administrativo%40agenciabae.com",
+      "previousEventHash": null,
+      "documentHash": "f6113ade0673bb90448c17e3890e1ad179bac5dfed016c98e5b5ea3da756aa3f",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "1e079e287af35dcacc5197108e36cac7afff755f1ad0769de19fefc9ee8c0d71"
+    },
+    {
+      "eventId": "56788520-fc3c-4b0b-97ba-172d2e54b128",
+      "uid": "43.705.641/0001-54",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T18:34:44.585Z",
+      "timestampLocal": "2026-12-02T18:34:44.585Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.188.65.124",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=43.705.641%2F0001-54&nombre_proveedor_razon_social=JARANDILLA+LTDA&nombre_representante_legal=Jessica+Emanuelle+Rocha+Martins&email=administrativo%40agenciabae.com",
+      "previousEventHash": "1e079e287af35dcacc5197108e36cac7afff755f1ad0769de19fefc9ee8c0d71",
+      "documentHash": "f6113ade0673bb90448c17e3890e1ad179bac5dfed016c98e5b5ea3da756aa3f",
+      "metadata": {
+        "proveedor": "JARANDILLA LTDA",
+        "representante": "Jessica Emanuelle Rocha Martins"
+      },
+      "eventHash": "c475e20495b58db172ab5ca51044e4c6863a30cc0f66bfa863429d5e5906cd6f"
+    }
+  ]
 }
