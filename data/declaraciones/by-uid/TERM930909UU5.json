@@ -3,8 +3,18 @@
   "declarationId": "e34781e2-db2d-417f-a493-50061307ee7d",
   "token": "d38a214a-a8a4-40c4-9f11-929c45c2c868",
   "createdAt": "2026-12-02T09:40:26.985Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Miguel Ángel Teposteco Rodríguez",
+    "nombre_representante_legal": "Miguel Ángel Teposteco Rodríguez",
+    "email": "teposcawsky@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Miguel Ángel Teposteco Rodríguez",
+    "nombre_representante_legal": "Miguel Ángel Teposteco Rodríguez",
+    "email": "teposcawsky@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Miguel Ángel Teposteco Rodríguez",
     "nombre_representante_legal": "Miguel Ángel Teposteco Rodríguez",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "f79ecaa8f5f92cb25c219395c895fb3b5767f9301fe21eef2eabdcb45393340f",
+  "auditTrail": [
+    {
+      "eventId": "980a1773-2319-473e-b2ec-82c2b90d9b74",
+      "uid": "TERM930909UU5",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-02T09:40:35.207Z",
+      "timestampLocal": "2026-12-02T09:40:35.207Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.159.84",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TERM930909UU5&nombre_proveedor_razon_social=Miguel+%C3%81ngel+Teposteco+Rodr%C3%ADguez&nombre_representante_legal=Miguel+%C3%81ngel+Teposteco+Rodr%C3%ADguez&email=teposcawsky%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "f79ecaa8f5f92cb25c219395c895fb3b5767f9301fe21eef2eabdcb45393340f",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "a1107ecddf11fb718711a58da314fc1b660eafe65520bfa3b4d771a531d90091"
+    },
+    {
+      "eventId": "89ceeb52-d89c-444e-9d7e-a65c265c83b7",
+      "uid": "TERM930909UU5",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-02T09:40:35.207Z",
+      "timestampLocal": "2026-12-02T09:40:35.207Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.159.84",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TERM930909UU5&nombre_proveedor_razon_social=Miguel+%C3%81ngel+Teposteco+Rodr%C3%ADguez&nombre_representante_legal=Miguel+%C3%81ngel+Teposteco+Rodr%C3%ADguez&email=teposcawsky%40gmail.com",
+      "previousEventHash": "a1107ecddf11fb718711a58da314fc1b660eafe65520bfa3b4d771a531d90091",
+      "documentHash": "f79ecaa8f5f92cb25c219395c895fb3b5767f9301fe21eef2eabdcb45393340f",
+      "metadata": {
+        "proveedor": "Miguel Ángel Teposteco Rodríguez",
+        "representante": "Miguel Ángel Teposteco Rodríguez"
+      },
+      "eventHash": "ab964fc79b8e73c7a38358ad45140ff1a4ec2f096d17b2c4940af8683a8b280e"
+    }
+  ]
 }
