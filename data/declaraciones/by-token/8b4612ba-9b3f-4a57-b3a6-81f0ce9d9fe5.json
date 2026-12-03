@@ -3,8 +3,18 @@
   "declarationId": "08c54c92-ece8-4339-9433-b1ae6b52a9a2",
   "token": "8b4612ba-9b3f-4a57-b3a6-81f0ce9d9fe5",
   "createdAt": "2026-12-03T12:45:31.057Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Dushi Produes Ltda",
+    "nombre_representante_legal": "Ana Carolina Rezende Rocha",
+    "email": "anacarolinarezenderocha@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Dushi Produes Ltda",
+    "nombre_representante_legal": "Ana Carolina Rezende Rocha",
+    "email": "anacarolinarezenderocha@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Dushi Produes Ltda",
     "nombre_representante_legal": "Ana Carolina Rezende Rocha",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "9d00331e8535d2c72bf709d015120f1b191c6011956fd50bd5de3d0d87fe4a8a",
+  "auditTrail": [
+    {
+      "eventId": "c37ca217-a307-43af-9925-ebd4e4e47c2a",
+      "uid": "42.834.016/0001-40",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T12:45:38.814Z",
+      "timestampLocal": "2026-12-03T12:45:38.814Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=42.834.016%2F0001-40&nombre_proveedor_razon_social=Dushi+Produes+Ltda&nombre_representante_legal=Ana+Carolina+Rezende+Rocha&email=anacarolinarezenderocha%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "9d00331e8535d2c72bf709d015120f1b191c6011956fd50bd5de3d0d87fe4a8a",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "2dcf87eceb75cc3dc106a589bc03ded260324e1fec1fb02813285035cbf89b6d"
+    },
+    {
+      "eventId": "79ac7d76-e938-4680-9463-1d8a1b7ac452",
+      "uid": "42.834.016/0001-40",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T12:45:38.814Z",
+      "timestampLocal": "2026-12-03T12:45:38.814Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=42.834.016%2F0001-40&nombre_proveedor_razon_social=Dushi+Produes+Ltda&nombre_representante_legal=Ana+Carolina+Rezende+Rocha&email=anacarolinarezenderocha%40gmail.com",
+      "previousEventHash": "2dcf87eceb75cc3dc106a589bc03ded260324e1fec1fb02813285035cbf89b6d",
+      "documentHash": "9d00331e8535d2c72bf709d015120f1b191c6011956fd50bd5de3d0d87fe4a8a",
+      "metadata": {
+        "proveedor": "Dushi Produes Ltda",
+        "representante": "Ana Carolina Rezende Rocha"
+      },
+      "eventHash": "7e7edaa8b458cbbcd16882a7283aed1a45c1256263b8e4e19d45ac8236138475"
+    }
+  ]
 }
