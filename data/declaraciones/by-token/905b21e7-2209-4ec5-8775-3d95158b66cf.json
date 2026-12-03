@@ -3,7 +3,7 @@
   "declarationId": "97695eda-159b-47cb-bd99-22f3f634db9d",
   "token": "905b21e7-2209-4ec5-8775-3d95158b66cf",
   "createdAt": "2026-12-03T14:59:08.904Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Píxeles Perfectos S,A.",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Jose Pablo de Anleu",
     "email": "cris@rrrogue.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "dc75a306ae57484884f50b8b0a5c6af36bd2c60ddc9a9e030af5dfa4f83b1207",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-03T15:04:26.687Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/103650105",
+  "signatureMetadata": {
+    "ip": "190.121.193.197",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-03T15:04:30.121Z",
+    "signedAtLocal": "2026-12-03T09:04:30.121Z"
+  },
+  "documentHash": "e3f0c6789f04469e4809faf41cd9c8844bd8ab10c744c9d45d264959294c86b9",
   "auditTrail": [
     {
       "eventId": "1a7d1fee-07a0-4060-acc7-febade3ddff5",
@@ -118,6 +126,49 @@
         "representante": "Jose Pablo de Anleu"
       },
       "eventHash": "7aded80f76e76b6eafdc231e4381776b064e5ffffdc564dd617981781e239d4c"
+    },
+    {
+      "eventId": "22793171-c46f-4758-aa85-51ef18c79182",
+      "uid": "103650105",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T14:59:27.262Z",
+      "timestampLocal": "2026-12-03T14:59:27.262Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.121.193.197",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=103650105&nombre_proveedor_razon_social=P%C3%ADxeles+Perfectos+S%2CA.&nombre_representante_legal=Jose+Pablo+de+Anleu+&email=cris%40rrrogue.com",
+      "previousEventHash": "7aded80f76e76b6eafdc231e4381776b064e5ffffdc564dd617981781e239d4c",
+      "documentHash": "dc75a306ae57484884f50b8b0a5c6af36bd2c60ddc9a9e030af5dfa4f83b1207",
+      "eventHash": "b8eed80a6aecb74545fa1d74585d34c4101a0314f5dd9ed2cfbbefe4a5813116"
+    },
+    {
+      "eventId": "b9b5bdb3-72de-43bd-b0d9-d41fbfeb84b7",
+      "uid": "103650105",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-03T15:04:30.121Z",
+      "timestampLocal": "2026-12-03T09:04:30.121Z",
+      "timezone": "UTC-6",
+      "ipAddress": "190.121.193.197",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/905b21e7-2209-4ec5-8775-3d95158b66cf",
+      "previousEventHash": "b8eed80a6aecb74545fa1d74585d34c4101a0314f5dd9ed2cfbbefe4a5813116",
+      "documentHash": "e3f0c6789f04469e4809faf41cd9c8844bd8ab10c744c9d45d264959294c86b9",
+      "signatureHash": "9a098209c02ae864fb19de08fc6932a18f8065d8409c4ffa94ec51a3eae5d393",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-03T09:04:26.687Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "9a329d68700c475986dcd52925422887a5b967aaf1bcb30cadcbc79ab087d180"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-12-03T15:04:30.422Z"
+  }
 }
