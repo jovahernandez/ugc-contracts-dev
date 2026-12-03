@@ -3,8 +3,18 @@
   "declarationId": "cf4d9f17-32f0-4505-b29b-32afd0d57f38",
   "token": "3312c084-ec4f-408b-a4e3-a83feac4d01d",
   "createdAt": "2026-12-03T22:45:08.801Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Estamos ready sas",
+    "nombre_representante_legal": "Laura rodriguez",
+    "email": "hola.ready000@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Estamos ready sas",
+    "nombre_representante_legal": "Laura rodriguez",
+    "email": "hola.ready000@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Estamos ready sas",
     "nombre_representante_legal": "Laura rodriguez",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "82f913c57007b27beadb37824a92fec7f2891b7131203400b690af0454fd1af5",
+  "auditTrail": [
+    {
+      "eventId": "ba708cfc-1e7b-4743-9933-1f021a2d7e51",
+      "uid": "901977812",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T22:45:16.295Z",
+      "timestampLocal": "2026-12-03T22:45:16.295Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "82f913c57007b27beadb37824a92fec7f2891b7131203400b690af0454fd1af5",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "a83e5dcdabd48b1beebf8e2de0f56fbb32bb5de979bd4f3fe27e91b995c7acf2"
+    },
+    {
+      "eventId": "650e902c-5ff3-479a-8a95-a931b32d1d92",
+      "uid": "901977812",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T22:45:16.295Z",
+      "timestampLocal": "2026-12-03T22:45:16.295Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "a83e5dcdabd48b1beebf8e2de0f56fbb32bb5de979bd4f3fe27e91b995c7acf2",
+      "documentHash": "82f913c57007b27beadb37824a92fec7f2891b7131203400b690af0454fd1af5",
+      "metadata": {
+        "proveedor": "Estamos ready sas",
+        "representante": "Laura rodriguez"
+      },
+      "eventHash": "607dcc454269c8708d6f128e946155d7c1f33918f10ac49b20148ec780a2b415"
+    }
+  ]
 }
