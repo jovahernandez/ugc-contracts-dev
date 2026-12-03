@@ -3,8 +3,18 @@
   "declarationId": "97695eda-159b-47cb-bd99-22f3f634db9d",
   "token": "905b21e7-2209-4ec5-8775-3d95158b66cf",
   "createdAt": "2026-12-03T14:59:08.904Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Píxeles Perfectos S,A.",
+    "nombre_representante_legal": "Jose Pablo de Anleu",
+    "email": "cris@rrrogue.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Píxeles Perfectos S,A.",
+    "nombre_representante_legal": "Jose Pablo de Anleu",
+    "email": "cris@rrrogue.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Píxeles Perfectos S,A.",
     "nombre_representante_legal": "Jose Pablo de Anleu",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "6e67c99125b8e645f7afd1eb91c3760913475b62401b9241fd09a011b5269bca",
+  "auditTrail": [
+    {
+      "eventId": "1a7d1fee-07a0-4060-acc7-febade3ddff5",
+      "uid": "103650105",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T14:59:19.514Z",
+      "timestampLocal": "2026-12-03T14:59:19.514Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.121.193.197",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=103650105&nombre_proveedor_razon_social=P%C3%ADxeles+Perfectos+S%2CA.&nombre_representante_legal=Jose+Pablo+de+Anleu+&email=cris%40rrrogue.com",
+      "previousEventHash": null,
+      "documentHash": "6e67c99125b8e645f7afd1eb91c3760913475b62401b9241fd09a011b5269bca",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "4321bd7585ad2d9baf3e3c6988e60a492ab7cf6864615efbca8ce0bcdd6fbea5"
+    },
+    {
+      "eventId": "b54a5680-16ec-47cd-acaa-b43d5719393f",
+      "uid": "103650105",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T14:59:19.514Z",
+      "timestampLocal": "2026-12-03T14:59:19.514Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.121.193.197",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=103650105&nombre_proveedor_razon_social=P%C3%ADxeles+Perfectos+S%2CA.&nombre_representante_legal=Jose+Pablo+de+Anleu+&email=cris%40rrrogue.com",
+      "previousEventHash": "4321bd7585ad2d9baf3e3c6988e60a492ab7cf6864615efbca8ce0bcdd6fbea5",
+      "documentHash": "6e67c99125b8e645f7afd1eb91c3760913475b62401b9241fd09a011b5269bca",
+      "metadata": {
+        "proveedor": "Píxeles Perfectos S,A.",
+        "representante": "Jose Pablo de Anleu"
+      },
+      "eventHash": "7193d28953bd5284bd94f5d91317031a9365e01767bf28dbc9a7e0717f35f9ec"
+    }
+  ]
 }
