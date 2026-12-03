@@ -3,8 +3,18 @@
   "declarationId": "8d5506e1-f5d8-4239-b2b3-5c6a9066a20b",
   "token": "89381975-d48b-4461-86a5-4bd9738ba1b7",
   "createdAt": "2026-12-03T16:57:15.803Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "LUCAS DUAART LTDA",
+    "nombre_representante_legal": "LUCAS DUARTE PEIXOTO ANSELME",
+    "email": "contatolucasduart@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "LUCAS DUAART LTDA",
+    "nombre_representante_legal": "LUCAS DUARTE PEIXOTO ANSELME",
+    "email": "contatolucasduart@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "LUCAS DUAART LTDA",
     "nombre_representante_legal": "LUCAS DUARTE PEIXOTO ANSELME",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "5f76bd3d48cd68a7669956eb247ccd65a39f88820c93d47dfb6a45c98e16d991",
+  "auditTrail": [
+    {
+      "eventId": "848e8d67-d318-4f65-8137-8a510e8e5f9b",
+      "uid": "51.856.471/0001-37",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T16:57:23.947Z",
+      "timestampLocal": "2026-12-03T16:57:23.947Z",
+      "timezone": "UTC+0",
+      "ipAddress": "170.238.191.125",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=51.856.471%2F0001-37&nombre_proveedor_razon_social=LUCAS+DUAART+LTDA&nombre_representante_legal=LUCAS+DUARTE+PEIXOTO+ANSELME&email=contatolucasduart%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "5f76bd3d48cd68a7669956eb247ccd65a39f88820c93d47dfb6a45c98e16d991",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "49c947c0d5fcdf1369636597247ea212f41f155cd369a86da8620ce81c225367"
+    },
+    {
+      "eventId": "2199f75e-7f65-49e6-94b1-4131e62ed8ce",
+      "uid": "51.856.471/0001-37",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T16:57:23.947Z",
+      "timestampLocal": "2026-12-03T16:57:23.947Z",
+      "timezone": "UTC+0",
+      "ipAddress": "170.238.191.125",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=51.856.471%2F0001-37&nombre_proveedor_razon_social=LUCAS+DUAART+LTDA&nombre_representante_legal=LUCAS+DUARTE+PEIXOTO+ANSELME&email=contatolucasduart%40gmail.com",
+      "previousEventHash": "49c947c0d5fcdf1369636597247ea212f41f155cd369a86da8620ce81c225367",
+      "documentHash": "5f76bd3d48cd68a7669956eb247ccd65a39f88820c93d47dfb6a45c98e16d991",
+      "metadata": {
+        "proveedor": "LUCAS DUAART LTDA",
+        "representante": "LUCAS DUARTE PEIXOTO ANSELME"
+      },
+      "eventHash": "814c04913976e8aaacf2aa0eb8215145d863829690b6314f390b42df4ea87e66"
+    }
+  ]
 }
