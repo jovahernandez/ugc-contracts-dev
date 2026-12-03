@@ -3,8 +3,18 @@
   "declarationId": "d2d2a62f-900a-4285-a083-4ba26df1673a",
   "token": "05bfc5b3-0d52-49c2-a706-821d23ed2650",
   "createdAt": "2026-12-03T21:00:04.200Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "RESIDENT FILMS SA DE CV",
+    "nombre_representante_legal": "MAURICIO CISNEROS AGUIRRE",
+    "email": "alejandra_cuauhtemoc@hotmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "RESIDENT FILMS SA DE CV",
+    "nombre_representante_legal": "MAURICIO CISNEROS AGUIRRE",
+    "email": "alejandra_cuauhtemoc@hotmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "RESIDENT FILMS SA DE CV",
     "nombre_representante_legal": "MAURICIO CISNEROS AGUIRRE",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "2a75c47eda38d239eec9a6dd163770bf96f5c3abb555feea9953ce8a70ab879e",
+  "auditTrail": [
+    {
+      "eventId": "6b97864e-9a9e-443b-bb19-86375fd3e133",
+      "uid": "RFI111208GM9",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T21:00:30.215Z",
+      "timestampLocal": "2026-12-03T21:00:30.215Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.217.80.65",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RFI111208GM9&nombre_proveedor_razon_social=RESIDENT+FILMS+SA+DE+CV&nombre_representante_legal=MAURICIO+CISNEROS+AGUIRRE&email=alejandra_cuauhtemoc%40hotmail.com",
+      "previousEventHash": null,
+      "documentHash": "2a75c47eda38d239eec9a6dd163770bf96f5c3abb555feea9953ce8a70ab879e",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "062d8d02cba1db02a59e065aeef09b46ffea47f7d69bf979c9e2f39e600f4143"
+    },
+    {
+      "eventId": "ca4950fc-5b92-4c50-9c17-41b844ed5f3f",
+      "uid": "RFI111208GM9",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T21:00:30.216Z",
+      "timestampLocal": "2026-12-03T21:00:30.216Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.217.80.65",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RFI111208GM9&nombre_proveedor_razon_social=RESIDENT+FILMS+SA+DE+CV&nombre_representante_legal=MAURICIO+CISNEROS+AGUIRRE&email=alejandra_cuauhtemoc%40hotmail.com",
+      "previousEventHash": "062d8d02cba1db02a59e065aeef09b46ffea47f7d69bf979c9e2f39e600f4143",
+      "documentHash": "2a75c47eda38d239eec9a6dd163770bf96f5c3abb555feea9953ce8a70ab879e",
+      "metadata": {
+        "proveedor": "RESIDENT FILMS SA DE CV",
+        "representante": "MAURICIO CISNEROS AGUIRRE"
+      },
+      "eventHash": "abd70ad50ba74c11a02064affb2ae0a6cefe281a0be62e24bd367883a40460c6"
+    }
+  ]
 }
