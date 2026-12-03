@@ -3,8 +3,18 @@
   "declarationId": "30b6c189-2387-4fcb-bb38-99cf0a226d67",
   "token": "15d12590-5431-4322-bef7-d0e4ec8d85c9",
   "createdAt": "2026-12-03T13:22:38.751Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Camilla de Lucas Produes Artísticas Ltda",
+    "nombre_representante_legal": "Camilla Jesus Santos de Lucas",
+    "email": "contato@camilladelucas.com.br"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Camilla de Lucas Produes Artísticas Ltda",
+    "nombre_representante_legal": "Camilla Jesus Santos de Lucas",
+    "email": "contato@camilladelucas.com.br"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Camilla de Lucas Produes Artísticas Ltda",
     "nombre_representante_legal": "Camilla Jesus Santos de Lucas",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "d6c1891e8afd302d347ef4b97685ada0325091cb4b52c4ee0a157677ffe22be3",
+  "auditTrail": [
+    {
+      "eventId": "e32a2478-c738-4fd3-98f4-d3256a74f27e",
+      "uid": "29.126.245/0001-41",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T13:22:44.298Z",
+      "timestampLocal": "2026-12-03T13:22:44.298Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=29.126.245%2F0001-41&nombre_proveedor_razon_social=Camilla+de+Lucas+Produes+Art%C3%ADsticas+Ltda&nombre_representante_legal=+Camilla+Jesus+Santos+de+Lucas&email=contato%40camilladelucas.com.br",
+      "previousEventHash": null,
+      "documentHash": "d6c1891e8afd302d347ef4b97685ada0325091cb4b52c4ee0a157677ffe22be3",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "64e9745519041e296a8861f05da23e3f7f5001441f6f881ad5b8a7885b781480"
+    },
+    {
+      "eventId": "8a7212aa-a08d-43b1-b6f2-2a55048ec51d",
+      "uid": "29.126.245/0001-41",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T13:22:44.299Z",
+      "timestampLocal": "2026-12-03T13:22:44.299Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=29.126.245%2F0001-41&nombre_proveedor_razon_social=Camilla+de+Lucas+Produes+Art%C3%ADsticas+Ltda&nombre_representante_legal=+Camilla+Jesus+Santos+de+Lucas&email=contato%40camilladelucas.com.br",
+      "previousEventHash": "64e9745519041e296a8861f05da23e3f7f5001441f6f881ad5b8a7885b781480",
+      "documentHash": "d6c1891e8afd302d347ef4b97685ada0325091cb4b52c4ee0a157677ffe22be3",
+      "metadata": {
+        "proveedor": "Camilla de Lucas Produes Artísticas Ltda",
+        "representante": "Camilla Jesus Santos de Lucas"
+      },
+      "eventHash": "c22a20a2abcbd8096bfe6b4956efedaadbc81978aefba51f3f52dcd686e300f6"
+    }
+  ]
 }
