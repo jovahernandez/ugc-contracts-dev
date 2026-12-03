@@ -3,7 +3,7 @@
   "declarationId": "30b6c189-2387-4fcb-bb38-99cf0a226d67",
   "token": "15d12590-5431-4322-bef7-d0e4ec8d85c9",
   "createdAt": "2026-12-03T13:22:38.751Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "Camilla de Lucas Produes Artísticas Ltda",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Camilla Jesus Santos de Lucas",
     "email": "contato@camilladelucas.com.br"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "d6c1891e8afd302d347ef4b97685ada0325091cb4b52c4ee0a157677ffe22be3",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-03T13:23:13.129Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/29.126.245%2F0001-41",
+  "signatureMetadata": {
+    "ip": "191.8.219.181",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-03T13:23:16.450Z",
+    "signedAtLocal": "2026-12-03T10:23:16.450Z"
+  },
+  "documentHash": "39280f6d16e24938ec59412c3ade30603535cdcc0903d536a314f191fa250055",
   "auditTrail": [
     {
       "eventId": "e32a2478-c738-4fd3-98f4-d3256a74f27e",
@@ -66,6 +74,49 @@
         "representante": "Camilla Jesus Santos de Lucas"
       },
       "eventHash": "c22a20a2abcbd8096bfe6b4956efedaadbc81978aefba51f3f52dcd686e300f6"
+    },
+    {
+      "eventId": "3d73cd00-6e45-4cd4-acbe-f6fd9c14b083",
+      "uid": "29.126.245/0001-41",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T13:22:47.099Z",
+      "timestampLocal": "2026-12-03T13:22:47.099Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=29.126.245%2F0001-41&nombre_proveedor_razon_social=Camilla+de+Lucas+Produes+Art%C3%ADsticas+Ltda&nombre_representante_legal=+Camilla+Jesus+Santos+de+Lucas&email=contato%40camilladelucas.com.br",
+      "previousEventHash": "c22a20a2abcbd8096bfe6b4956efedaadbc81978aefba51f3f52dcd686e300f6",
+      "documentHash": "d6c1891e8afd302d347ef4b97685ada0325091cb4b52c4ee0a157677ffe22be3",
+      "eventHash": "52bd3ab03c2cf45eee7f3d7c4cf9e8c470ec576c5568238b35a5bc0a64daf115"
+    },
+    {
+      "eventId": "6e455f82-2bc1-4025-b227-42a50487037f",
+      "uid": "29.126.245/0001-41",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-03T13:23:16.450Z",
+      "timestampLocal": "2026-12-03T10:23:16.450Z",
+      "timezone": "UTC-3",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/15d12590-5431-4322-bef7-d0e4ec8d85c9",
+      "previousEventHash": "52bd3ab03c2cf45eee7f3d7c4cf9e8c470ec576c5568238b35a5bc0a64daf115",
+      "documentHash": "39280f6d16e24938ec59412c3ade30603535cdcc0903d536a314f191fa250055",
+      "signatureHash": "fb6ee964f7f2c35d7a6d1b046ce66d3ef4dc1c9ad6d5486383ba7a93b2c6fb24",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-03T10:23:13.129Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "1bb682909d63a4b1436bb2a9343a0f70410b4ecd0067518c21e2f8dc567b01ea"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-03T13:23:16.673Z"
+  }
 }
