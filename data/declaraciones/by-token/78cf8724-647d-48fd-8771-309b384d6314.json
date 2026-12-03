@@ -3,7 +3,7 @@
   "declarationId": "a9ca65d6-36b1-4279-81af-4706ec177d6e",
   "token": "78cf8724-647d-48fd-8771-309b384d6314",
   "createdAt": "2026-12-01T01:01:26.759Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Alejandra Hoyos Basurto",
@@ -25,10 +25,45 @@
     "nombre_representante_legal": "Alejandra Hoyos Basurto",
     "email": "aleho102@hotmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "af5b3a448d8ed2fe4451c9cbf9b009f60afe40ce36f215967df8d35dd781770f",
+  "personaAutorizada": null,
+  "tieneConflicto": true,
+  "conflicto": {
+    "categorias": [
+      {
+        "aplica": true,
+        "persona": "María Teresa Velasco Basurto",
+        "relacion": "Familiar",
+        "descripcion": "Primas"
+      },
+      {
+        "aplica": false,
+        "persona": "",
+        "relacion": "",
+        "descripcion": ""
+      },
+      {
+        "aplica": false,
+        "persona": "",
+        "relacion": "",
+        "descripcion": ""
+      },
+      {
+        "aplica": false,
+        "persona": "",
+        "relacion": "",
+        "descripcion": ""
+      }
+    ]
+  },
+  "signedAt": "2026-12-03T00:53:35.937Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/HOBA760201SH0",
+  "signatureMetadata": {
+    "ip": "200.68.173.118",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-03T00:53:39.421Z",
+    "signedAtLocal": "2026-12-02T18:53:39.421Z"
+  },
+  "documentHash": "02318e529686ce7dc2cf990cdf44e98d1d71bc6a14e53547cf9dccdde6757260",
   "auditTrail": [
     {
       "eventId": "f067cb34-0322-4f49-b682-58a0a49b35c4",
@@ -66,6 +101,91 @@
         "representante": "Alejandra Hoyos Basurto"
       },
       "eventHash": "6b6cc5de985fbb386da7da7840d5c31cc0623df580174d5bcf835a1ddff9022f"
+    },
+    {
+      "eventId": "2fa665ae-d50c-44b1-a064-80b3aacae706",
+      "uid": "HOBA760201SH0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-01T01:01:37.899Z",
+      "timestampLocal": "2026-12-01T01:01:37.899Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.68.190.75",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=HOBA760201SH0&nombre_proveedor_razon_social=Alejandra+Hoyos+Basurto&nombre_representante_legal=Alejandra+Hoyos+Basurto&email=aleho102%40hotmail.com",
+      "previousEventHash": "6b6cc5de985fbb386da7da7840d5c31cc0623df580174d5bcf835a1ddff9022f",
+      "documentHash": "af5b3a448d8ed2fe4451c9cbf9b009f60afe40ce36f215967df8d35dd781770f",
+      "eventHash": "c145f858d319ec288e6eaa5a06a31e3c5630bd9938a4d213e6fac94b6c2a21ec"
+    },
+    {
+      "eventId": "a9a7b1f6-e801-45d3-b4ab-287a9500380a",
+      "uid": "HOBA760201SH0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T00:51:40.093Z",
+      "timestampLocal": "2026-12-03T00:51:40.093Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.68.173.118",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "c145f858d319ec288e6eaa5a06a31e3c5630bd9938a4d213e6fac94b6c2a21ec",
+      "documentHash": "af5b3a448d8ed2fe4451c9cbf9b009f60afe40ce36f215967df8d35dd781770f",
+      "eventHash": "471f809ae7f003ee5fe0942427de33c2be675d0d7a7329ff5ef6ec4297243651"
+    },
+    {
+      "eventId": "9be8a690-7e20-46c8-a6c3-553c82325a11",
+      "uid": "HOBA760201SH0",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-03T00:53:39.421Z",
+      "timestampLocal": "2026-12-02T18:53:39.421Z",
+      "timezone": "UTC-6",
+      "ipAddress": "200.68.173.118",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/78cf8724-647d-48fd-8771-309b384d6314",
+      "previousEventHash": "471f809ae7f003ee5fe0942427de33c2be675d0d7a7329ff5ef6ec4297243651",
+      "documentHash": "02318e529686ce7dc2cf990cdf44e98d1d71bc6a14e53547cf9dccdde6757260",
+      "signatureHash": "931fcd20f2bf04828c55b7185df6fd005473697434217ae054461758e7c6f454",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-02T18:53:35.937Z",
+        "tieneConflicto": true,
+        "conflicto": {
+          "categorias": [
+            {
+              "aplica": true,
+              "persona": "María Teresa Velasco Basurto",
+              "relacion": "Familiar",
+              "descripcion": "Primas"
+            },
+            {
+              "aplica": false,
+              "persona": "",
+              "relacion": "",
+              "descripcion": ""
+            },
+            {
+              "aplica": false,
+              "persona": "",
+              "relacion": "",
+              "descripcion": ""
+            },
+            {
+              "aplica": false,
+              "persona": "",
+              "relacion": "",
+              "descripcion": ""
+            }
+          ]
+        }
+      },
+      "eventHash": "496869eec14421e1be58fac5d56b969d1c09e47964dac534c0e0149441677faa"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-12-03T00:53:39.619Z"
+  }
 }
