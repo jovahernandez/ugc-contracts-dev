@@ -3,7 +3,7 @@
   "declarationId": "007e4110-3a1f-4b48-abb4-9540a80e84da",
   "token": "395a22a7-73f5-4597-acbf-199a6d2e2412",
   "createdAt": "2026-12-03T22:13:54.977Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "RESIDENT FILMS SA DE CV",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "MAURICIO CISNEROS AGUIRRE",
     "email": "alejandra_cuauhtemoc@hotmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "eaeb1da32ae3b6685120a7b70c4f76206ee21e030d029d91af833fd49a1462de",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-03T22:15:01.674Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/RFI111208GM9",
+  "signatureMetadata": {
+    "ip": "187.190.144.11",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-03T22:15:07.496Z",
+    "signedAtLocal": "2026-12-03T16:15:07.496Z"
+  },
+  "documentHash": "ae9cec1b0d192ef973256b61c2df612d3566fa6c785c406dd8c08fdb76dd4519",
   "auditTrail": [
     {
       "eventId": "72ca158e-0fa6-4748-ba2c-fec1315aec07",
@@ -214,6 +222,101 @@
         "representante": "MAURICIO CISNEROS AGUIRRE"
       },
       "eventHash": "a90a0447a9ca2c31e10a09bee785ada40badd68cb078947ea8bcee2841216878"
+    },
+    {
+      "eventId": "4ccd8fbb-e08f-4985-b4cf-e16f39301149",
+      "uid": "RFI111208GM9",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T22:14:08.935Z",
+      "timestampLocal": "2026-12-03T22:14:08.935Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.144.11",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RFI111208GM9&nombre_proveedor_razon_social=RESIDENT+FILMS+SA+DE+CV&nombre_representante_legal=MAURICIO+CISNEROS+AGUIRRE&email=alejandra_cuauhtemoc%40hotmail.com",
+      "previousEventHash": "a90a0447a9ca2c31e10a09bee785ada40badd68cb078947ea8bcee2841216878",
+      "documentHash": "eaeb1da32ae3b6685120a7b70c4f76206ee21e030d029d91af833fd49a1462de",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "66d4fbc65f75b24ca4e35530f58c5290decf104960725168d6c5d9d8c7f990eb"
+    },
+    {
+      "eventId": "febac33e-245f-4fcc-b5b1-f4df6c684ea0",
+      "uid": "RFI111208GM9",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T22:14:08.935Z",
+      "timestampLocal": "2026-12-03T22:14:08.935Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.144.11",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RFI111208GM9&nombre_proveedor_razon_social=RESIDENT+FILMS+SA+DE+CV&nombre_representante_legal=MAURICIO+CISNEROS+AGUIRRE&email=alejandra_cuauhtemoc%40hotmail.com",
+      "previousEventHash": "66d4fbc65f75b24ca4e35530f58c5290decf104960725168d6c5d9d8c7f990eb",
+      "documentHash": "eaeb1da32ae3b6685120a7b70c4f76206ee21e030d029d91af833fd49a1462de",
+      "metadata": {
+        "proveedor": "RESIDENT FILMS SA DE CV",
+        "representante": "MAURICIO CISNEROS AGUIRRE"
+      },
+      "eventHash": "b512f6f45fef306d9beb8f42c47a020a41df99f293724beccd4abd2511a996f0"
+    },
+    {
+      "eventId": "cc082c41-d94a-4cd1-b153-ab1684a76ce3",
+      "uid": "RFI111208GM9",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T22:14:11.214Z",
+      "timestampLocal": "2026-12-03T22:14:11.214Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.144.11",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RFI111208GM9&nombre_proveedor_razon_social=RESIDENT+FILMS+SA+DE+CV&nombre_representante_legal=MAURICIO+CISNEROS+AGUIRRE&email=alejandra_cuauhtemoc%40hotmail.com",
+      "previousEventHash": "b512f6f45fef306d9beb8f42c47a020a41df99f293724beccd4abd2511a996f0",
+      "documentHash": "eaeb1da32ae3b6685120a7b70c4f76206ee21e030d029d91af833fd49a1462de",
+      "eventHash": "b629b987fbd2f490e69afd41e1f0856e35c39f9cb2a21a944144cd476bdf6e2d"
+    },
+    {
+      "eventId": "9a20d997-c789-41ab-ab55-8b362e54d7fb",
+      "uid": "RFI111208GM9",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T22:14:26.200Z",
+      "timestampLocal": "2026-12-03T22:14:26.200Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.217.80.65",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "b629b987fbd2f490e69afd41e1f0856e35c39f9cb2a21a944144cd476bdf6e2d",
+      "documentHash": "eaeb1da32ae3b6685120a7b70c4f76206ee21e030d029d91af833fd49a1462de",
+      "eventHash": "8dc9b40aec78b0d62453d5c9e78764aa6fbbfa94a71c8b016bfb1516eb6ef767"
+    },
+    {
+      "eventId": "3b782099-0b1c-46e5-9b80-e91729cc3a69",
+      "uid": "RFI111208GM9",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-03T22:15:07.496Z",
+      "timestampLocal": "2026-12-03T16:15:07.496Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.190.144.11",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/395a22a7-73f5-4597-acbf-199a6d2e2412",
+      "previousEventHash": "8dc9b40aec78b0d62453d5c9e78764aa6fbbfa94a71c8b016bfb1516eb6ef767",
+      "documentHash": "ae9cec1b0d192ef973256b61c2df612d3566fa6c785c406dd8c08fdb76dd4519",
+      "signatureHash": "12a51e4e99869074905939432fb4f2557448d4472fb0452f501f2b91bd3e5ef3",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-03T16:15:01.674Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "16858ec29a62a0c257fb9e55b124ff3da7b7dd999aa32f9306a32ffbbca78b3e"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 15,
+    "verifiedAt": "2026-12-03T22:15:07.887Z"
+  }
 }
