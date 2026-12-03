@@ -3,8 +3,18 @@
   "declarationId": "98c55a87-a853-4836-a6c1-7448ae3f206d",
   "token": "32e569c0-266e-4cd1-98c5-b4aa9096c8a6",
   "createdAt": "2026-12-03T19:28:24.895Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "53.827.046 Douglas Henrique Belotto Emiliano",
+    "nombre_representante_legal": "Douglas Henrique Belotto Emiliano",
+    "email": "douglas@partiumaringa.com.br"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "53.827.046 Douglas Henrique Belotto Emiliano",
+    "nombre_representante_legal": "Douglas Henrique Belotto Emiliano",
+    "email": "douglas@partiumaringa.com.br"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "53.827.046 Douglas Henrique Belotto Emiliano",
     "nombre_representante_legal": "Douglas Henrique Belotto Emiliano",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "6a41d2cfe60bcab29e28172019c69c3a4de39946ffe7a27dc070acbfe7ecb075",
+  "auditTrail": [
+    {
+      "eventId": "da9ef20d-dadc-430e-871d-fa9800f63fa0",
+      "uid": "53.827.046/0001-45",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T19:28:31.053Z",
+      "timestampLocal": "2026-12-03T19:28:31.053Z",
+      "timezone": "UTC+0",
+      "ipAddress": "160.20.204.186",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7,gl;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=53.827.046%2F0001-45&nombre_proveedor_razon_social=53.827.046+Douglas+Henrique+Belotto+Emiliano&nombre_representante_legal=Douglas+Henrique+Belotto+Emiliano&email=douglas%40partiumaringa.com.br",
+      "previousEventHash": null,
+      "documentHash": "6a41d2cfe60bcab29e28172019c69c3a4de39946ffe7a27dc070acbfe7ecb075",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "daaf1baa33dca3cb5a95e4140df71a7f19b3cdb77c4f46cd17c6e5c67d590add"
+    },
+    {
+      "eventId": "4fc780c1-9f50-4085-b22d-7116a82852a7",
+      "uid": "53.827.046/0001-45",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T19:28:31.053Z",
+      "timestampLocal": "2026-12-03T19:28:31.053Z",
+      "timezone": "UTC+0",
+      "ipAddress": "160.20.204.186",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7,gl;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=53.827.046%2F0001-45&nombre_proveedor_razon_social=53.827.046+Douglas+Henrique+Belotto+Emiliano&nombre_representante_legal=Douglas+Henrique+Belotto+Emiliano&email=douglas%40partiumaringa.com.br",
+      "previousEventHash": "daaf1baa33dca3cb5a95e4140df71a7f19b3cdb77c4f46cd17c6e5c67d590add",
+      "documentHash": "6a41d2cfe60bcab29e28172019c69c3a4de39946ffe7a27dc070acbfe7ecb075",
+      "metadata": {
+        "proveedor": "53.827.046 Douglas Henrique Belotto Emiliano",
+        "representante": "Douglas Henrique Belotto Emiliano"
+      },
+      "eventHash": "f6f442e4e3a5bf55b80d84bec48e7008ad147f958d8e367874a92a0ec3aa5fc3"
+    }
+  ]
 }
