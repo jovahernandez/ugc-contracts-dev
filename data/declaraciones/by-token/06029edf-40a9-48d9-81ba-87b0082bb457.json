@@ -3,8 +3,18 @@
   "declarationId": "d61c8619-763c-4529-a111-2c428e2be869",
   "token": "06029edf-40a9-48d9-81ba-87b0082bb457",
   "createdAt": "2026-12-03T14:21:46.185Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Gabriel de Jesús jaramillo Hernández",
+    "nombre_representante_legal": "Gabriel Jaramillo",
+    "email": "jaramillo7993@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Gabriel de Jesús jaramillo Hernández",
+    "nombre_representante_legal": "Gabriel Jaramillo",
+    "email": "jaramillo7993@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Gabriel de Jesús jaramillo Hernández",
     "nombre_representante_legal": "Gabriel Jaramillo",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "7a56d98e1b0368ed44998cd88b73e631ac70323d9ada57db3c93a80cf8102591",
+  "auditTrail": [
+    {
+      "eventId": "c4dbb0ad-7b4b-4dc9-8bd1-f009ff5b306c",
+      "uid": "76201341",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T14:21:53.970Z",
+      "timestampLocal": "2026-12-03T14:21:53.970Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.106.222.43",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-GB,en-US;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "7a56d98e1b0368ed44998cd88b73e631ac70323d9ada57db3c93a80cf8102591",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "43c20c0379036c9350f2650cc8a5300d66268796c96cd1d98f18307828d9d9a4"
+    },
+    {
+      "eventId": "143bb5b2-7419-4bb2-bfb0-42c1e5dd05a4",
+      "uid": "76201341",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T14:21:53.970Z",
+      "timestampLocal": "2026-12-03T14:21:53.970Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.106.222.43",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-GB,en-US;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "43c20c0379036c9350f2650cc8a5300d66268796c96cd1d98f18307828d9d9a4",
+      "documentHash": "7a56d98e1b0368ed44998cd88b73e631ac70323d9ada57db3c93a80cf8102591",
+      "metadata": {
+        "proveedor": "Gabriel de Jesús jaramillo Hernández",
+        "representante": "Gabriel Jaramillo"
+      },
+      "eventHash": "bd47835970fa766cce986153653ef90ad0e85cf934dd2d661f87d25892f72d2b"
+    }
+  ]
 }
