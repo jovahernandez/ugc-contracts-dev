@@ -3,8 +3,18 @@
   "declarationId": "a05e916a-be08-44d9-89ff-d6e80922c308",
   "token": "7f8c3f87-75c2-47f2-b61e-6ccbd894de48",
   "createdAt": "2026-12-03T20:19:38.750Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "TATIANA ZULUAGA LASERNA PRODUCCION Y REPRESENTACION SAS",
+    "nombre_representante_legal": "Tatiana Augusta Zuluaga laserna",
+    "email": "director.contable@tzl.com.co"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "TATIANA ZULUAGA LASERNA PRODUCCION Y REPRESENTACION SAS",
+    "nombre_representante_legal": "Tatiana Augusta Zuluaga laserna",
+    "email": "director.contable@tzl.com.co"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "TATIANA ZULUAGA LASERNA PRODUCCION Y REPRESENTACION SAS",
     "nombre_representante_legal": "Tatiana Augusta Zuluaga laserna",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "56381f128db2406ce0689cdae7278fb63b37a05afa151be68e01e72d3b690ca4",
+  "auditTrail": [
+    {
+      "eventId": "dbeea749-dc07-4eff-b55a-09c1f89ac379",
+      "uid": "900350625",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-03T20:19:46.824Z",
+      "timestampLocal": "2026-12-03T20:19:46.824Z",
+      "timezone": "UTC+0",
+      "ipAddress": "152.203.182.158",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=900350625&nombre_proveedor_razon_social=TATIANA+ZULUAGA+LASERNA+PRODUCCION+Y+REPRESENTACION+SAS+&nombre_representante_legal=Tatiana+Augusta+Zuluaga+laserna+&email=director.contable%40tzl.com.co",
+      "previousEventHash": null,
+      "documentHash": "56381f128db2406ce0689cdae7278fb63b37a05afa151be68e01e72d3b690ca4",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "aef2ac566318c5cd362ddc9cbdf2ce95fadca4585833639b5e7451e65057baed"
+    },
+    {
+      "eventId": "3e7f4a78-6d41-4af9-a471-6e1100527946",
+      "uid": "900350625",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-03T20:19:46.824Z",
+      "timestampLocal": "2026-12-03T20:19:46.824Z",
+      "timezone": "UTC+0",
+      "ipAddress": "152.203.182.158",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=900350625&nombre_proveedor_razon_social=TATIANA+ZULUAGA+LASERNA+PRODUCCION+Y+REPRESENTACION+SAS+&nombre_representante_legal=Tatiana+Augusta+Zuluaga+laserna+&email=director.contable%40tzl.com.co",
+      "previousEventHash": "aef2ac566318c5cd362ddc9cbdf2ce95fadca4585833639b5e7451e65057baed",
+      "documentHash": "56381f128db2406ce0689cdae7278fb63b37a05afa151be68e01e72d3b690ca4",
+      "metadata": {
+        "proveedor": "TATIANA ZULUAGA LASERNA PRODUCCION Y REPRESENTACION SAS",
+        "representante": "Tatiana Augusta Zuluaga laserna"
+      },
+      "eventHash": "e1481ad3254238d68e196f07a10350ec504a3520cc6161aadb752f8e8de8ce51"
+    }
+  ]
 }
