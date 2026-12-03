@@ -3,7 +3,7 @@
   "declarationId": "a05e916a-be08-44d9-89ff-d6e80922c308",
   "token": "7f8c3f87-75c2-47f2-b61e-6ccbd894de48",
   "createdAt": "2026-12-03T20:19:38.750Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "TATIANA ZULUAGA LASERNA PRODUCCION Y REPRESENTACION SAS",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Tatiana Augusta Zuluaga laserna",
     "email": "director.contable@tzl.com.co"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "168e139b7fe14acde667a7c53787c0ec892688115219207eeb25f16668b3106a",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-03T20:22:22.904Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/900350625",
+  "signatureMetadata": {
+    "ip": "179.33.139.247",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-03T20:22:26.406Z",
+    "signedAtLocal": "2026-12-03T15:22:26.406Z"
+  },
+  "documentHash": "ca6846720e1023f841af7c1971ce980ce8ba194f2743803209beccd15bd676e2",
   "auditTrail": [
     {
       "eventId": "dbeea749-dc07-4eff-b55a-09c1f89ac379",
@@ -140,6 +148,79 @@
         "representante": "Tatiana Augusta Zuluaga laserna"
       },
       "eventHash": "d45dff01fdf9d18743755adf92925a636a7a448f00f164c69a04ff8300a1470c"
+    },
+    {
+      "eventId": "e90149fb-30c6-4667-b815-aa78470a23d2",
+      "uid": "900350625",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T20:19:55.984Z",
+      "timestampLocal": "2026-12-03T20:19:55.984Z",
+      "timezone": "UTC+0",
+      "ipAddress": "152.203.182.158",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=900350625&nombre_proveedor_razon_social=TATIANA+ZULUAGA+LASERNA+PRODUCCION+Y+REPRESENTACION+SAS+&nombre_representante_legal=Tatiana+Augusta+Zuluaga+laserna+&email=director.contable%40tzl.com.co",
+      "previousEventHash": "d45dff01fdf9d18743755adf92925a636a7a448f00f164c69a04ff8300a1470c",
+      "documentHash": "168e139b7fe14acde667a7c53787c0ec892688115219207eeb25f16668b3106a",
+      "eventHash": "884f7668ecade420ddaf3d2ed5cb5e909e65fa24e9c81b3466cd9487e1ca5918"
+    },
+    {
+      "eventId": "522794e1-9dd3-4e1a-9eaa-02e6508072e1",
+      "uid": "900350625",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T20:21:53.985Z",
+      "timestampLocal": "2026-12-03T20:21:53.985Z",
+      "timezone": "UTC+0",
+      "ipAddress": "179.33.139.247",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "884f7668ecade420ddaf3d2ed5cb5e909e65fa24e9c81b3466cd9487e1ca5918",
+      "documentHash": "168e139b7fe14acde667a7c53787c0ec892688115219207eeb25f16668b3106a",
+      "eventHash": "20dd44ca54ba9ddd3c4b8ea89aab32ce8f3b012a9a7feed73b3d351be2848466"
+    },
+    {
+      "eventId": "de2f48aa-63c9-4d7a-abf7-8a0a33d8531f",
+      "uid": "900350625",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T20:22:05.141Z",
+      "timestampLocal": "2026-12-03T20:22:05.141Z",
+      "timezone": "UTC+0",
+      "ipAddress": "179.33.139.247",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "20dd44ca54ba9ddd3c4b8ea89aab32ce8f3b012a9a7feed73b3d351be2848466",
+      "documentHash": "168e139b7fe14acde667a7c53787c0ec892688115219207eeb25f16668b3106a",
+      "eventHash": "5f6fc6b77bdb760eb0b7d28285dd04dfbcea90bcb729c81c1e5a685b7a1dc17a"
+    },
+    {
+      "eventId": "82a61e61-83b5-4d17-8df2-4bbbb614deef",
+      "uid": "900350625",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-03T20:22:26.407Z",
+      "timestampLocal": "2026-12-03T15:22:26.407Z",
+      "timezone": "UTC-5",
+      "ipAddress": "179.33.139.247",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "5f6fc6b77bdb760eb0b7d28285dd04dfbcea90bcb729c81c1e5a685b7a1dc17a",
+      "documentHash": "ca6846720e1023f841af7c1971ce980ce8ba194f2743803209beccd15bd676e2",
+      "signatureHash": "d467e5302bef06125ecec3163d4f3e88f4dccc723550de1572ca7140c5a71d8f",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-03T15:22:22.904Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "ad50d22a76714a5a431b0cd8ad6230db5b06e53d09ab481facfdf133ab4d2bbd"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 10,
+    "verifiedAt": "2026-12-03T20:22:26.751Z"
+  }
 }
