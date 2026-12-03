@@ -3,7 +3,7 @@
   "declarationId": "08c54c92-ece8-4339-9433-b1ae6b52a9a2",
   "token": "8b4612ba-9b3f-4a57-b3a6-81f0ce9d9fe5",
   "createdAt": "2026-12-03T12:45:31.057Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "Dushi Produes Ltda",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Ana Carolina Rezende Rocha",
     "email": "anacarolinarezenderocha@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "9d00331e8535d2c72bf709d015120f1b191c6011956fd50bd5de3d0d87fe4a8a",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-03T12:46:59.485Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/42.834.016%2F0001-40",
+  "signatureMetadata": {
+    "ip": "191.8.219.181",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-03T12:47:03.021Z",
+    "signedAtLocal": "2026-12-03T09:47:03.021Z"
+  },
+  "documentHash": "e0faaabcc929da41f0d7f8592a32df137e9020509c804fd4814a84f75e49b6f3",
   "auditTrail": [
     {
       "eventId": "c37ca217-a307-43af-9925-ebd4e4e47c2a",
@@ -66,6 +74,64 @@
         "representante": "Ana Carolina Rezende Rocha"
       },
       "eventHash": "7e7edaa8b458cbbcd16882a7283aed1a45c1256263b8e4e19d45ac8236138475"
+    },
+    {
+      "eventId": "08f55ddc-a616-45bd-9c53-0eae0a3e3833",
+      "uid": "42.834.016/0001-40",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T12:45:42.010Z",
+      "timestampLocal": "2026-12-03T12:45:42.010Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=42.834.016%2F0001-40&nombre_proveedor_razon_social=Dushi+Produes+Ltda&nombre_representante_legal=Ana+Carolina+Rezende+Rocha&email=anacarolinarezenderocha%40gmail.com",
+      "previousEventHash": "7e7edaa8b458cbbcd16882a7283aed1a45c1256263b8e4e19d45ac8236138475",
+      "documentHash": "9d00331e8535d2c72bf709d015120f1b191c6011956fd50bd5de3d0d87fe4a8a",
+      "eventHash": "fbfc18fc74230354bc1521dedf290826b34f084194cf5886ed3cb04cc2e51a26"
+    },
+    {
+      "eventId": "f71a7efc-cbc2-473e-9b2f-128a181e5551",
+      "uid": "42.834.016/0001-40",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-03T12:46:32.893Z",
+      "timestampLocal": "2026-12-03T12:46:32.893Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "fbfc18fc74230354bc1521dedf290826b34f084194cf5886ed3cb04cc2e51a26",
+      "documentHash": "9d00331e8535d2c72bf709d015120f1b191c6011956fd50bd5de3d0d87fe4a8a",
+      "eventHash": "ccc82a42b42cfa1adefe18d16ef7cbe729ee3f799c5416a804f6ab58596d6be1"
+    },
+    {
+      "eventId": "529f54ab-2c34-4093-8f6e-c4bd8c2d0653",
+      "uid": "42.834.016/0001-40",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-03T12:47:03.021Z",
+      "timestampLocal": "2026-12-03T09:47:03.021Z",
+      "timezone": "UTC-3",
+      "ipAddress": "191.8.219.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/8b4612ba-9b3f-4a57-b3a6-81f0ce9d9fe5",
+      "previousEventHash": "ccc82a42b42cfa1adefe18d16ef7cbe729ee3f799c5416a804f6ab58596d6be1",
+      "documentHash": "e0faaabcc929da41f0d7f8592a32df137e9020509c804fd4814a84f75e49b6f3",
+      "signatureHash": "b11941666a7b2e9851b7fda245c72e524ef5879560a2b08bee517694550f8168",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-03T09:46:59.485Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "09073fa50c9078c0232164c2a3fd45c83dbb744b7d19ac6efaabb40849912613"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-12-03T12:47:03.284Z"
+  }
 }
