@@ -3,8 +3,18 @@
   "declarationId": "0b3bf1ea-7861-41dc-8571-412acfa897a2",
   "token": "7b8d2976-7041-455e-82e7-20db437dbc53",
   "createdAt": "2026-12-04T19:07:33.057Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Gillian",
+    "nombre_representante_legal": "-",
+    "email": "gilliansagardi@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Gillian",
+    "nombre_representante_legal": "-",
+    "email": "gilliansagardi@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Gillian",
     "nombre_representante_legal": "-",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "83df0b8b247ac374e6deb3cad2fa68b6907c567e01266d9181bb66659780126f",
+  "auditTrail": [
+    {
+      "eventId": "db1e3b85-3abd-4168-9a2b-45e0f6296e3e",
+      "uid": "SACG001031DF7",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-04T19:07:38.821Z",
+      "timestampLocal": "2026-12-04T19:07:38.821Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.145.10",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "83df0b8b247ac374e6deb3cad2fa68b6907c567e01266d9181bb66659780126f",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "eb4a56bcdafc2a093ac365f709998093aa042599933373a763d99ff8afeec12c"
+    },
+    {
+      "eventId": "0c3c59d0-cac9-4940-a218-340988e80c92",
+      "uid": "SACG001031DF7",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-04T19:07:38.821Z",
+      "timestampLocal": "2026-12-04T19:07:38.821Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.145.10",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "eb4a56bcdafc2a093ac365f709998093aa042599933373a763d99ff8afeec12c",
+      "documentHash": "83df0b8b247ac374e6deb3cad2fa68b6907c567e01266d9181bb66659780126f",
+      "metadata": {
+        "proveedor": "Gillian",
+        "representante": "-"
+      },
+      "eventHash": "73a05df52ab72616ec96b49fb85f14ed3beae96629132e5b6ce6fd27f82fdef5"
+    }
+  ]
 }
