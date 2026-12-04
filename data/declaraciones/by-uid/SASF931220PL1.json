@@ -3,7 +3,7 @@
   "declarationId": "aa7031de-5750-4a30-9ee6-b2c4f6a74e57",
   "token": "2c03fc16-7e89-4f58-9fde-0a1ddd5231aa",
   "createdAt": "2026-12-04T19:23:57.808Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "FRIDA SAHAGÚN SAUCEDO",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Frida Sahagún Saucedo",
     "email": "frida@FRIDASAHAGUN.COM"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "899d02368dcaa918e78bda420a3a37a229cd2c3b293b3df739c24196117c53ba",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-04T19:25:15.896Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/SASF931220PL1",
+  "signatureMetadata": {
+    "ip": "201.141.17.134",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-04T19:25:19.413Z",
+    "signedAtLocal": "2026-12-04T13:25:19.413Z"
+  },
+  "documentHash": "dbc4367e08dfb678ce4e923fc1f456970946c48d8c35ebdf9ee447c8927148e5",
   "auditTrail": [
     {
       "eventId": "a9263e7d-51a1-4143-ad51-748e5c238a7a",
@@ -66,6 +74,49 @@
         "representante": "Frida Sahagún Saucedo"
       },
       "eventHash": "a46fc81c90d1bbaaa1061a908d356b338e9f8034a938ac443d54cbe3484b79f8"
+    },
+    {
+      "eventId": "a3693a65-552e-4a8c-a871-34d25141cf26",
+      "uid": "SASF931220PL1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-04T19:24:14.325Z",
+      "timestampLocal": "2026-12-04T19:24:14.325Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.17.134",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "a46fc81c90d1bbaaa1061a908d356b338e9f8034a938ac443d54cbe3484b79f8",
+      "documentHash": "899d02368dcaa918e78bda420a3a37a229cd2c3b293b3df739c24196117c53ba",
+      "eventHash": "71ba66403acf9c90fc754eeccb3e0e270f6a4c3806631430b1b0519b20361b62"
+    },
+    {
+      "eventId": "2acbaea7-db34-4af4-9024-c4e238d2848c",
+      "uid": "SASF931220PL1",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-04T19:25:19.413Z",
+      "timestampLocal": "2026-12-04T13:25:19.413Z",
+      "timezone": "UTC-6",
+      "ipAddress": "201.141.17.134",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 26_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "71ba66403acf9c90fc754eeccb3e0e270f6a4c3806631430b1b0519b20361b62",
+      "documentHash": "dbc4367e08dfb678ce4e923fc1f456970946c48d8c35ebdf9ee447c8927148e5",
+      "signatureHash": "85020c56e44d2f3306a4a681811d1b159769aeecb7b83ff3cd9c247b624a30e5",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-04T13:25:15.896Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "caf8db7d93b37a3689f21deddc6002b7eb0123cbd6991e10597b650949cd17dc"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-04T19:25:19.591Z"
+  }
 }
