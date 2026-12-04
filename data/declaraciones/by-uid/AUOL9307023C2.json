@@ -3,7 +3,7 @@
   "declarationId": "ccc11982-ef44-46ff-8a75-47924a3acd7c",
   "token": "87a43385-9d34-4673-8dd9-a9729e6e9196",
   "createdAt": "2026-12-04T21:42:42.068Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "LUIS GENARO AGUILAR OLIVARES",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Luis Genaro Aguilar Olivares",
     "email": "genaro@jaloatodo.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "e35302d1acb725f4b79164c68f9a9d4a04cdbf966a3a07ac3384efbc7d248c84",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-04T21:44:53.682Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/AUOL9307023C2",
+  "signatureMetadata": {
+    "ip": "187.251.246.63",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-04T21:44:59.262Z",
+    "signedAtLocal": "2026-12-04T15:44:59.262Z"
+  },
+  "documentHash": "caf1610316cb121f4c1ce64193b3cf19582835b8e91ce107df83339da69b0c4a",
   "auditTrail": [
     {
       "eventId": "d8b73431-637a-40ab-b0d4-2ad1b430f14f",
@@ -140,6 +148,64 @@
         "representante": "Luis Genaro Aguilar Olivares"
       },
       "eventHash": "3d1e1d0fa76da8893650224b28b9c15cf19278555fd503c14aaf4d518901245b"
+    },
+    {
+      "eventId": "d8b03516-dc22-49b4-a5c2-f9a278d7b340",
+      "uid": "AUOL9307023C2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-04T21:43:06.652Z",
+      "timestampLocal": "2026-12-04T21:43:06.652Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.246.63",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AUOL9307023C2&nombre_proveedor_razon_social=LUIS+GENARO+AGUILAR+OLIVARES&nombre_representante_legal=Luis+Genaro+Aguilar+Olivares&email=genaro%40jaloatodo.com",
+      "previousEventHash": "3d1e1d0fa76da8893650224b28b9c15cf19278555fd503c14aaf4d518901245b",
+      "documentHash": "e35302d1acb725f4b79164c68f9a9d4a04cdbf966a3a07ac3384efbc7d248c84",
+      "eventHash": "304c3490b05c51b15075d383a9eb3fe8d7c36da033421c211d74d2a70c01c57a"
+    },
+    {
+      "eventId": "dce4b0c2-a8c5-472d-af1c-ff2e104adb95",
+      "uid": "AUOL9307023C2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-04T21:43:10.325Z",
+      "timestampLocal": "2026-12-04T21:43:10.325Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.246.63",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "304c3490b05c51b15075d383a9eb3fe8d7c36da033421c211d74d2a70c01c57a",
+      "documentHash": "e35302d1acb725f4b79164c68f9a9d4a04cdbf966a3a07ac3384efbc7d248c84",
+      "eventHash": "768b7a1e0504c357a37e772f1421e767f1ca5bd1d43be702edbc1704163cd9c5"
+    },
+    {
+      "eventId": "8201c283-2b8c-4378-ad6b-40f62ffbbfee",
+      "uid": "AUOL9307023C2",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-04T21:44:59.262Z",
+      "timestampLocal": "2026-12-04T15:44:59.262Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.251.246.63",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/87a43385-9d34-4673-8dd9-a9729e6e9196",
+      "previousEventHash": "768b7a1e0504c357a37e772f1421e767f1ca5bd1d43be702edbc1704163cd9c5",
+      "documentHash": "caf1610316cb121f4c1ce64193b3cf19582835b8e91ce107df83339da69b0c4a",
+      "signatureHash": "84c9f1ee67739a726ad1d6729285922a6c1dc556dd9eade0e4523fab59325a99",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-04T15:44:53.682Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "848a582ac11b41e2bf7102b323535717bb1fb359936d407c38a820937614994b"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 9,
+    "verifiedAt": "2026-12-04T21:44:59.478Z"
+  }
 }
