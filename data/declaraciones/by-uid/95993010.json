@@ -3,8 +3,18 @@
   "declarationId": "e8469d8d-eead-4ee5-b955-45445cef3122",
   "token": "8a217efc-4ca7-4349-8aed-38a9bde04c03",
   "createdAt": "2026-12-04T19:56:58.462Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Mariela Samayoa Siliezar",
+    "nombre_representante_legal": "Mariela Samayoa Siliezar",
+    "email": "dovellamusic@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Mariela Samayoa Siliezar",
+    "nombre_representante_legal": "Mariela Samayoa Siliezar",
+    "email": "dovellamusic@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Mariela Samayoa Siliezar",
     "nombre_representante_legal": "Mariela Samayoa Siliezar",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "04e6c05d37a1ef474e676e1243ecbe6fe64063e7a84a76983bf6b976abf7450d",
+  "auditTrail": [
+    {
+      "eventId": "d1fc9e7b-8bcc-45e0-bf2f-76c45fc366c6",
+      "uid": "95993010",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-04T19:57:06.595Z",
+      "timestampLocal": "2026-12-04T19:57:06.595Z",
+      "timezone": "UTC+0",
+      "ipAddress": "146.75.248.18",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "04e6c05d37a1ef474e676e1243ecbe6fe64063e7a84a76983bf6b976abf7450d",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "5a39d2883c103d8ad9ce637110cd29e002d43605e76023768750e40c76fc8c18"
+    },
+    {
+      "eventId": "3c87e754-6b56-4a5a-bdf2-3a2a814c4a46",
+      "uid": "95993010",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-04T19:57:06.595Z",
+      "timestampLocal": "2026-12-04T19:57:06.595Z",
+      "timezone": "UTC+0",
+      "ipAddress": "146.75.248.18",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "5a39d2883c103d8ad9ce637110cd29e002d43605e76023768750e40c76fc8c18",
+      "documentHash": "04e6c05d37a1ef474e676e1243ecbe6fe64063e7a84a76983bf6b976abf7450d",
+      "metadata": {
+        "proveedor": "Mariela Samayoa Siliezar",
+        "representante": "Mariela Samayoa Siliezar"
+      },
+      "eventHash": "1ad7059a94a858ae0dfdfa677782a6ce721943d510950b7d52e32785a6d421b2"
+    }
+  ]
 }
