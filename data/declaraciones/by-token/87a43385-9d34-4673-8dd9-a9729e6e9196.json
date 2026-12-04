@@ -3,8 +3,18 @@
   "declarationId": "ccc11982-ef44-46ff-8a75-47924a3acd7c",
   "token": "87a43385-9d34-4673-8dd9-a9729e6e9196",
   "createdAt": "2026-12-04T21:42:42.068Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "LUIS GENARO AGUILAR OLIVARES",
+    "nombre_representante_legal": "Luis Genaro Aguilar Olivares",
+    "email": "genaro@jaloatodo.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "LUIS GENARO AGUILAR OLIVARES",
+    "nombre_representante_legal": "Luis Genaro Aguilar Olivares",
+    "email": "genaro@jaloatodo.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "LUIS GENARO AGUILAR OLIVARES",
     "nombre_representante_legal": "Luis Genaro Aguilar Olivares",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "a8097e4cc541ceb4e6a18e0b7ed56790b2db11557559894926f3456f95aaa4ac",
+  "auditTrail": [
+    {
+      "eventId": "d8b73431-637a-40ab-b0d4-2ad1b430f14f",
+      "uid": "AUOL9307023C2",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-04T21:42:59.017Z",
+      "timestampLocal": "2026-12-04T21:42:59.017Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.246.63",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AUOL9307023C2&nombre_proveedor_razon_social=LUIS+GENARO+AGUILAR+OLIVARES&nombre_representante_legal=Luis+Genaro+Aguilar+Olivares&email=genaro%40jaloatodo.com",
+      "previousEventHash": null,
+      "documentHash": "a8097e4cc541ceb4e6a18e0b7ed56790b2db11557559894926f3456f95aaa4ac",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "004b99e7031d4b568281f42528cfb3ad6a426e51c8fe7c8caf177dbb372fcac2"
+    },
+    {
+      "eventId": "cd1e5ba6-9915-42cf-bd92-cb7adac23aa0",
+      "uid": "AUOL9307023C2",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-04T21:42:59.017Z",
+      "timestampLocal": "2026-12-04T21:42:59.017Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.246.63",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AUOL9307023C2&nombre_proveedor_razon_social=LUIS+GENARO+AGUILAR+OLIVARES&nombre_representante_legal=Luis+Genaro+Aguilar+Olivares&email=genaro%40jaloatodo.com",
+      "previousEventHash": "004b99e7031d4b568281f42528cfb3ad6a426e51c8fe7c8caf177dbb372fcac2",
+      "documentHash": "a8097e4cc541ceb4e6a18e0b7ed56790b2db11557559894926f3456f95aaa4ac",
+      "metadata": {
+        "proveedor": "LUIS GENARO AGUILAR OLIVARES",
+        "representante": "Luis Genaro Aguilar Olivares"
+      },
+      "eventHash": "934ddff3ac08db0a3d188a494e57089ce18a7baa5ebc6cd038c2619d9c54bd4f"
+    }
+  ]
 }
