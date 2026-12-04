@@ -3,7 +3,7 @@
   "declarationId": "e8469d8d-eead-4ee5-b955-45445cef3122",
   "token": "8a217efc-4ca7-4349-8aed-38a9bde04c03",
   "createdAt": "2026-12-04T19:56:58.462Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Mariela Samayoa Siliezar",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Mariela Samayoa Siliezar",
     "email": "dovellamusic@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "04e6c05d37a1ef474e676e1243ecbe6fe64063e7a84a76983bf6b976abf7450d",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-04T19:58:42.152Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/95993010",
+  "signatureMetadata": {
+    "ip": "146.75.248.18",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-04T19:58:47.726Z",
+    "signedAtLocal": "2026-12-04T13:58:47.726Z"
+  },
+  "documentHash": "4cc46e0c9fb5ac2f650bba9845a7528b091bacc65967f7ead006ad479ef749f9",
   "auditTrail": [
     {
       "eventId": "d1fc9e7b-8bcc-45e0-bf2f-76c45fc366c6",
@@ -66,6 +74,49 @@
         "representante": "Mariela Samayoa Siliezar"
       },
       "eventHash": "1ad7059a94a858ae0dfdfa677782a6ce721943d510950b7d52e32785a6d421b2"
+    },
+    {
+      "eventId": "873a9436-0940-4652-8b24-8d964e3bde0f",
+      "uid": "95993010",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-04T19:57:09.685Z",
+      "timestampLocal": "2026-12-04T19:57:09.685Z",
+      "timezone": "UTC+0",
+      "ipAddress": "146.75.248.18",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "1ad7059a94a858ae0dfdfa677782a6ce721943d510950b7d52e32785a6d421b2",
+      "documentHash": "04e6c05d37a1ef474e676e1243ecbe6fe64063e7a84a76983bf6b976abf7450d",
+      "eventHash": "ebdf0f306bcc3df0fe453cef6d8e86c0c957bd1026e6d10e82edfbecf5a235bb"
+    },
+    {
+      "eventId": "2c80549a-b639-424d-8332-690b44012c19",
+      "uid": "95993010",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-04T19:58:47.726Z",
+      "timestampLocal": "2026-12-04T13:58:47.726Z",
+      "timezone": "UTC-6",
+      "ipAddress": "146.75.248.18",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "ebdf0f306bcc3df0fe453cef6d8e86c0c957bd1026e6d10e82edfbecf5a235bb",
+      "documentHash": "4cc46e0c9fb5ac2f650bba9845a7528b091bacc65967f7ead006ad479ef749f9",
+      "signatureHash": "814fbc270844826f39a43f0fda613387a74a327db060c8ee4164a406bc06c89b",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-04T13:58:42.152Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "73c317d92711c7801b11103e8115cb8238fd096dc32f56c5250dee8a72ff31d2"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-04T19:58:47.945Z"
+  }
 }
