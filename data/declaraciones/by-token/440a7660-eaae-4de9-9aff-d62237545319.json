@@ -3,8 +3,18 @@
   "declarationId": "9fb2028d-fd57-4eb3-973c-beb9797a3907",
   "token": "440a7660-eaae-4de9-9aff-d62237545319",
   "createdAt": "2026-12-05T22:02:49.411Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Soleil Sheccid Béjar Jiménez",
+    "nombre_representante_legal": "Soleil Sheccid Béjar Jiménez",
+    "email": "sheccid.bj@hotmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Soleil Sheccid Béjar Jiménez",
+    "nombre_representante_legal": "Soleil Sheccid Béjar Jiménez",
+    "email": "sheccid.bj@hotmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Soleil Sheccid Béjar Jiménez",
     "nombre_representante_legal": "Soleil Sheccid Béjar Jiménez",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "215e5707621198a73f67af8dc1cd2ddb29350148a74415be4d91fe4c1ad6b3b8",
+  "auditTrail": [
+    {
+      "eventId": "85e26f32-7c69-42b6-80ea-ad9df24550c4",
+      "uid": "BEJS990901UK1",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-05T22:02:55.024Z",
+      "timestampLocal": "2026-12-05T22:02:55.024Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.201.48.46",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "215e5707621198a73f67af8dc1cd2ddb29350148a74415be4d91fe4c1ad6b3b8",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "315529b3132ede2a79841b8f268dea79605e4ea30f76f1d5230ef307396a03f3"
+    },
+    {
+      "eventId": "e722aca2-b158-457a-bdf9-551e27451d27",
+      "uid": "BEJS990901UK1",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-05T22:02:55.025Z",
+      "timestampLocal": "2026-12-05T22:02:55.025Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.201.48.46",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "315529b3132ede2a79841b8f268dea79605e4ea30f76f1d5230ef307396a03f3",
+      "documentHash": "215e5707621198a73f67af8dc1cd2ddb29350148a74415be4d91fe4c1ad6b3b8",
+      "metadata": {
+        "proveedor": "Soleil Sheccid Béjar Jiménez",
+        "representante": "Soleil Sheccid Béjar Jiménez"
+      },
+      "eventHash": "9d54aa5bf7dd6cfff358a86e9c2c10077f14bad240a0818a81cbc89dbe89781d"
+    }
+  ]
 }
