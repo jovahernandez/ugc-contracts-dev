@@ -3,8 +3,18 @@
   "declarationId": "5f6c97f6-ea1e-404d-bcdb-a3a94d4ab3b7",
   "token": "937e5f41-9ba8-410a-933b-f2d39ceeef07",
   "createdAt": "2026-12-05T18:27:03.661Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Mónica Lizeth Murillo Magallanes",
+    "nombre_representante_legal": "Mónica Lizeth Murillo Magallanes",
+    "email": "monicaamurillom@hotmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Mónica Lizeth Murillo Magallanes",
+    "nombre_representante_legal": "Mónica Lizeth Murillo Magallanes",
+    "email": "monicaamurillom@hotmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Mónica Lizeth Murillo Magallanes",
     "nombre_representante_legal": "Mónica Lizeth Murillo Magallanes",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "66cf3a1ee0aa1274c8f478b375633ef58aae9538e04f0202961d9e46b7b24293",
+  "auditTrail": [
+    {
+      "eventId": "a75440e1-9705-4302-9669-cd9bd4e7eabc",
+      "uid": "MUMM9011086R0",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-05T18:27:10.305Z",
+      "timestampLocal": "2026-12-05T18:27:10.305Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.204.161",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "66cf3a1ee0aa1274c8f478b375633ef58aae9538e04f0202961d9e46b7b24293",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "f4009d36928d812f03b7136c0a1008111d65311a2cb6cd75f1c757fbd266414c"
+    },
+    {
+      "eventId": "7b30b63e-fea3-45f5-ad72-bdeb6a7ec6da",
+      "uid": "MUMM9011086R0",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-05T18:27:10.305Z",
+      "timestampLocal": "2026-12-05T18:27:10.305Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.204.161",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "f4009d36928d812f03b7136c0a1008111d65311a2cb6cd75f1c757fbd266414c",
+      "documentHash": "66cf3a1ee0aa1274c8f478b375633ef58aae9538e04f0202961d9e46b7b24293",
+      "metadata": {
+        "proveedor": "Mónica Lizeth Murillo Magallanes",
+        "representante": "Mónica Lizeth Murillo Magallanes"
+      },
+      "eventHash": "61e27e235ad86d06d3e7b4861074d933749cc12e536cf69d007ccf96f853cb70"
+    }
+  ]
 }
