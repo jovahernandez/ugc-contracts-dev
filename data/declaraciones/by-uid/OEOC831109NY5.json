@@ -3,7 +3,7 @@
   "declarationId": "37564dee-e6b9-487d-a0d8-3555fded2600",
   "token": "b0be7395-bb4a-48a3-beb5-66f87f82eb6b",
   "createdAt": "2026-12-07T23:04:48.753Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "CESAR IVAN ORTEGA OLMEDO",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Cesar Ortega",
     "email": "venenotcly@me.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "c8459152049d496621c7723fd5809635e71652eb30fe8db9c2112b83fd34ff14",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-07T23:06:46.458Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/OEOC831109NY5",
+  "signatureMetadata": {
+    "ip": "187.189.246.84",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-07T23:06:49.789Z",
+    "signedAtLocal": "2026-12-07T17:06:49.789Z"
+  },
+  "documentHash": "1a8fc0049062105dc81f7fab6c542fe3c40e83ebf20e58950537ab1ae1b0e7f1",
   "auditTrail": [
     {
       "eventId": "de15f9db-6460-4e69-835c-8551e0eb99e2",
@@ -103,6 +111,49 @@
         "representante": "Cesar Ortega"
       },
       "eventHash": "5aa5967d4c479e23e491f16a972695b81010e214889bf64ba783319be3779e77"
+    },
+    {
+      "eventId": "92813d44-99bb-465d-bc9e-570c5046a793",
+      "uid": "OEOC831109NY5",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-07T23:05:06.247Z",
+      "timestampLocal": "2026-12-07T23:05:06.247Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.246.84",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=OEOC831109NY5&nombre_proveedor_razon_social=CESAR+IVAN+ORTEGA+OLMEDO&nombre_representante_legal=Cesar+Ortega&email=venenotcly%40me.com",
+      "previousEventHash": "5aa5967d4c479e23e491f16a972695b81010e214889bf64ba783319be3779e77",
+      "documentHash": "c8459152049d496621c7723fd5809635e71652eb30fe8db9c2112b83fd34ff14",
+      "eventHash": "a678fc076d0eb20beaccb959f9ec825bc6ef8710ce571fdb64edcabf3923957a"
+    },
+    {
+      "eventId": "010748b3-ea89-47f6-abfe-e559c75e6bdc",
+      "uid": "OEOC831109NY5",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-07T23:06:49.789Z",
+      "timestampLocal": "2026-12-07T17:06:49.789Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.189.246.84",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/b0be7395-bb4a-48a3-beb5-66f87f82eb6b",
+      "previousEventHash": "a678fc076d0eb20beaccb959f9ec825bc6ef8710ce571fdb64edcabf3923957a",
+      "documentHash": "1a8fc0049062105dc81f7fab6c542fe3c40e83ebf20e58950537ab1ae1b0e7f1",
+      "signatureHash": "ed07f52187d959a08dd1b51ebe527da1ecfe1fd68c6e7d9a560243538728089a",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T17:06:46.458Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "e9556c00d0d7a9f844a90b99fd275e29cd39eb32eefeef7e510341d45d432d2e"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-07T23:06:50.096Z"
+  }
 }
