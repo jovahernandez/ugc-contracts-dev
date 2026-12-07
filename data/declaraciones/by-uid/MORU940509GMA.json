@@ -3,7 +3,7 @@
   "declarationId": "6c0a8349-0ec7-4616-9310-374fcb25c5c7",
   "token": "ddb3abce-cd8c-40ad-8ce0-9bdee0c05e85",
   "createdAt": "2026-12-07T20:11:38.152Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Ulises Morales Rios",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Ulises Morales Rios",
     "email": "anettelazc.collab@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "76692b2899a2c7e84af8c5f0722cc71d207cc86deb0844e9c43ae2a2664f5715",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-07T20:13:15.850Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/MORU940509GMA",
+  "signatureMetadata": {
+    "ip": "187.189.29.100",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+    "signedAtUtc": "2026-12-07T20:13:19.211Z",
+    "signedAtLocal": "2026-12-07T12:13:19.211Z"
+  },
+  "documentHash": "c029a4815419b61f03dbea70c9ebbb62521e1579ab4c1b1a365ebabf1600312e",
   "auditTrail": [
     {
       "eventId": "333c98df-fde1-4a71-a53a-3ecbf4c77126",
@@ -140,6 +148,86 @@
         "representante": "Ulises Morales Rios"
       },
       "eventHash": "ca2887e51468622d6bf3fc4b06e54a0938c0991375959b76c315262fa16c65cd"
+    },
+    {
+      "eventId": "9b57e118-f5fc-4bf3-bc11-f08ce9987b91",
+      "uid": "MORU940509GMA",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-07T20:11:54.242Z",
+      "timestampLocal": "2026-12-07T20:11:54.242Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.29.100",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "ca2887e51468622d6bf3fc4b06e54a0938c0991375959b76c315262fa16c65cd",
+      "documentHash": "a08bcbcfa9ae8960eacac0b128760d216db031b49cf34470714dfeec8637291f",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "4d2f2246e002a54bc9ea1cdd1bffb42c608eed68164e48d1f211e90e5ced404d"
+    },
+    {
+      "eventId": "13041917-4318-4a6d-9479-49c4731e7035",
+      "uid": "MORU940509GMA",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-07T20:11:54.242Z",
+      "timestampLocal": "2026-12-07T20:11:54.242Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.29.100",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "4d2f2246e002a54bc9ea1cdd1bffb42c608eed68164e48d1f211e90e5ced404d",
+      "documentHash": "a08bcbcfa9ae8960eacac0b128760d216db031b49cf34470714dfeec8637291f",
+      "metadata": {
+        "proveedor": "Ulises Morales Rios",
+        "representante": "Ulises Morales Rios"
+      },
+      "eventHash": "f76dfac53831cf4af97d9e19b85578dcdfdc23cddff05c8e5512bc7113933e72"
+    },
+    {
+      "eventId": "fff302e1-b8c8-4961-8128-f7d5ad3c9b44",
+      "uid": "MORU940509GMA",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-07T20:11:58.713Z",
+      "timestampLocal": "2026-12-07T20:11:58.713Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.29.100",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "f76dfac53831cf4af97d9e19b85578dcdfdc23cddff05c8e5512bc7113933e72",
+      "documentHash": "a08bcbcfa9ae8960eacac0b128760d216db031b49cf34470714dfeec8637291f",
+      "eventHash": "c5d285008dcb397122476f3e2d24ea9ba7ee5ab44cb36a5273669e6c695e7683"
+    },
+    {
+      "eventId": "ec9eeb5f-ef5f-414c-a33f-c98d349a77be",
+      "uid": "MORU940509GMA",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-07T20:13:19.211Z",
+      "timestampLocal": "2026-12-07T12:13:19.211Z",
+      "timezone": "UTC-8",
+      "ipAddress": "187.189.29.100",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "c5d285008dcb397122476f3e2d24ea9ba7ee5ab44cb36a5273669e6c695e7683",
+      "documentHash": "c029a4815419b61f03dbea70c9ebbb62521e1579ab4c1b1a365ebabf1600312e",
+      "signatureHash": "18ed751886a6d46ba7b29096060d4de387da6e10cc47d66e3932d4b198336cb4",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T12:13:15.850Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "2f624ad87fce0a47dc6fcb147aadeab205b37d021239dbc19aaa8649a0c88752"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 10,
+    "verifiedAt": "2026-12-07T20:13:19.532Z"
+  }
 }
