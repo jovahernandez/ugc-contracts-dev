@@ -3,7 +3,7 @@
   "declarationId": "60f0543f-722e-4700-b931-5613f80115ae",
   "token": "5049040a-df1f-40be-9c07-c23a17b29c9c",
   "createdAt": "2026-12-07T14:28:55.925Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "THAYSE MENEZES DE OLIVEIRA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Thayse Menezes de Oliveira",
     "email": "contato@thatamnz.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "0b3984a3535959ca032ab13dd6d6d2b4db3804219d06d5704b4584e9d5fd9e6c",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-07T14:30:09.110Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/22.116.632%2F0001-58",
+  "signatureMetadata": {
+    "ip": "172.225.106.54",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-07T14:30:15.089Z",
+    "signedAtLocal": "2026-12-07T11:30:15.089Z"
+  },
+  "documentHash": "f61ffefb271ce67c982790c847ea093bb2236b4bd8706008473996bae7d7e856",
   "auditTrail": [
     {
       "eventId": "0edbd21c-3e4e-498e-83a6-31cf8aac7a85",
@@ -66,6 +74,64 @@
         "representante": "Thayse Menezes de Oliveira"
       },
       "eventHash": "191418a176eeea34a43e09f7c8645bbb6030998e2d6b86d7f31e3e98680a1729"
+    },
+    {
+      "eventId": "3dd661da-d509-4231-a221-c9bafafbab7a",
+      "uid": "22.116.632/0001-58",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-07T14:29:07.452Z",
+      "timestampLocal": "2026-12-07T14:29:07.452Z",
+      "timezone": "UTC+0",
+      "ipAddress": "172.225.106.54",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "191418a176eeea34a43e09f7c8645bbb6030998e2d6b86d7f31e3e98680a1729",
+      "documentHash": "0b3984a3535959ca032ab13dd6d6d2b4db3804219d06d5704b4584e9d5fd9e6c",
+      "eventHash": "ee9bf1989cd1d8d3a05bab093a15de0fe5321f376c5ab64fb2399b86a3c7d4c3"
+    },
+    {
+      "eventId": "2112f0f9-93eb-4edc-9210-3b92fd4eeef0",
+      "uid": "22.116.632/0001-58",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-07T14:29:23.394Z",
+      "timestampLocal": "2026-12-07T14:29:23.394Z",
+      "timezone": "UTC+0",
+      "ipAddress": "172.225.106.54",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "ee9bf1989cd1d8d3a05bab093a15de0fe5321f376c5ab64fb2399b86a3c7d4c3",
+      "documentHash": "0b3984a3535959ca032ab13dd6d6d2b4db3804219d06d5704b4584e9d5fd9e6c",
+      "eventHash": "8df095a743c2a1dd2cf47e2185276d8eb69c658c8e1d0ddc13f8adebeee0bc53"
+    },
+    {
+      "eventId": "e9ea00f7-54d2-40d7-93be-7aa9609a3875",
+      "uid": "22.116.632/0001-58",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-07T14:30:15.089Z",
+      "timestampLocal": "2026-12-07T11:30:15.089Z",
+      "timezone": "UTC-3",
+      "ipAddress": "172.225.106.54",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "8df095a743c2a1dd2cf47e2185276d8eb69c658c8e1d0ddc13f8adebeee0bc53",
+      "documentHash": "f61ffefb271ce67c982790c847ea093bb2236b4bd8706008473996bae7d7e856",
+      "signatureHash": "eb2a8257b53636bfe476d74338bcf6388dfa1ab6dea0583c118eff7e4d733800",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T11:30:09.110Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "31fd2f0c02a497d7d4e14158722ff491ac465430c82297825ac530c54e4b804d"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-12-07T14:30:15.420Z"
+  }
 }
