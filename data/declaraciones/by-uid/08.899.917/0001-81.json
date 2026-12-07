@@ -3,8 +3,18 @@
   "declarationId": "7af47508-7c32-4bf6-8672-7171b4b69aea",
   "token": "ef8694bb-c71a-4715-b366-2dc2503edb27",
   "createdAt": "2026-12-07T17:49:25.571Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "SAATKAMP VOLEI LTDA",
+    "nombre_representante_legal": "Lucas Saatkamp",
+    "email": "contrato@amma.com.vc"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "SAATKAMP VOLEI LTDA",
+    "nombre_representante_legal": "Lucas Saatkamp",
+    "email": "contrato@amma.com.vc"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "SAATKAMP VOLEI LTDA",
     "nombre_representante_legal": "Lucas Saatkamp",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "05d27e3b48e680c9b9dbbbb09aefb1397ef9a50ec9bd1365e6a71682f16f2f5c",
+  "auditTrail": [
+    {
+      "eventId": "a0e20072-0dd7-4555-9d88-6e7248bb877a",
+      "uid": "08.899.917/0001-81",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-07T17:49:34.412Z",
+      "timestampLocal": "2026-12-07T17:49:34.412Z",
+      "timezone": "UTC+0",
+      "ipAddress": "152.250.161.132",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=08.899.917%2F0001-81&nombre_proveedor_razon_social=SAATKAMP+VOLEI+LTDA&nombre_representante_legal=Lucas+Saatkamp&email=contrato%40amma.com.vc",
+      "previousEventHash": null,
+      "documentHash": "05d27e3b48e680c9b9dbbbb09aefb1397ef9a50ec9bd1365e6a71682f16f2f5c",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "aea1a694730ed335da8fd58e5d2a3240bbe6f83c6b901e0aa18ff52732739c29"
+    },
+    {
+      "eventId": "7c696700-964b-407e-98cd-2ab1b107a1f0",
+      "uid": "08.899.917/0001-81",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-07T17:49:34.412Z",
+      "timestampLocal": "2026-12-07T17:49:34.412Z",
+      "timezone": "UTC+0",
+      "ipAddress": "152.250.161.132",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=08.899.917%2F0001-81&nombre_proveedor_razon_social=SAATKAMP+VOLEI+LTDA&nombre_representante_legal=Lucas+Saatkamp&email=contrato%40amma.com.vc",
+      "previousEventHash": "aea1a694730ed335da8fd58e5d2a3240bbe6f83c6b901e0aa18ff52732739c29",
+      "documentHash": "05d27e3b48e680c9b9dbbbb09aefb1397ef9a50ec9bd1365e6a71682f16f2f5c",
+      "metadata": {
+        "proveedor": "SAATKAMP VOLEI LTDA",
+        "representante": "Lucas Saatkamp"
+      },
+      "eventHash": "c9ef90f320512ce3a632c141729e85c814461a3aaa3a62e07ca20be03307657d"
+    }
+  ]
 }
