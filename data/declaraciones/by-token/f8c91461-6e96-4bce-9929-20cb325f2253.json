@@ -3,7 +3,7 @@
   "declarationId": "82d0de11-8064-4e77-8f1b-a690c9d46bf9",
   "token": "f8c91461-6e96-4bce-9929-20cb325f2253",
   "createdAt": "2026-12-07T17:17:48.334Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "MARIA MAGDALENA GINER ROJAS",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "MARIA MAGDALENA GINER ROJAS",
     "email": "equipocornejo3@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "a72eb1ca0a89ab47f0e6d28abad2b04a0cdae5cd0860aa19ffdc9110266cc9d5",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-07T17:20:17.046Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/GIRM470601P8A",
+  "signatureMetadata": {
+    "ip": "187.189.172.243",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-07T17:20:20.044Z",
+    "signedAtLocal": "2026-12-07T11:20:20.044Z"
+  },
+  "documentHash": "a71a1edbedeed747be3f619b9c7a29ae733da48f188e2971a02285f38b07b49d",
   "auditTrail": [
     {
       "eventId": "989414a1-87c2-4183-b8f2-f753e3871455",
@@ -214,6 +222,49 @@
         "representante": "MARIA MAGDALENA GINER ROJAS"
       },
       "eventHash": "fdf81084d81786b23fff3abe6921bca0967b147c41cec85a002fc12d2ad91d37"
+    },
+    {
+      "eventId": "49cc6e14-2af6-4d8b-81fa-88ae2f210f39",
+      "uid": "GIRM470601P8A",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-07T17:18:21.119Z",
+      "timestampLocal": "2026-12-07T17:18:21.119Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.172.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "fdf81084d81786b23fff3abe6921bca0967b147c41cec85a002fc12d2ad91d37",
+      "documentHash": "a72eb1ca0a89ab47f0e6d28abad2b04a0cdae5cd0860aa19ffdc9110266cc9d5",
+      "eventHash": "9bfd1b19022589ccb5322f6657318a7059bbdf0f955af7f7780a52b4ad36c2d0"
+    },
+    {
+      "eventId": "249ae86d-c56a-4cd2-b368-0f2c4ca12942",
+      "uid": "GIRM470601P8A",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-07T17:20:20.044Z",
+      "timestampLocal": "2026-12-07T11:20:20.044Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.189.172.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/f8c91461-6e96-4bce-9929-20cb325f2253",
+      "previousEventHash": "9bfd1b19022589ccb5322f6657318a7059bbdf0f955af7f7780a52b4ad36c2d0",
+      "documentHash": "a71a1edbedeed747be3f619b9c7a29ae733da48f188e2971a02285f38b07b49d",
+      "signatureHash": "d7e5ed6ed5e030f7ff1e494c43f7930fd4ecb73fd63375f3b0e4f956b0273eb4",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T11:20:17.046Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "61e9e6374f9589ad45be22b88c07d5d548d6b559f3dd03e76900e6ff0d6d8d86"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 12,
+    "verifiedAt": "2026-12-07T17:20:20.357Z"
+  }
 }
