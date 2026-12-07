@@ -3,7 +3,7 @@
   "declarationId": "66afb1b9-6afc-4794-8041-32574b12c7fd",
   "token": "4e5c77d2-a82f-4923-ad7c-76554685fd98",
   "createdAt": "2026-12-07T16:52:42.344Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "AGENCIA DIGITAL",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Claudia Basaldud Chavez",
     "email": "veronica.flores@milenio.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "9e6fb5d4a43fe967ee37df4f32d0c83fa3783192fd696657ee5f613fccaa6339",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-07T16:56:02.833Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/ADI0809035M0",
+  "signatureMetadata": {
+    "ip": "187.170.82.85",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "signedAtUtc": "2026-12-07T16:56:06.189Z",
+    "signedAtLocal": "2026-12-07T10:56:06.189Z"
+  },
+  "documentHash": "1b1940722339d82ccfda36ba78584c771da524cdf78f367df047eacdbdbbde7b",
   "auditTrail": [
     {
       "eventId": "f5609761-ef0f-4d70-9c39-07da94304074",
@@ -103,6 +111,49 @@
         "representante": "Claudia Basaldud Chavez"
       },
       "eventHash": "3a05f9497ccc0f2da1a972c7c03784588a689560e71889520ea2a84e1d9e5cdb"
+    },
+    {
+      "eventId": "e24534cf-e894-41d4-a049-7a97e3756a1f",
+      "uid": "ADI0809035M0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-07T16:53:18.971Z",
+      "timestampLocal": "2026-12-07T16:53:18.971Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.170.82.85",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=ADI0809035M0&nombre_proveedor_razon_social=AGENCIA+DIGITAL&nombre_representante_legal=Claudia+Basaldud+Chavez&email=veronica.flores%40milenio.com",
+      "previousEventHash": "3a05f9497ccc0f2da1a972c7c03784588a689560e71889520ea2a84e1d9e5cdb",
+      "documentHash": "9e6fb5d4a43fe967ee37df4f32d0c83fa3783192fd696657ee5f613fccaa6339",
+      "eventHash": "d7ece7c6d29f1d5d6e2ebb4fa39476c948418397d6984b794e9962da667a5b06"
+    },
+    {
+      "eventId": "4ef563eb-3ec9-465e-8263-ca0145693fcc",
+      "uid": "ADI0809035M0",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-07T16:56:06.189Z",
+      "timestampLocal": "2026-12-07T10:56:06.189Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.170.82.85",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/4e5c77d2-a82f-4923-ad7c-76554685fd98",
+      "previousEventHash": "d7ece7c6d29f1d5d6e2ebb4fa39476c948418397d6984b794e9962da667a5b06",
+      "documentHash": "1b1940722339d82ccfda36ba78584c771da524cdf78f367df047eacdbdbbde7b",
+      "signatureHash": "2e00980148e9880156565f4f763534eca7f51edf0c69273aaa2f56670814a683",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T10:56:02.833Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "a44f51092056cda14c9ff6d0a85c4077a0eae39fd2b452e3093d22d558ee0eda"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-07T16:56:06.407Z"
+  }
 }
