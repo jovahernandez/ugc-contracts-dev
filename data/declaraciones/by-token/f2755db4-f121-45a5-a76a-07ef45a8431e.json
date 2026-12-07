@@ -3,8 +3,18 @@
   "declarationId": "59cd86c3-0633-4db1-9d08-b684f6f61497",
   "token": "f2755db4-f121-45a5-a76a-07ef45a8431e",
   "createdAt": "2026-12-07T22:31:25.118Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "JOAO DOCE LTDA",
+    "nombre_representante_legal": "Joao Antonio da SIlveira",
+    "email": "CONTATO@JOAODOCE.COM.BR"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "JOAO DOCE LTDA",
+    "nombre_representante_legal": "Joao Antonio da SIlveira",
+    "email": "CONTATO@JOAODOCE.COM.BR"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "JOAO DOCE LTDA",
     "nombre_representante_legal": "Joao Antonio da SIlveira",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "d42115b7fb19a6d8b86ff5093611d931ba8cdd2e2239104729343c4021b85967",
+  "auditTrail": [
+    {
+      "eventId": "6c63853e-89d3-4681-8d96-42144034e9b5",
+      "uid": "46169806000109",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-07T22:31:32.948Z",
+      "timestampLocal": "2026-12-07T22:31:32.948Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.120.75.137",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=46169806000109&nombre_proveedor_razon_social=JOAO+DOCE+LTDA&nombre_representante_legal=Joao+Antonio+da+SIlveira&email=CONTATO%40JOAODOCE.COM.BR",
+      "previousEventHash": null,
+      "documentHash": "d42115b7fb19a6d8b86ff5093611d931ba8cdd2e2239104729343c4021b85967",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "d4858f6053e4afd5a44690d60151a55af74d6d2a74e18cc863101e26fcc95f7c"
+    },
+    {
+      "eventId": "db4e5ffe-c08c-4fee-96a6-f41ca46028b0",
+      "uid": "46169806000109",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-07T22:31:32.948Z",
+      "timestampLocal": "2026-12-07T22:31:32.948Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.120.75.137",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=46169806000109&nombre_proveedor_razon_social=JOAO+DOCE+LTDA&nombre_representante_legal=Joao+Antonio+da+SIlveira&email=CONTATO%40JOAODOCE.COM.BR",
+      "previousEventHash": "d4858f6053e4afd5a44690d60151a55af74d6d2a74e18cc863101e26fcc95f7c",
+      "documentHash": "d42115b7fb19a6d8b86ff5093611d931ba8cdd2e2239104729343c4021b85967",
+      "metadata": {
+        "proveedor": "JOAO DOCE LTDA",
+        "representante": "Joao Antonio da SIlveira"
+      },
+      "eventHash": "92a1ac823fb9c68c3dbe585f02d1c20b83eb9e7aa79eef537c3dcaa2cf99dc4e"
+    }
+  ]
 }
