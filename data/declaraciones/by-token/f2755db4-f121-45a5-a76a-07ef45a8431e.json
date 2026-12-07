@@ -3,7 +3,7 @@
   "declarationId": "59cd86c3-0633-4db1-9d08-b684f6f61497",
   "token": "f2755db4-f121-45a5-a76a-07ef45a8431e",
   "createdAt": "2026-12-07T22:31:25.118Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "JOAO DOCE LTDA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Joao Antonio da SIlveira",
     "email": "CONTATO@JOAODOCE.COM.BR"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "4b99f1da973bd985905efed828c448f43541b60db987a24fdc4f500c8959a472",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-07T22:32:17.462Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/46169806000109",
+  "signatureMetadata": {
+    "ip": "189.120.75.137",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-07T22:32:20.798Z",
+    "signedAtLocal": "2026-12-07T19:32:20.798Z"
+  },
+  "documentHash": "5fc7c5c94056cc011bf39030f712b1685814e07ae26be010e1d204331f7eab30",
   "auditTrail": [
     {
       "eventId": "6c63853e-89d3-4681-8d96-42144034e9b5",
@@ -118,6 +126,49 @@
         "representante": "Joao Antonio da SIlveira"
       },
       "eventHash": "d7879cb452ba56c642c38e9f3587ee16b5742f44280e026dfb9ad6a88b13ff41"
+    },
+    {
+      "eventId": "3e845b5b-385a-4d48-9ede-e45aa3713346",
+      "uid": "46169806000109",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-07T22:31:41.164Z",
+      "timestampLocal": "2026-12-07T22:31:41.164Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.120.75.137",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=46169806000109&nombre_proveedor_razon_social=JOAO+DOCE+LTDA&nombre_representante_legal=Joao+Antonio+da+SIlveira&email=CONTATO%40JOAODOCE.COM.BR",
+      "previousEventHash": "d7879cb452ba56c642c38e9f3587ee16b5742f44280e026dfb9ad6a88b13ff41",
+      "documentHash": "4b99f1da973bd985905efed828c448f43541b60db987a24fdc4f500c8959a472",
+      "eventHash": "8fa44ab211fea9e9a4484d51c99f1fb29c4b28b560420debfc8558bc14987414"
+    },
+    {
+      "eventId": "9a11c8dc-9507-44c4-8aab-cb397d46c5f6",
+      "uid": "46169806000109",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-07T22:32:20.798Z",
+      "timestampLocal": "2026-12-07T19:32:20.798Z",
+      "timezone": "UTC-3",
+      "ipAddress": "189.120.75.137",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/f2755db4-f121-45a5-a76a-07ef45a8431e",
+      "previousEventHash": "8fa44ab211fea9e9a4484d51c99f1fb29c4b28b560420debfc8558bc14987414",
+      "documentHash": "5fc7c5c94056cc011bf39030f712b1685814e07ae26be010e1d204331f7eab30",
+      "signatureHash": "803bfca27a28d8c4d5366d9e826e37a711730689d165d9910476ee4c16c83633",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T19:32:17.462Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "8052c55291b982e760d8c1a228b032650a91c65e9b932c758b7654913f89e87c"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-12-07T22:32:21.217Z"
+  }
 }
