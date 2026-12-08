@@ -3,7 +3,7 @@
   "declarationId": "c90e7243-fd75-4c39-9197-6a0ddd706305",
   "token": "a69efd01-1651-45dc-a364-70e1847f2f25",
   "createdAt": "2026-12-08T16:28:43.934Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "MARIA TERESA BLANCO JUAREZ",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "MARIA TERESA BLANCO JUAREZ",
     "email": "marablanco99@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "69b7c79f020deed86518649e585610f642d1d16b63980ce8bc4d9210a59c6869",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-08T16:29:13.893Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/BAJT990725K85",
+  "signatureMetadata": {
+    "ip": "187.170.130.171",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-08T16:29:17.195Z",
+    "signedAtLocal": "2026-12-08T10:29:17.195Z"
+  },
+  "documentHash": "d547ab148bbd0ca3d4eab6f6888c58f506af71c13d25e4ebc51112707695cd0f",
   "auditTrail": [
     {
       "eventId": "f2295f9d-af61-494b-9077-14224b879491",
@@ -103,6 +111,49 @@
         "representante": "MARIA TERESA BLANCO JUAREZ"
       },
       "eventHash": "08c48332d3617728834f0515c281dd70707b55cffaeeaf1a36958a17a5420374"
+    },
+    {
+      "eventId": "d811daaf-1291-443b-9523-4a3b7101ffe8",
+      "uid": "BAJT990725K85",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T16:29:00.756Z",
+      "timestampLocal": "2026-12-08T16:29:00.756Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.170.130.171",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=BAJT990725K85&nombre_proveedor_razon_social=MARIA+TERESA+BLANCO+JUAREZ&nombre_representante_legal=MARIA+TERESA+BLANCO+JUAREZ&email=marablanco99%40gmail.com",
+      "previousEventHash": "08c48332d3617728834f0515c281dd70707b55cffaeeaf1a36958a17a5420374",
+      "documentHash": "69b7c79f020deed86518649e585610f642d1d16b63980ce8bc4d9210a59c6869",
+      "eventHash": "72232545206643aa14a5ccb6ac84328c1df1826e4637f42668ad4261b0a57d70"
+    },
+    {
+      "eventId": "c4365ac2-b378-4669-ab20-ede3553d2d72",
+      "uid": "BAJT990725K85",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-08T16:29:17.195Z",
+      "timestampLocal": "2026-12-08T10:29:17.195Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.170.130.171",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/a69efd01-1651-45dc-a364-70e1847f2f25",
+      "previousEventHash": "72232545206643aa14a5ccb6ac84328c1df1826e4637f42668ad4261b0a57d70",
+      "documentHash": "d547ab148bbd0ca3d4eab6f6888c58f506af71c13d25e4ebc51112707695cd0f",
+      "signatureHash": "8b9457831586200df93cec0b63bed8707e4c82488fcd909d3253093892549f8d",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-08T10:29:13.893Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "6bfd8facc7adad132af37590acc65308c5b5cba2ae9cae3b808f52a5da2b5e69"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-08T16:29:17.426Z"
+  }
 }
