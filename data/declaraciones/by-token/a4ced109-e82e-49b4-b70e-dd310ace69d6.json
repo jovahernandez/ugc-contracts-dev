@@ -3,8 +3,18 @@
   "declarationId": "30ad975b-8966-4cc2-a0a9-68e7fe151ff8",
   "token": "a4ced109-e82e-49b4-b70e-dd310ace69d6",
   "createdAt": "2026-12-08T16:27:38.763Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "PIXEL FORGE SC",
+    "nombre_representante_legal": "Grace Elie Akkad Schaffer",
+    "email": "ana@lasenoradecostco.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "PIXEL FORGE SC",
+    "nombre_representante_legal": "Grace Elie Akkad Schaffer",
+    "email": "ana@lasenoradecostco.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "PIXEL FORGE SC",
     "nombre_representante_legal": "Grace Elie Akkad Schaffer",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "ca40c24e1df386c0af3b570f3656f7716bbc0de99314e72edd822f55ecd6a0d2",
+  "auditTrail": [
+    {
+      "eventId": "0c5905fd-54da-415d-a2be-3f0eea8fbd9d",
+      "uid": "PFO230808D30",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T16:27:51.556Z",
+      "timestampLocal": "2026-12-08T16:27:51.556Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.52.64.10",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=PFO230808D30&nombre_proveedor_razon_social=PIXEL+FORGE+SC&nombre_representante_legal=Grace+Elie+Akkad+Schaffer&email=ana%40lasenoradecostco.com",
+      "previousEventHash": null,
+      "documentHash": "ca40c24e1df386c0af3b570f3656f7716bbc0de99314e72edd822f55ecd6a0d2",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "4ba7e416fe6d3aae91585ac4b5c8d56c79549c86a110377e2f38a1d106ffd261"
+    },
+    {
+      "eventId": "d249bf93-0103-48c1-ac0d-ce66cabd0750",
+      "uid": "PFO230808D30",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T16:27:51.556Z",
+      "timestampLocal": "2026-12-08T16:27:51.556Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.52.64.10",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=PFO230808D30&nombre_proveedor_razon_social=PIXEL+FORGE+SC&nombre_representante_legal=Grace+Elie+Akkad+Schaffer&email=ana%40lasenoradecostco.com",
+      "previousEventHash": "4ba7e416fe6d3aae91585ac4b5c8d56c79549c86a110377e2f38a1d106ffd261",
+      "documentHash": "ca40c24e1df386c0af3b570f3656f7716bbc0de99314e72edd822f55ecd6a0d2",
+      "metadata": {
+        "proveedor": "PIXEL FORGE SC",
+        "representante": "Grace Elie Akkad Schaffer"
+      },
+      "eventHash": "442f184c57222ed0fb1c205a90038544ea29d91b1e7ceb151feb3ce0bbf6d0ac"
+    }
+  ]
 }
