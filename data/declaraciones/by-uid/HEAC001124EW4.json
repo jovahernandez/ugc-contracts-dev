@@ -3,8 +3,18 @@
   "declarationId": "02000814-b628-43c1-b99f-a61d3fc7e63c",
   "token": "83646669-64e1-4aa7-93b1-6e0a7b069098",
   "createdAt": "2026-12-08T23:37:44.576Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "José Carlos Hernández Aranalde",
+    "nombre_representante_legal": "José Carlos Hernández Aranalde",
+    "email": "josaranalde@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "José Carlos Hernández Aranalde",
+    "nombre_representante_legal": "José Carlos Hernández Aranalde",
+    "email": "josaranalde@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "José Carlos Hernández Aranalde",
     "nombre_representante_legal": "José Carlos Hernández Aranalde",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "a7f1463fdb730b6450e6fea8912eaee9dc2f27b890d082a321afa66b18b817c0",
+  "auditTrail": [
+    {
+      "eventId": "65589d00-39fa-42d1-a1e0-1f7461c02c47",
+      "uid": "HEAC001124EW4",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T23:37:52.640Z",
+      "timestampLocal": "2026-12-08T23:37:52.640Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.188.220.175",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=HEAC001124EW4&nombre_proveedor_razon_social=Jos%C3%A9+Carlos+Hern%C3%A1ndez+Aranalde+&nombre_representante_legal=Jos%C3%A9+Carlos+Hern%C3%A1ndez+Aranalde+&email=josaranalde%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "a7f1463fdb730b6450e6fea8912eaee9dc2f27b890d082a321afa66b18b817c0",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "12d2ad5788852821216e8dc5b58f54b380ee564c84d0c1ca6ba41a0fd1714976"
+    },
+    {
+      "eventId": "b6dfdab6-cbd4-44ea-b1bf-e63a8a1a139d",
+      "uid": "HEAC001124EW4",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T23:37:52.640Z",
+      "timestampLocal": "2026-12-08T23:37:52.640Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.188.220.175",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=HEAC001124EW4&nombre_proveedor_razon_social=Jos%C3%A9+Carlos+Hern%C3%A1ndez+Aranalde+&nombre_representante_legal=Jos%C3%A9+Carlos+Hern%C3%A1ndez+Aranalde+&email=josaranalde%40gmail.com",
+      "previousEventHash": "12d2ad5788852821216e8dc5b58f54b380ee564c84d0c1ca6ba41a0fd1714976",
+      "documentHash": "a7f1463fdb730b6450e6fea8912eaee9dc2f27b890d082a321afa66b18b817c0",
+      "metadata": {
+        "proveedor": "José Carlos Hernández Aranalde",
+        "representante": "José Carlos Hernández Aranalde"
+      },
+      "eventHash": "204f3395d007d46e89c9a9d629d9996ace857ca62fcc4ce237f9443064621128"
+    }
+  ]
 }
