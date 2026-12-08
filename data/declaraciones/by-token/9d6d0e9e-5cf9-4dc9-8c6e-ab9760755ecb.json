@@ -3,8 +3,18 @@
   "declarationId": "83875c94-79e8-464c-9ddb-57d07a804b7a",
   "token": "9d6d0e9e-5cf9-4dc9-8c6e-ab9760755ecb",
   "createdAt": "2026-12-08T02:44:44.030Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "VICTOR ALVES GONCALVES",
+    "nombre_representante_legal": "Victor Alves Gonçalves",
+    "email": "victoralvesg@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "VICTOR ALVES GONCALVES",
+    "nombre_representante_legal": "Victor Alves Gonçalves",
+    "email": "victoralvesg@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "VICTOR ALVES GONCALVES",
     "nombre_representante_legal": "Victor Alves Gonçalves",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "2588ea57c11f7803e59160e1204ca4d67554e2288836e530549713fd1b454dee",
+  "auditTrail": [
+    {
+      "eventId": "5c92afe5-0399-47a3-983f-d68a5a20a8d6",
+      "uid": "41.053.616/0001-08",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T02:44:50.110Z",
+      "timestampLocal": "2026-12-08T02:44:50.110Z",
+      "timezone": "UTC+0",
+      "ipAddress": "179.209.140.172",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=41.053.616%2F0001-08&nombre_proveedor_razon_social=VICTOR+ALVES+GONCALVES&nombre_representante_legal=Victor+Alves+Gon%C3%A7alves&email=victoralvesg%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "2588ea57c11f7803e59160e1204ca4d67554e2288836e530549713fd1b454dee",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "0801244e5d9dabefe031b8148e2eac8bbfc04d03ca77742b88e69a8dc606f48a"
+    },
+    {
+      "eventId": "a05771be-02d4-4d4a-ad62-0b8a68684399",
+      "uid": "41.053.616/0001-08",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T02:44:50.110Z",
+      "timestampLocal": "2026-12-08T02:44:50.110Z",
+      "timezone": "UTC+0",
+      "ipAddress": "179.209.140.172",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=41.053.616%2F0001-08&nombre_proveedor_razon_social=VICTOR+ALVES+GONCALVES&nombre_representante_legal=Victor+Alves+Gon%C3%A7alves&email=victoralvesg%40gmail.com",
+      "previousEventHash": "0801244e5d9dabefe031b8148e2eac8bbfc04d03ca77742b88e69a8dc606f48a",
+      "documentHash": "2588ea57c11f7803e59160e1204ca4d67554e2288836e530549713fd1b454dee",
+      "metadata": {
+        "proveedor": "VICTOR ALVES GONCALVES",
+        "representante": "Victor Alves Gonçalves"
+      },
+      "eventHash": "5bdc80a3439d46e47f4f73abae6f4906db244e220158bc6460d34cfc4f5abc82"
+    }
+  ]
 }
