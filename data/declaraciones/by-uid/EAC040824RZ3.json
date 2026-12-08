@@ -3,7 +3,7 @@
   "declarationId": "ffc9caa8-a7b6-4fb6-b869-6bfe4645696b",
   "token": "d0061714-f4d0-4f5b-8873-8e53814872f3",
   "createdAt": "2026-11-27T19:50:54.746Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "EDITORIAL ACONTCER S.A. DE C.V.",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Francisco José De la Peña de León",
     "email": "redaccion_elheraldo@yahoo.com.mx"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "d7eb57fbbe816accffaace78243b8800ac6ce4dbda4ac49ca2284cb9ceb92db0",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-08T16:40:48.951Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/EAC040824RZ3",
+  "signatureMetadata": {
+    "ip": "187.156.196.243",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-08T16:40:52.424Z",
+    "signedAtLocal": "2026-12-08T10:40:52.424Z"
+  },
+  "documentHash": "9ac0800f73c95adc79906a96871311ba4a43b8a8f194c447027779603109a0ac",
   "auditTrail": [
     {
       "eventId": "03ee4149-a63d-485a-be66-628cd0cb0ddb",
@@ -103,6 +111,49 @@
         "representante": "Francisco José De la Peña de León"
       },
       "eventHash": "62de170e451a4c511733cc68c1eb0b25a1ca57d7431e372b4286f9b9c4ce4b5f"
+    },
+    {
+      "eventId": "7e8f0a6f-b80c-42f1-bba9-d68536c6f8d9",
+      "uid": "EAC040824RZ3",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T16:39:55.357Z",
+      "timestampLocal": "2026-12-08T16:39:55.357Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.156.196.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=EAC040824RZ3&nombre_proveedor_razon_social=EDITORIAL+ACONTCER+S.A.+DE+C.V.+&nombre_representante_legal=Francisco+Jos%C3%A9+De+la+Pe%C3%B1a+de+Le%C3%B3n+&email=redaccion_elheraldo%40yahoo.com.mx",
+      "previousEventHash": "62de170e451a4c511733cc68c1eb0b25a1ca57d7431e372b4286f9b9c4ce4b5f",
+      "documentHash": "d7eb57fbbe816accffaace78243b8800ac6ce4dbda4ac49ca2284cb9ceb92db0",
+      "eventHash": "d7a563440f1933c41d305c789258455681c3f31b9ebb6a47b7021c7b6ef47fc8"
+    },
+    {
+      "eventId": "54a44d6c-926c-459f-b31e-ec3040108528",
+      "uid": "EAC040824RZ3",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-08T16:40:52.424Z",
+      "timestampLocal": "2026-12-08T10:40:52.424Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.156.196.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/d0061714-f4d0-4f5b-8873-8e53814872f3",
+      "previousEventHash": "d7a563440f1933c41d305c789258455681c3f31b9ebb6a47b7021c7b6ef47fc8",
+      "documentHash": "9ac0800f73c95adc79906a96871311ba4a43b8a8f194c447027779603109a0ac",
+      "signatureHash": "bcd93c3a500b4d9e2137cb295e6d83ee761c37a0020433a90a6634e59db4ac7a",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-08T10:40:48.951Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "cec3a292019084c486be02cea16043b49be9bc15f5f0be6349ccf9d89cc6e5ec"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-08T16:40:52.752Z"
+  }
 }
