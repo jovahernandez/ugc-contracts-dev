@@ -3,7 +3,7 @@
   "declarationId": "a7045ae7-2f6b-4fc9-a782-b678359e26e5",
   "token": "5dbe24a4-19c2-4562-a42c-4356495291b4",
   "createdAt": "2026-12-08T03:07:42.580Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "dulce angelica villaseñor gomez",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Dulce Villaseñor",
     "email": "dulce@culinariamexicana.com.mx"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "e2599a03146a3fbc4f736091263b652bca805e3144da6d896f4184a08cd4c0a2",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-08T03:08:21.206Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/VIGD851129MM2",
+  "signatureMetadata": {
+    "ip": "189.206.121.166",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-08T03:08:24.538Z",
+    "signedAtLocal": "2026-12-07T21:08:24.538Z"
+  },
+  "documentHash": "4b69f398e5c6595bb57ab97db2c278df252d50b426889d87c70da581a961e5f3",
   "auditTrail": [
     {
       "eventId": "d4406d3b-bf2f-45c2-8ed9-ad95040aa8e0",
@@ -140,6 +148,86 @@
         "representante": "Dulce Villaseñor"
       },
       "eventHash": "f29b0513094db2fbea05f68852c613b9d696a90caa12e65a0be4ca98119d04a5"
+    },
+    {
+      "eventId": "9bbe5a66-84b1-41f9-974f-dd5dde1c46cc",
+      "uid": "VIGD851129MM2",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T03:07:56.123Z",
+      "timestampLocal": "2026-12-08T03:07:56.123Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.206.121.166",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=VIGD851129MM2&nombre_proveedor_razon_social=dulce+angelica+villase%C3%B1or+gomez&nombre_representante_legal=Dulce+Villase%C3%B1or&email=dulce%40culinariamexicana.com.mx",
+      "previousEventHash": "f29b0513094db2fbea05f68852c613b9d696a90caa12e65a0be4ca98119d04a5",
+      "documentHash": "df324881a500e2133500c5f6254703dd87ada40de64351c22c015e1cab9f2d5d",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "fec67eaefcd7b4ba171eab008f149feb3c88c0c46fe27af711aa886013573f88"
+    },
+    {
+      "eventId": "c7b2368f-2ad2-40b4-8936-33f1e4592d9a",
+      "uid": "VIGD851129MM2",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T03:07:56.123Z",
+      "timestampLocal": "2026-12-08T03:07:56.123Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.206.121.166",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=VIGD851129MM2&nombre_proveedor_razon_social=dulce+angelica+villase%C3%B1or+gomez&nombre_representante_legal=Dulce+Villase%C3%B1or&email=dulce%40culinariamexicana.com.mx",
+      "previousEventHash": "fec67eaefcd7b4ba171eab008f149feb3c88c0c46fe27af711aa886013573f88",
+      "documentHash": "df324881a500e2133500c5f6254703dd87ada40de64351c22c015e1cab9f2d5d",
+      "metadata": {
+        "proveedor": "dulce angelica villaseñor gomez",
+        "representante": "Dulce Villaseñor"
+      },
+      "eventHash": "c280b58888ec2bc875edccaec0bf04698c794cc63760571e581e82da69d8aa29"
+    },
+    {
+      "eventId": "d3de60e6-1346-47e4-8c4f-a74a9ad9c023",
+      "uid": "VIGD851129MM2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T03:07:59.372Z",
+      "timestampLocal": "2026-12-08T03:07:59.372Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.206.121.166",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=VIGD851129MM2&nombre_proveedor_razon_social=dulce+angelica+villase%C3%B1or+gomez&nombre_representante_legal=Dulce+Villase%C3%B1or&email=dulce%40culinariamexicana.com.mx",
+      "previousEventHash": "c280b58888ec2bc875edccaec0bf04698c794cc63760571e581e82da69d8aa29",
+      "documentHash": "df324881a500e2133500c5f6254703dd87ada40de64351c22c015e1cab9f2d5d",
+      "eventHash": "d4416e74edade09fe46a478541eb79a339e759ec4399098d7bcfe2da9a29eed7"
+    },
+    {
+      "eventId": "17fc1b09-e003-4629-b3e6-945dc05824c6",
+      "uid": "VIGD851129MM2",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-08T03:08:24.539Z",
+      "timestampLocal": "2026-12-07T21:08:24.539Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.206.121.166",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/5dbe24a4-19c2-4562-a42c-4356495291b4",
+      "previousEventHash": "d4416e74edade09fe46a478541eb79a339e759ec4399098d7bcfe2da9a29eed7",
+      "documentHash": "4b69f398e5c6595bb57ab97db2c278df252d50b426889d87c70da581a961e5f3",
+      "signatureHash": "7bc7cdd198efdfe38dd2c67744e1fecda5db051623e75bb0caa105ec70da73ff",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T21:08:21.206Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "8d3530b1067174b7a800a40b99ed2bb2d4983935c213715fe354e5192b71a1ba"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 10,
+    "verifiedAt": "2026-12-08T03:08:24.753Z"
+  }
 }
