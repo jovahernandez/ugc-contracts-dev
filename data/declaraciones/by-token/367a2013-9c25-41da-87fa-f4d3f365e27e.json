@@ -3,8 +3,18 @@
   "declarationId": "6acae8c7-3047-43a2-a4ad-7c88e4c90ab5",
   "token": "367a2013-9c25-41da-87fa-f4d3f365e27e",
   "createdAt": "2026-12-08T02:35:47.026Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "BEATRIZ NOGUEIRA DE MELO",
+    "nombre_representante_legal": "Beatriz Nogueira de Melo",
+    "email": "comercial@bianogueira.co"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "BEATRIZ NOGUEIRA DE MELO",
+    "nombre_representante_legal": "Beatriz Nogueira de Melo",
+    "email": "comercial@bianogueira.co"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "BEATRIZ NOGUEIRA DE MELO",
     "nombre_representante_legal": "Beatriz Nogueira de Melo",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "dff8ed5b6efc9cce7df3dca89ff24cf8384312be39dbdc65285fe4b045bf07e1",
+  "auditTrail": [
+    {
+      "eventId": "a493a2d7-b779-4ac3-b3ac-4e0b80ae9fb7",
+      "uid": "58.493.870/0001-20",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T02:35:53.774Z",
+      "timestampLocal": "2026-12-08T02:35:53.774Z",
+      "timezone": "UTC+0",
+      "ipAddress": "179.209.140.172",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=58.493.870%2F0001-20&nombre_proveedor_razon_social=BEATRIZ+NOGUEIRA+DE+MELO&nombre_representante_legal=Beatriz+Nogueira+de+Melo&email=comercial%40bianogueira.co",
+      "previousEventHash": null,
+      "documentHash": "dff8ed5b6efc9cce7df3dca89ff24cf8384312be39dbdc65285fe4b045bf07e1",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "687462a8fc3bd74becbe9a1d48515e7382fe814b84e4beaf23812e9b494bea99"
+    },
+    {
+      "eventId": "366dbd27-633d-4621-bc60-397cd7e94908",
+      "uid": "58.493.870/0001-20",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T02:35:53.775Z",
+      "timestampLocal": "2026-12-08T02:35:53.775Z",
+      "timezone": "UTC+0",
+      "ipAddress": "179.209.140.172",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=58.493.870%2F0001-20&nombre_proveedor_razon_social=BEATRIZ+NOGUEIRA+DE+MELO&nombre_representante_legal=Beatriz+Nogueira+de+Melo&email=comercial%40bianogueira.co",
+      "previousEventHash": "687462a8fc3bd74becbe9a1d48515e7382fe814b84e4beaf23812e9b494bea99",
+      "documentHash": "dff8ed5b6efc9cce7df3dca89ff24cf8384312be39dbdc65285fe4b045bf07e1",
+      "metadata": {
+        "proveedor": "BEATRIZ NOGUEIRA DE MELO",
+        "representante": "Beatriz Nogueira de Melo"
+      },
+      "eventHash": "741566dae96a7d450c460bebd31b51126d9f6518c4cccd4ff642534b87e64a7c"
+    }
+  ]
 }
