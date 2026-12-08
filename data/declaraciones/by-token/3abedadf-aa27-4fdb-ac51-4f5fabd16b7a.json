@@ -3,7 +3,7 @@
   "declarationId": "8ba1cee2-01de-49de-b5dd-901afd72139a",
   "token": "3abedadf-aa27-4fdb-ac51-4f5fabd16b7a",
   "createdAt": "2026-12-08T16:51:56.955Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "MIGUEL ANGEL LARA MOTE",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "MIGUEL ANGEL LARA MOTE",
     "email": "miguellara285@hotmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "1c1cf3822941a9b8882bf6cef0d1c3ce8fc0b2805968769e29db82bc79ffe5ab",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-08T17:01:47.825Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/LAMM7202172J0",
+  "signatureMetadata": {
+    "ip": "187.193.129.213",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "signedAtUtc": "2026-12-08T17:01:51.016Z",
+    "signedAtLocal": "2026-12-08T11:01:51.016Z"
+  },
+  "documentHash": "4f9ddd0c8a404774d1bc4c63e8590122cb9d13e6cdfb67cfe440c11a0799e2b3",
   "auditTrail": [
     {
       "eventId": "0c17f3fd-124d-49bc-9c92-a057eff95288",
@@ -103,6 +111,49 @@
         "representante": "MIGUEL ANGEL LARA MOTE"
       },
       "eventHash": "304f200d2b206a1c049c6864f98dc3bccc10d2d871b94c9dede7253d1872cddf"
+    },
+    {
+      "eventId": "5ad17b11-3d06-4ba0-b7da-c93afa439176",
+      "uid": "LAMM7202172J0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T16:54:19.299Z",
+      "timestampLocal": "2026-12-08T16:54:19.299Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.193.129.213",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=LAMM7202172J0&nombre_proveedor_razon_social=MIGUEL+ANGEL+LARA+MOTE&nombre_representante_legal=MIGUEL+ANGEL+LARA+MOTE&email=miguellara285%40hotmail.com",
+      "previousEventHash": "304f200d2b206a1c049c6864f98dc3bccc10d2d871b94c9dede7253d1872cddf",
+      "documentHash": "1c1cf3822941a9b8882bf6cef0d1c3ce8fc0b2805968769e29db82bc79ffe5ab",
+      "eventHash": "543a0c5eaa61daeed0b05c84333f2fc3769081e022392ef7b3bc9c276e23e0a6"
+    },
+    {
+      "eventId": "c498e74d-b9fb-46bf-9ae3-2e0beb5f4924",
+      "uid": "LAMM7202172J0",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-08T17:01:51.016Z",
+      "timestampLocal": "2026-12-08T11:01:51.016Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.193.129.213",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/3abedadf-aa27-4fdb-ac51-4f5fabd16b7a",
+      "previousEventHash": "543a0c5eaa61daeed0b05c84333f2fc3769081e022392ef7b3bc9c276e23e0a6",
+      "documentHash": "4f9ddd0c8a404774d1bc4c63e8590122cb9d13e6cdfb67cfe440c11a0799e2b3",
+      "signatureHash": "ccfa35b1c680549dbe3dca17673e70688387dab516f197be7ddcdbe913b0fa0a",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-08T11:01:47.825Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "6adaec19ae34e84fc3f003344cf4cf44f35f4bca1f6126f5761f06ed0fafd80a"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-08T17:01:51.395Z"
+  }
 }
