@@ -3,7 +3,7 @@
   "declarationId": "f7144e32-266c-4304-9aaf-6326bd49bc73",
   "token": "f89f5413-5066-4ac6-9b95-dfddec012cc5",
   "createdAt": "2026-12-08T20:37:09.956Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Mónica Lizeth Murillo Magallanes",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Mónica Lizeth Murillo Magallanes",
     "email": "monicaamurillom@hotmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "a5eaf10df66955bd19714fdd3d4399876c0c95e0279724e76adf31ed3a536fdb",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-08T20:42:15.780Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/MUMM9011086R0",
+  "signatureMetadata": {
+    "ip": "187.190.204.161",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-08T20:42:21.373Z",
+    "signedAtLocal": "2026-12-08T14:42:21.373Z"
+  },
+  "documentHash": "066921c07eb4a33413ad17ad0d17fa6c6831fa96e03aae0fea81c1933a2f1be9",
   "auditTrail": [
     {
       "eventId": "ad33d149-d22e-40cd-8d0a-f32b495d657b",
@@ -66,6 +74,101 @@
         "representante": "Mónica Lizeth Murillo Magallanes"
       },
       "eventHash": "d523cf41438472220cd5f8dd99fe89cd3e2be6f08df595096f5217d97d334ba4"
+    },
+    {
+      "eventId": "78beeff9-0966-488b-a74b-c45f60cbce17",
+      "uid": "MUMM9011086R0",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T20:37:24.444Z",
+      "timestampLocal": "2026-12-08T20:37:24.444Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.204.161",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "d523cf41438472220cd5f8dd99fe89cd3e2be6f08df595096f5217d97d334ba4",
+      "documentHash": "80708a4ff3d2f47104c0ba117eb6a041b2f1df84b2b03080103054f76fd13c7a",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "b98158f3ea48898ac5c85dafa1e0ec18256290e9e39fc0cbcd98c60f7d219f87"
+    },
+    {
+      "eventId": "83909063-70ea-480b-9be2-ea4e0413fd83",
+      "uid": "MUMM9011086R0",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T20:37:24.444Z",
+      "timestampLocal": "2026-12-08T20:37:24.444Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.204.161",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "b98158f3ea48898ac5c85dafa1e0ec18256290e9e39fc0cbcd98c60f7d219f87",
+      "documentHash": "80708a4ff3d2f47104c0ba117eb6a041b2f1df84b2b03080103054f76fd13c7a",
+      "metadata": {
+        "proveedor": "Mónica Lizeth Murillo Magallanes",
+        "representante": "Mónica Lizeth Murillo Magallanes"
+      },
+      "eventHash": "31c5599d196dd0101c2db2687b638ba6d5dac076b333f88a16ab14dae434fea5"
+    },
+    {
+      "eventId": "c51e1a68-95a9-40ac-b6c6-817fe229594e",
+      "uid": "MUMM9011086R0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T20:37:27.932Z",
+      "timestampLocal": "2026-12-08T20:37:27.932Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.204.161",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "31c5599d196dd0101c2db2687b638ba6d5dac076b333f88a16ab14dae434fea5",
+      "documentHash": "80708a4ff3d2f47104c0ba117eb6a041b2f1df84b2b03080103054f76fd13c7a",
+      "eventHash": "a13e10c2cd38e8ae9bbc42f0df41b001ddff6c92945639493b614cb50a3a9450"
+    },
+    {
+      "eventId": "b0e0fdcb-49fc-4d10-9738-767393e85b4f",
+      "uid": "MUMM9011086R0",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T20:37:41.610Z",
+      "timestampLocal": "2026-12-08T20:37:41.610Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.204.161",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "a13e10c2cd38e8ae9bbc42f0df41b001ddff6c92945639493b614cb50a3a9450",
+      "documentHash": "80708a4ff3d2f47104c0ba117eb6a041b2f1df84b2b03080103054f76fd13c7a",
+      "eventHash": "6f03dd14e51757e614b177fb5d9423a0e6462a24c670b29ca9af4a4b51bfb700"
+    },
+    {
+      "eventId": "6a912116-3804-4d52-bb14-d61587a25a1c",
+      "uid": "MUMM9011086R0",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-08T20:42:21.374Z",
+      "timestampLocal": "2026-12-08T14:42:21.374Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.190.204.161",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "6f03dd14e51757e614b177fb5d9423a0e6462a24c670b29ca9af4a4b51bfb700",
+      "documentHash": "066921c07eb4a33413ad17ad0d17fa6c6831fa96e03aae0fea81c1933a2f1be9",
+      "signatureHash": "a11b90f0283502cff6db19f58ff99354550584c13a7f27b9f874b5faa9ba810d",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-08T14:42:15.780Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "ee9f11ea2b34b1d49368b40877d3aee8fb43756ddc34286e75577bcdcbefb503"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-12-08T20:42:21.687Z"
+  }
 }
