@@ -3,7 +3,7 @@
   "declarationId": "ccc2de23-18da-4cba-af29-a5a95e6fa11e",
   "token": "0c968337-daa5-460e-980c-96770c2ea35b",
   "createdAt": "2026-12-08T12:17:21.399Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "THIEGO NOVAIS 38390689839",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Thiego Novais",
     "email": "contato@observatoriopotter.com.br"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "1e5b8d51af012cf5d2d05881cc13f30421b33ccf9dab5ca67f622ddaffd7b971",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-08T12:18:16.154Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/35.507.113%2F0001-62",
+  "signatureMetadata": {
+    "ip": "201.69.155.170",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-08T12:18:19.433Z",
+    "signedAtLocal": "2026-12-08T09:18:19.433Z"
+  },
+  "documentHash": "f222fb9fed9107130d63525d92bb2d5830985cb4f4794e340fd7a41c065164db",
   "auditTrail": [
     {
       "eventId": "9c667537-e2b3-41b7-8b22-00b7613709ed",
@@ -66,6 +74,64 @@
         "representante": "Thiego Novais"
       },
       "eventHash": "5f8e25bb6d55aac4c1c8a8f9d68cafa186829b8cef7e7b84b2ffd0afa7d678fc"
+    },
+    {
+      "eventId": "34890392-9af6-4a59-ba88-8b966bb535f9",
+      "uid": "35.507.113/0001-62",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T12:17:32.160Z",
+      "timestampLocal": "2026-12-08T12:17:32.160Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.69.155.170",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=35.507.113%2F0001-62&nombre_proveedor_razon_social=THIEGO+NOVAIS+38390689839&nombre_representante_legal=Thiego+Novais&email=contato%40observatoriopotter.com.br",
+      "previousEventHash": "5f8e25bb6d55aac4c1c8a8f9d68cafa186829b8cef7e7b84b2ffd0afa7d678fc",
+      "documentHash": "1e5b8d51af012cf5d2d05881cc13f30421b33ccf9dab5ca67f622ddaffd7b971",
+      "eventHash": "f6fc5211cefd064a19619daed24470a8a1fcca791951787df31dac29138331f2"
+    },
+    {
+      "eventId": "71fcb0db-7cc2-41ed-8787-f694ad3a19ac",
+      "uid": "35.507.113/0001-62",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T12:18:03.559Z",
+      "timestampLocal": "2026-12-08T12:18:03.559Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.69.155.170",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "f6fc5211cefd064a19619daed24470a8a1fcca791951787df31dac29138331f2",
+      "documentHash": "1e5b8d51af012cf5d2d05881cc13f30421b33ccf9dab5ca67f622ddaffd7b971",
+      "eventHash": "503b126d546fbd9bcd788c95fc4182473e504e319b28e7e06d5b5ae9afe5d9d4"
+    },
+    {
+      "eventId": "8e86e1cb-a3b0-4d6b-9eed-09e1fda99054",
+      "uid": "35.507.113/0001-62",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-08T12:18:19.433Z",
+      "timestampLocal": "2026-12-08T09:18:19.433Z",
+      "timezone": "UTC-3",
+      "ipAddress": "201.69.155.170",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/0c968337-daa5-460e-980c-96770c2ea35b",
+      "previousEventHash": "503b126d546fbd9bcd788c95fc4182473e504e319b28e7e06d5b5ae9afe5d9d4",
+      "documentHash": "f222fb9fed9107130d63525d92bb2d5830985cb4f4794e340fd7a41c065164db",
+      "signatureHash": "4a108cad1646143c2177a341a29345a5600b1a7251cc974b316e75773f712076",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-08T09:18:16.154Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "3caba5fb368bafa8ad50650d8f12d8b3558acc6f6d86fa80366e3cee8dcd9651"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-12-08T12:18:19.710Z"
+  }
 }
