@@ -3,7 +3,7 @@
   "declarationId": "6acae8c7-3047-43a2-a4ad-7c88e4c90ab5",
   "token": "367a2013-9c25-41da-87fa-f4d3f365e27e",
   "createdAt": "2026-12-08T02:35:47.026Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "BEATRIZ NOGUEIRA DE MELO",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Beatriz Nogueira de Melo",
     "email": "comercial@bianogueira.co"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "8f8dded358c1a9e675b50bbc62d8cf75c3c4940bbeea85b929082657541bea4f",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-08T02:36:36.265Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/58.493.870%2F0001-20",
+  "signatureMetadata": {
+    "ip": "179.209.140.172",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-08T02:36:42.269Z",
+    "signedAtLocal": "2026-12-07T23:36:42.269Z"
+  },
+  "documentHash": "4aaf68da461fb7b0d29fb084747bf1035877126cd8155b0fbff4c65a9b040486",
   "auditTrail": [
     {
       "eventId": "a493a2d7-b779-4ac3-b3ac-4e0b80ae9fb7",
@@ -140,6 +148,49 @@
         "representante": "Beatriz Nogueira de Melo"
       },
       "eventHash": "468654ccece04303f87830b631947f238ad92bbe230d465f47c7bd0e552d5f95"
+    },
+    {
+      "eventId": "ef1d0c81-578f-462c-9a99-5bec469659b9",
+      "uid": "58.493.870/0001-20",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-08T02:36:07.148Z",
+      "timestampLocal": "2026-12-08T02:36:07.148Z",
+      "timezone": "UTC+0",
+      "ipAddress": "179.209.140.172",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "468654ccece04303f87830b631947f238ad92bbe230d465f47c7bd0e552d5f95",
+      "documentHash": "8f8dded358c1a9e675b50bbc62d8cf75c3c4940bbeea85b929082657541bea4f",
+      "eventHash": "567c7bfa70994c8fd6d1f396a85f6904c67d6b42802e33a56b0ba8d32c575491"
+    },
+    {
+      "eventId": "1392317c-5082-4e3e-919c-af70b0f3ba80",
+      "uid": "58.493.870/0001-20",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-08T02:36:42.269Z",
+      "timestampLocal": "2026-12-07T23:36:42.269Z",
+      "timezone": "UTC-3",
+      "ipAddress": "179.209.140.172",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/367a2013-9c25-41da-87fa-f4d3f365e27e",
+      "previousEventHash": "567c7bfa70994c8fd6d1f396a85f6904c67d6b42802e33a56b0ba8d32c575491",
+      "documentHash": "4aaf68da461fb7b0d29fb084747bf1035877126cd8155b0fbff4c65a9b040486",
+      "signatureHash": "ed21da6254f919ff60956f0d868c86580f2595bdfeeeddf392c6e8bd4090753c",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-07T23:36:36.265Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "a7cb7f86ae17b7097ddc04ea040d079e5cc2247f08757136c4d81db9d1fbb4b7"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 8,
+    "verifiedAt": "2026-12-08T02:36:42.518Z"
+  }
 }
