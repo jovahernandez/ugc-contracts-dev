@@ -3,8 +3,18 @@
   "declarationId": "a77ed647-6a03-4531-bfdb-34e52a1ad9a1",
   "token": "9767de7e-0d29-4507-bb5e-bc5eab440c86",
   "createdAt": "2026-12-08T18:53:02.739Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Ulises Morales Rios",
+    "nombre_representante_legal": "Ulises Morales Rios",
+    "email": "anettelazc.collab@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Ulises Morales Rios",
+    "nombre_representante_legal": "Ulises Morales Rios",
+    "email": "anettelazc.collab@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Ulises Morales Rios",
     "nombre_representante_legal": "Ulises Morales Rios",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "8b2193d419dfbf5894225e1c14c6e7e247476eeb71688f4ec6e9c169ed7e30b6",
+  "auditTrail": [
+    {
+      "eventId": "f2afcd10-0d00-4a9c-a417-c14b73535862",
+      "uid": "MORU940509GMA",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T18:53:14.122Z",
+      "timestampLocal": "2026-12-08T18:53:14.122Z",
+      "timezone": "UTC+0",
+      "ipAddress": "186.96.5.209",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=MORU940509GMA&nombre_proveedor_razon_social=Ulises+Morales+Rios&nombre_representante_legal=Ulises+Morales+Rios&email=anettelazc.collab%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "8b2193d419dfbf5894225e1c14c6e7e247476eeb71688f4ec6e9c169ed7e30b6",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "b8dd896ed75fac19ba96d7a61f7bf4fc07d8d89e6e9724c55fc7c3c758d11968"
+    },
+    {
+      "eventId": "33ecdfe5-41cc-45d3-a734-34cebfffcd4b",
+      "uid": "MORU940509GMA",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T18:53:14.122Z",
+      "timestampLocal": "2026-12-08T18:53:14.122Z",
+      "timezone": "UTC+0",
+      "ipAddress": "186.96.5.209",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=MORU940509GMA&nombre_proveedor_razon_social=Ulises+Morales+Rios&nombre_representante_legal=Ulises+Morales+Rios&email=anettelazc.collab%40gmail.com",
+      "previousEventHash": "b8dd896ed75fac19ba96d7a61f7bf4fc07d8d89e6e9724c55fc7c3c758d11968",
+      "documentHash": "8b2193d419dfbf5894225e1c14c6e7e247476eeb71688f4ec6e9c169ed7e30b6",
+      "metadata": {
+        "proveedor": "Ulises Morales Rios",
+        "representante": "Ulises Morales Rios"
+      },
+      "eventHash": "74cb76e0e5c92fd5d2bb2128a6600a7f37cb61c7b41e380bf8e6f391335c39de"
+    }
+  ]
 }
