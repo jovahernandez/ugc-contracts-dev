@@ -3,8 +3,18 @@
   "declarationId": "6d99288e-b67d-42b7-8a98-7ae803931811",
   "token": "061b9df9-51c0-4c4d-88bf-1d9b758f6773",
   "createdAt": "2026-12-08T22:33:40.217Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "en",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "White Buffalo Agency",
+    "nombre_representante_legal": "Ninguno officialmente",
+    "email": "durazo@arizona.edu"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "White Buffalo Agency",
+    "nombre_representante_legal": "Ninguno officialmente",
+    "email": "durazo@arizona.edu"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "White Buffalo Agency",
     "nombre_representante_legal": "Ninguno officialmente",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "cd86e54e825a66cbeaf3b9634f6a0e00ba8d18fdfb01613e4b6c64ee362c3bf2",
+  "auditTrail": [
+    {
+      "eventId": "b71b4f17-c6ab-4b79-8e61-82fd6468a8ca",
+      "uid": "81-0708840",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-08T22:33:50.245Z",
+      "timestampLocal": "2026-12-08T22:33:50.245Z",
+      "timezone": "UTC+0",
+      "ipAddress": "73.127.77.209",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=81-0708840&nombre_proveedor_razon_social=White+Buffalo+Agency&nombre_representante_legal=Ninguno+officialmente+&email=durazo%40arizona.edu",
+      "previousEventHash": null,
+      "documentHash": "cd86e54e825a66cbeaf3b9634f6a0e00ba8d18fdfb01613e4b6c64ee362c3bf2",
+      "metadata": {
+        "language": "en"
+      },
+      "eventHash": "e97785120174e35287b3c478c974a8f975f1619ddb48d7f560705ccad4be9943"
+    },
+    {
+      "eventId": "fdd76c52-f268-4221-b188-5fe5ade6e670",
+      "uid": "81-0708840",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-08T22:33:50.246Z",
+      "timestampLocal": "2026-12-08T22:33:50.246Z",
+      "timezone": "UTC+0",
+      "ipAddress": "73.127.77.209",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=81-0708840&nombre_proveedor_razon_social=White+Buffalo+Agency&nombre_representante_legal=Ninguno+officialmente+&email=durazo%40arizona.edu",
+      "previousEventHash": "e97785120174e35287b3c478c974a8f975f1619ddb48d7f560705ccad4be9943",
+      "documentHash": "cd86e54e825a66cbeaf3b9634f6a0e00ba8d18fdfb01613e4b6c64ee362c3bf2",
+      "metadata": {
+        "proveedor": "White Buffalo Agency",
+        "representante": "Ninguno officialmente"
+      },
+      "eventHash": "3363d003082adb4d79982b954b697d289c09db4199c56cbb59c6e17fd24a463c"
+    }
+  ]
 }
