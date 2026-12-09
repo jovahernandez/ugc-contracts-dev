@@ -3,7 +3,7 @@
   "declarationId": "8646d65e-b034-4b4d-9e84-be0b89bf6c83",
   "token": "f85f7e36-ab6a-4c76-a954-954b38fb2d61",
   "createdAt": "2026-12-09T17:49:22.474Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "EDELENY BERNARDO GALINDO",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "NO",
     "email": "edluager@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "20c0beee04a5dc23bae2920e6ee01e3b80422cf5a6c304e252b9b3b67d3164b7",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-09T17:50:26.712Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/BEGE001230U13",
+  "signatureMetadata": {
+    "ip": "201.97.168.201",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-09T17:50:32.490Z",
+    "signedAtLocal": "2026-12-09T11:50:32.490Z"
+  },
+  "documentHash": "47cf01c91f5d9dd7330cede26c6f4187c1e5692be70462f1b68a804f9b708757",
   "auditTrail": [
     {
       "eventId": "645ed0a7-1442-48be-af64-30244f5e764a",
@@ -66,6 +74,49 @@
         "representante": "NO"
       },
       "eventHash": "97541bd7f2341f42fe3511163e2ea61e0bd9010a6b4d3774bcfa52ce73903c07"
+    },
+    {
+      "eventId": "2f312605-455c-458b-b82d-d4b7f3bcb7a5",
+      "uid": "BEGE001230U13",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-09T17:49:40.916Z",
+      "timestampLocal": "2026-12-09T17:49:40.916Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.97.168.201",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=BEGE001230U13&nombre_proveedor_razon_social=EDELENY+BERNARDO+GALINDO&nombre_representante_legal=NO&email=edluager%40gmail.com",
+      "previousEventHash": "97541bd7f2341f42fe3511163e2ea61e0bd9010a6b4d3774bcfa52ce73903c07",
+      "documentHash": "20c0beee04a5dc23bae2920e6ee01e3b80422cf5a6c304e252b9b3b67d3164b7",
+      "eventHash": "5db5a3c1895543b2c95fd5ad55f35e9b9ea52972e074d643684a2414e4d8149f"
+    },
+    {
+      "eventId": "12885570-9175-4e98-aabd-e236d4e15352",
+      "uid": "BEGE001230U13",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-09T17:50:32.490Z",
+      "timestampLocal": "2026-12-09T11:50:32.490Z",
+      "timezone": "UTC-6",
+      "ipAddress": "201.97.168.201",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/f85f7e36-ab6a-4c76-a954-954b38fb2d61",
+      "previousEventHash": "5db5a3c1895543b2c95fd5ad55f35e9b9ea52972e074d643684a2414e4d8149f",
+      "documentHash": "47cf01c91f5d9dd7330cede26c6f4187c1e5692be70462f1b68a804f9b708757",
+      "signatureHash": "599fa1db3951c4aa61c771242a32dca1fdcff614f65315ea5e13068bea6302b6",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-09T11:50:26.712Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "155349f1e59f07f6363a88ae355220de95216869432014e875aa1d10bf09433c"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-09T17:50:32.797Z"
+  }
 }
