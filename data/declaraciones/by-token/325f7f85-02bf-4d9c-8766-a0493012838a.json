@@ -3,8 +3,18 @@
   "declarationId": "717c2ce8-4c3d-4cd8-8fdb-736cfb097feb",
   "token": "325f7f85-02bf-4d9c-8766-a0493012838a",
   "createdAt": "2026-12-09T20:35:09.618Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "DESPACHO DURANGO",
+    "nombre_representante_legal": "MARTIN CASAS ALATRISTE PARLANGE",
+    "email": "IRENE@ANFITEATRO.MANAGEMENT"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "DESPACHO DURANGO",
+    "nombre_representante_legal": "MARTIN CASAS ALATRISTE PARLANGE",
+    "email": "IRENE@ANFITEATRO.MANAGEMENT"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "DESPACHO DURANGO",
     "nombre_representante_legal": "MARTIN CASAS ALATRISTE PARLANGE",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "331d8ac2d558ef58c42776c745c11984f7aea51868ae958995ef59f3578eb5b5",
+  "auditTrail": [
+    {
+      "eventId": "6ea464ab-8a11-4edd-8826-f357b6475552",
+      "uid": "DDU160203JY0",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T20:35:15.727Z",
+      "timestampLocal": "2026-12-09T20:35:15.727Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.185.146",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-GB,en-US;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=DDU160203JY0&nombre_proveedor_razon_social=DESPACHO+DURANGO&nombre_representante_legal=MARTIN+CASAS+ALATRISTE+PARLANGE&email=IRENE%40ANFITEATRO.MANAGEMENT",
+      "previousEventHash": null,
+      "documentHash": "331d8ac2d558ef58c42776c745c11984f7aea51868ae958995ef59f3578eb5b5",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "bb528957f09b04416423941a68a2cf155a7cf773e81a80e4e4e8c3c160e8b613"
+    },
+    {
+      "eventId": "06642d80-1664-4d96-a904-93d089c0ddff",
+      "uid": "DDU160203JY0",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T20:35:15.727Z",
+      "timestampLocal": "2026-12-09T20:35:15.727Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.185.146",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-GB,en-US;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=DDU160203JY0&nombre_proveedor_razon_social=DESPACHO+DURANGO&nombre_representante_legal=MARTIN+CASAS+ALATRISTE+PARLANGE&email=IRENE%40ANFITEATRO.MANAGEMENT",
+      "previousEventHash": "bb528957f09b04416423941a68a2cf155a7cf773e81a80e4e4e8c3c160e8b613",
+      "documentHash": "331d8ac2d558ef58c42776c745c11984f7aea51868ae958995ef59f3578eb5b5",
+      "metadata": {
+        "proveedor": "DESPACHO DURANGO",
+        "representante": "MARTIN CASAS ALATRISTE PARLANGE"
+      },
+      "eventHash": "cfb4779f0751ee7f01414a950ddd659976244c084b1be9fd4acf2c026addec96"
+    }
+  ]
 }
