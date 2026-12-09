@@ -3,8 +3,18 @@
   "declarationId": "a7df0ea7-a6f1-42f1-8096-86db0fea24b6",
   "token": "76277968-aee3-43ed-8483-ff58eba63b2f",
   "createdAt": "2026-12-09T17:50:19.931Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "MARIA RIESTRA GONZALEZ",
+    "nombre_representante_legal": "María Riestra González",
+    "email": "mari.ri.glez@hotmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "MARIA RIESTRA GONZALEZ",
+    "nombre_representante_legal": "María Riestra González",
+    "email": "mari.ri.glez@hotmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "MARIA RIESTRA GONZALEZ",
     "nombre_representante_legal": "María Riestra González",
@@ -18,5 +28,118 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "f79761178cb392dff3197378c1a743e7f5ac6aca8f6cbd867ab9fbb605be7cca",
+  "auditTrail": [
+    {
+      "eventId": "d886a340-fa5b-4dc5-bdc6-60233621b9c6",
+      "uid": "RIGM9809159W5",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T17:50:27.093Z",
+      "timestampLocal": "2026-12-09T17:50:27.093Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.203.216",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "bb063da33009f153fa82e9826eb7be8e22e23599504a5d6d6d379c03f53aaea0",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "d94072406009f29eaae67fdbc0ad83d795ac9c4f1bf21ee0d023defe2cf2e686"
+    },
+    {
+      "eventId": "6c830ca2-30b5-48a8-abed-1ca31fb878f0",
+      "uid": "RIGM9809159W5",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T17:50:27.093Z",
+      "timestampLocal": "2026-12-09T17:50:27.093Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.203.216",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "d94072406009f29eaae67fdbc0ad83d795ac9c4f1bf21ee0d023defe2cf2e686",
+      "documentHash": "bb063da33009f153fa82e9826eb7be8e22e23599504a5d6d6d379c03f53aaea0",
+      "metadata": {
+        "proveedor": "MARIA RIESTRA GONZALEZ",
+        "representante": "María Riestra González"
+      },
+      "eventHash": "f8c2367f49e95dab01c06d4b47790b8016d4cafebf48fcd79e27a379cc6278a6"
+    },
+    {
+      "eventId": "f8047221-cc57-489f-8490-21538cc52298",
+      "uid": "RIGM9809159W5",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T17:50:30.477Z",
+      "timestampLocal": "2026-12-09T17:50:30.477Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.203.216",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "f8c2367f49e95dab01c06d4b47790b8016d4cafebf48fcd79e27a379cc6278a6",
+      "documentHash": "005c1bcea9d756f9e4de8012b45281303a1fe4b232d1c842eef5e5fb288447a6",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "63dff61090a4fc677e239d08ae4fe55381c04534d9171ce4997a6e5204d898cf"
+    },
+    {
+      "eventId": "0b50d25b-e64e-47d9-96ca-059c16a04d1f",
+      "uid": "RIGM9809159W5",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T17:50:30.477Z",
+      "timestampLocal": "2026-12-09T17:50:30.477Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.203.216",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "63dff61090a4fc677e239d08ae4fe55381c04534d9171ce4997a6e5204d898cf",
+      "documentHash": "005c1bcea9d756f9e4de8012b45281303a1fe4b232d1c842eef5e5fb288447a6",
+      "metadata": {
+        "proveedor": "MARIA RIESTRA GONZALEZ",
+        "representante": "María Riestra González"
+      },
+      "eventHash": "3d99dbdc9f75ba2d3625e93bdfcecf0fa90e7345ed7df81314732db0e3e9eba0"
+    },
+    {
+      "eventId": "9b4d6d9a-2a1b-40d2-8266-915b01477a3a",
+      "uid": "RIGM9809159W5",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T17:50:34.456Z",
+      "timestampLocal": "2026-12-09T17:50:34.456Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.203.216",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "3d99dbdc9f75ba2d3625e93bdfcecf0fa90e7345ed7df81314732db0e3e9eba0",
+      "documentHash": "f79761178cb392dff3197378c1a743e7f5ac6aca8f6cbd867ab9fbb605be7cca",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "948ac2de9f5915fd2a80930d85de821f40cf228ea727236134ec2feb0a902c2b"
+    },
+    {
+      "eventId": "05e2fada-d148-4482-921b-68465ca56c60",
+      "uid": "RIGM9809159W5",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T17:50:34.456Z",
+      "timestampLocal": "2026-12-09T17:50:34.456Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.251.203.216",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "948ac2de9f5915fd2a80930d85de821f40cf228ea727236134ec2feb0a902c2b",
+      "documentHash": "f79761178cb392dff3197378c1a743e7f5ac6aca8f6cbd867ab9fbb605be7cca",
+      "metadata": {
+        "proveedor": "MARIA RIESTRA GONZALEZ",
+        "representante": "María Riestra González"
+      },
+      "eventHash": "c8d338d980472b9518363b7acf11e9d4fe5d4c1ed1adbae0ee6138721d352b5d"
+    }
+  ]
 }
