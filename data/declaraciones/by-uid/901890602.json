@@ -3,7 +3,7 @@
   "declarationId": "b1d466d8-31c7-444a-a89e-e357ab7d042a",
   "token": "6f17c9c8-c3ba-41eb-8af3-2f23e20de577",
   "createdAt": "2026-12-09T15:37:12.321Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "GONITICO SAS",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "JULIAN ANDRES PINILLA SIERRA",
     "email": "asesoriasjspinzon@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "d716852eecd20bdbd7ae183e12dbbfa7beee91eadc2c30348a09da943ab6f8e6",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-09T15:37:56.074Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/901890602",
+  "signatureMetadata": {
+    "ip": "190.24.58.25",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-09T15:37:59.444Z",
+    "signedAtLocal": "2026-12-09T10:37:59.444Z"
+  },
+  "documentHash": "5a5112e7c88f3b2b4deb2ae60b35cf807fad87d8fc52d7b44434714939073220",
   "auditTrail": [
     {
       "eventId": "9c4a73ba-599c-4612-86ca-495f1233178e",
@@ -103,6 +111,49 @@
         "representante": "JULIAN ANDRES PINILLA SIERRA"
       },
       "eventHash": "74ea2ed493b26ccba900d0bc8392ef916a6f42f03219efd18d91231883341d2b"
+    },
+    {
+      "eventId": "c0c91200-eb89-4466-8356-8ed105c5030d",
+      "uid": "901890602",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-09T15:37:28.880Z",
+      "timestampLocal": "2026-12-09T15:37:28.880Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.24.58.25",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-CO,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=901890602&nombre_proveedor_razon_social=GONITICO+SAS&nombre_representante_legal=JULIAN+ANDRES+PINILLA+SIERRA&email=asesoriasjspinzon%40gmail.com",
+      "previousEventHash": "74ea2ed493b26ccba900d0bc8392ef916a6f42f03219efd18d91231883341d2b",
+      "documentHash": "d716852eecd20bdbd7ae183e12dbbfa7beee91eadc2c30348a09da943ab6f8e6",
+      "eventHash": "07fdbe4966db919d7d6e5a945b76b6f8f2d55f15ec70d35ccfff0bd23b9d8c8b"
+    },
+    {
+      "eventId": "8c328a83-e03b-40fb-8520-2ad35530b93a",
+      "uid": "901890602",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-09T15:37:59.444Z",
+      "timestampLocal": "2026-12-09T10:37:59.444Z",
+      "timezone": "UTC-5",
+      "ipAddress": "190.24.58.25",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-CO,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/6f17c9c8-c3ba-41eb-8af3-2f23e20de577",
+      "previousEventHash": "07fdbe4966db919d7d6e5a945b76b6f8f2d55f15ec70d35ccfff0bd23b9d8c8b",
+      "documentHash": "5a5112e7c88f3b2b4deb2ae60b35cf807fad87d8fc52d7b44434714939073220",
+      "signatureHash": "6928eeebda23b434bfa40c871facd745e06c1e6b33fd5cc0eb21c2c4c1821c9a",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-09T10:37:56.074Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "25f18c363c4fb2364671c1f9176f42fc837e1c9e23ad0a33a4f9d9437c4d63dc"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-09T15:37:59.672Z"
+  }
 }
