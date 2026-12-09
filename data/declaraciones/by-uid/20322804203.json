@@ -3,8 +3,18 @@
   "declarationId": "33b9e531-915c-488e-8583-41da97523408",
   "token": "ac9c64ba-8843-42e9-b712-f8f81925ce35",
   "createdAt": "2026-12-09T17:15:54.867Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Juan Manuel Guzman",
+    "nombre_representante_legal": "Juan Manuel Guzman",
+    "email": "guzmanferreteria@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Juan Manuel Guzman",
+    "nombre_representante_legal": "Juan Manuel Guzman",
+    "email": "guzmanferreteria@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Juan Manuel Guzman",
     "nombre_representante_legal": "Juan Manuel Guzman",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "e9921bd469ed5253b45796d98d452b6154e19f89058d6e7ebec122f3d1904fd2",
+  "auditTrail": [
+    {
+      "eventId": "8ce7ecc4-59c7-49aa-b17d-6a044003157e",
+      "uid": "20322804203",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T17:16:04.492Z",
+      "timestampLocal": "2026-12-09T17:16:04.492Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.116.60.207",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=20322804203&nombre_proveedor_razon_social=Juan+Manuel+Guzman&nombre_representante_legal=Juan+Manuel+Guzman&email=guzmanferreteria%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "e9921bd469ed5253b45796d98d452b6154e19f89058d6e7ebec122f3d1904fd2",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "87e48e86c36f4869b9708ca4b676eabf14fb9fe49ff7989f54d92b277c4cffc5"
+    },
+    {
+      "eventId": "c6877194-785d-4722-80a2-ad5f65cf939b",
+      "uid": "20322804203",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T17:16:04.492Z",
+      "timestampLocal": "2026-12-09T17:16:04.492Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.116.60.207",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=20322804203&nombre_proveedor_razon_social=Juan+Manuel+Guzman&nombre_representante_legal=Juan+Manuel+Guzman&email=guzmanferreteria%40gmail.com",
+      "previousEventHash": "87e48e86c36f4869b9708ca4b676eabf14fb9fe49ff7989f54d92b277c4cffc5",
+      "documentHash": "e9921bd469ed5253b45796d98d452b6154e19f89058d6e7ebec122f3d1904fd2",
+      "metadata": {
+        "proveedor": "Juan Manuel Guzman",
+        "representante": "Juan Manuel Guzman"
+      },
+      "eventHash": "a0546910803b7c2d8be39669717c729ad16e74768193366ab3f74e0f2da5b9e8"
+    }
+  ]
 }
