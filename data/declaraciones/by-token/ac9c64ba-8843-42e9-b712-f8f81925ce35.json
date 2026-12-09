@@ -3,7 +3,7 @@
   "declarationId": "33b9e531-915c-488e-8583-41da97523408",
   "token": "ac9c64ba-8843-42e9-b712-f8f81925ce35",
   "createdAt": "2026-12-09T17:15:54.867Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Juan Manuel Guzman",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Juan Manuel Guzman",
     "email": "guzmanferreteria@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "e9921bd469ed5253b45796d98d452b6154e19f89058d6e7ebec122f3d1904fd2",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-09T17:17:02.576Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/20322804203",
+  "signatureMetadata": {
+    "ip": "181.116.60.207",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-09T17:17:08.255Z",
+    "signedAtLocal": "2026-12-09T14:17:08.255Z"
+  },
+  "documentHash": "24a064a44a8da70c419dc8445b175382d4006829c09bf46b0c91d1ad34674feb",
   "auditTrail": [
     {
       "eventId": "8ce7ecc4-59c7-49aa-b17d-6a044003157e",
@@ -66,6 +74,49 @@
         "representante": "Juan Manuel Guzman"
       },
       "eventHash": "a0546910803b7c2d8be39669717c729ad16e74768193366ab3f74e0f2da5b9e8"
+    },
+    {
+      "eventId": "933e0b52-2154-48d1-9321-4c1b557aefbf",
+      "uid": "20322804203",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-09T17:16:09.080Z",
+      "timestampLocal": "2026-12-09T17:16:09.080Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.116.60.207",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=20322804203&nombre_proveedor_razon_social=Juan+Manuel+Guzman&nombre_representante_legal=Juan+Manuel+Guzman&email=guzmanferreteria%40gmail.com",
+      "previousEventHash": "a0546910803b7c2d8be39669717c729ad16e74768193366ab3f74e0f2da5b9e8",
+      "documentHash": "e9921bd469ed5253b45796d98d452b6154e19f89058d6e7ebec122f3d1904fd2",
+      "eventHash": "1dce7b419f1e14633e5d78cadf5f9e667584795cd58af67cb5ad508ef186c0ac"
+    },
+    {
+      "eventId": "ab8346ea-fa99-4542-a061-e26053d3467b",
+      "uid": "20322804203",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-09T17:17:08.255Z",
+      "timestampLocal": "2026-12-09T14:17:08.255Z",
+      "timezone": "UTC-3",
+      "ipAddress": "181.116.60.207",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/ac9c64ba-8843-42e9-b712-f8f81925ce35",
+      "previousEventHash": "1dce7b419f1e14633e5d78cadf5f9e667584795cd58af67cb5ad508ef186c0ac",
+      "documentHash": "24a064a44a8da70c419dc8445b175382d4006829c09bf46b0c91d1ad34674feb",
+      "signatureHash": "98fe91b621da468a0bae9e65a6dd62dd677da1a6dbea941b8392ae6ce80f677d",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-09T14:17:02.576Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "db95030f86b96cb6787577cc3ad41d019c77236590b5c82f2df0c54a63649aa1"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-09T17:17:08.614Z"
+  }
 }
