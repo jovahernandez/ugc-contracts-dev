@@ -3,8 +3,18 @@
   "declarationId": "8ce418e4-cad4-4046-ad63-f7489d4db962",
   "token": "0840c9f0-a62d-49ec-8b00-44a70a25e26c",
   "createdAt": "2026-12-09T20:32:36.427Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "IVAN JONATHAN AQUINO ALARCON",
+    "nombre_representante_legal": "N/A",
+    "email": "jonytentaculos@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "IVAN JONATHAN AQUINO ALARCON",
+    "nombre_representante_legal": "N/A",
+    "email": "jonytentaculos@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "IVAN JONATHAN AQUINO ALARCON",
     "nombre_representante_legal": "N/A",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "f38ae5dbb8532696a6355dba8d783999b4f32f569971bf763e597988782777b4",
+  "auditTrail": [
+    {
+      "eventId": "fad4f47a-8fbf-41b7-9b25-d65517c67060",
+      "uid": "AUAI900705BQ1",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T20:32:45.492Z",
+      "timestampLocal": "2026-12-09T20:32:45.492Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.165.61.123",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AUAI900705BQ1&nombre_proveedor_razon_social=IVAN+JONATHAN+AQUINO+ALARCON&nombre_representante_legal=N%2FA&email=jonytentaculos%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "f38ae5dbb8532696a6355dba8d783999b4f32f569971bf763e597988782777b4",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "69d4ce02d3e0d9aeeaaf1824f2568dcbd740666af4022eec03f4345ad9c1b1f4"
+    },
+    {
+      "eventId": "3fa21e07-63a9-48bf-b0b5-c6276204ce83",
+      "uid": "AUAI900705BQ1",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T20:32:45.492Z",
+      "timestampLocal": "2026-12-09T20:32:45.492Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.165.61.123",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AUAI900705BQ1&nombre_proveedor_razon_social=IVAN+JONATHAN+AQUINO+ALARCON&nombre_representante_legal=N%2FA&email=jonytentaculos%40gmail.com",
+      "previousEventHash": "69d4ce02d3e0d9aeeaaf1824f2568dcbd740666af4022eec03f4345ad9c1b1f4",
+      "documentHash": "f38ae5dbb8532696a6355dba8d783999b4f32f569971bf763e597988782777b4",
+      "metadata": {
+        "proveedor": "IVAN JONATHAN AQUINO ALARCON",
+        "representante": "N/A"
+      },
+      "eventHash": "27578743a2bb2b9581aaacbb64133e99fd6198f65fb2503289ed976a28a63034"
+    }
+  ]
 }
