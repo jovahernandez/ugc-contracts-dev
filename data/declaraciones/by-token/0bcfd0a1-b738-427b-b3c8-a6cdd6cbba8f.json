@@ -3,8 +3,18 @@
   "declarationId": "c7365b56-ab4e-4287-8250-94563d4a271e",
   "token": "0bcfd0a1-b738-427b-b3c8-a6cdd6cbba8f",
   "createdAt": "2026-12-09T15:35:30.789Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Sofia Aburto Olmos",
+    "nombre_representante_legal": "sofia aburto",
+    "email": "collab.sofaburto@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Sofia Aburto Olmos",
+    "nombre_representante_legal": "sofia aburto",
+    "email": "collab.sofaburto@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Sofia Aburto Olmos",
     "nombre_representante_legal": "sofia aburto",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "7d24b103b1d76c922096d790c7946ecf4fe4f676cfe50a6a92e37ba4a7a1c3a7",
+  "auditTrail": [
+    {
+      "eventId": "0f7180b4-2eba-4bfc-a9ef-bf70de333997",
+      "uid": "AUOS981204UE7",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T15:35:55.655Z",
+      "timestampLocal": "2026-12-09T15:35:55.655Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.146.234.72",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "7d24b103b1d76c922096d790c7946ecf4fe4f676cfe50a6a92e37ba4a7a1c3a7",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "8e2ec0a5962b9758491e73a39a8a007af7709a4cfed45666f30b265590ef9528"
+    },
+    {
+      "eventId": "127b7e0b-d1cc-42d4-98a7-23ab7f5378fc",
+      "uid": "AUOS981204UE7",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T15:35:55.655Z",
+      "timestampLocal": "2026-12-09T15:35:55.655Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.146.234.72",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "8e2ec0a5962b9758491e73a39a8a007af7709a4cfed45666f30b265590ef9528",
+      "documentHash": "7d24b103b1d76c922096d790c7946ecf4fe4f676cfe50a6a92e37ba4a7a1c3a7",
+      "metadata": {
+        "proveedor": "Sofia Aburto Olmos",
+        "representante": "sofia aburto"
+      },
+      "eventHash": "c8484242ed463f91d34391b5d2f3ad4b9bfbfa3446fd9648088788d5b7be6199"
+    }
+  ]
 }
