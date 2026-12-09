@@ -3,7 +3,7 @@
   "declarationId": "b6905d7a-a003-4894-b58e-1689f293b530",
   "token": "de70f9dc-8568-45a1-8ca0-b9fe695d07f8",
   "createdAt": "2026-12-09T19:54:31.053Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Zahira Merary flores moreno",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Zahira flores",
     "email": "merrymorf5@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "b6f23380f19a8bda4e7f048aa39757c830c91eefd87faaf2b8c8fe226765ecd5",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-09T20:02:10.104Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/FOMZ980105JKA",
+  "signatureMetadata": {
+    "ip": "189.180.64.247",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-09T20:02:16.060Z",
+    "signedAtLocal": "2026-12-09T14:02:16.060Z"
+  },
+  "documentHash": "2662c9112498dd8816c6a02c21d25bddf3309b45790788a27d237ef822c50cb0",
   "auditTrail": [
     {
       "eventId": "acbea0da-4b98-4daf-a042-5928803d1b3a",
@@ -120,115 +128,136 @@
       "eventHash": "8c436c48099405844e3745642413f3b2d101927b9ee2b9cb640c280df741dea3"
     },
     {
-      "eventId": "48db31aa-96ad-4aae-a79f-54c6da919130",
+      "eventId": "04f4e9ca-ef42-4728-ab3a-02f73ac6ca8a",
       "uid": "FOMZ980105JKA",
       "eventType": "language_selected",
-      "timestampUtc": "2026-12-09T20:00:25.688Z",
-      "timestampLocal": "2026-12-09T20:00:25.688Z",
+      "timestampUtc": "2026-12-09T20:00:26.480Z",
+      "timestampLocal": "2026-12-09T20:00:26.480Z",
       "timezone": "UTC+0",
       "ipAddress": "189.180.64.247",
       "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
       "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
       "referer": "https://coi-acuerdo.up.railway.app/",
       "previousEventHash": "8c436c48099405844e3745642413f3b2d101927b9ee2b9cb640c280df741dea3",
-      "documentHash": "4de5fdb2758634a3a368fd1068be58b5d877f86294fa36e280b97f036c33265c",
+      "documentHash": "b6f23380f19a8bda4e7f048aa39757c830c91eefd87faaf2b8c8fe226765ecd5",
       "metadata": {
         "language": "es"
       },
-      "eventHash": "4b32e27fde06bf765bfe3bdcabbd10f8fb32d9a44d7d1e2fd125c635a085cc1e"
+      "eventHash": "3ecaf1f64455615bfd01da6011dc3cee55f20d27cb659ee97f3a4589c1dc5e18"
     },
     {
-      "eventId": "cd285e69-708e-47bf-be33-dfb32eeadabe",
+      "eventId": "be54d0fb-e391-4563-baa3-9ff82c654d18",
       "uid": "FOMZ980105JKA",
       "eventType": "document_created",
-      "timestampUtc": "2026-12-09T20:00:25.688Z",
-      "timestampLocal": "2026-12-09T20:00:25.688Z",
+      "timestampUtc": "2026-12-09T20:00:26.481Z",
+      "timestampLocal": "2026-12-09T20:00:26.481Z",
       "timezone": "UTC+0",
       "ipAddress": "189.180.64.247",
       "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
       "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
       "referer": "https://coi-acuerdo.up.railway.app/",
-      "previousEventHash": "4b32e27fde06bf765bfe3bdcabbd10f8fb32d9a44d7d1e2fd125c635a085cc1e",
-      "documentHash": "4de5fdb2758634a3a368fd1068be58b5d877f86294fa36e280b97f036c33265c",
+      "previousEventHash": "3ecaf1f64455615bfd01da6011dc3cee55f20d27cb659ee97f3a4589c1dc5e18",
+      "documentHash": "b6f23380f19a8bda4e7f048aa39757c830c91eefd87faaf2b8c8fe226765ecd5",
       "metadata": {
         "proveedor": "Zahira Merary flores moreno",
         "representante": "Zahira flores"
       },
-      "eventHash": "1b2462c57537b70860c10c295afcbcb859529e9d2acedd54e5395f838a8f6d7c"
+      "eventHash": "ed156a55e1cb2994077b5190b32ab7d68bb0c2190f35429b78520228942ae0c4"
     },
     {
-      "eventId": "3b6083bf-33d4-4b1a-953a-ba0d860a1716",
+      "eventId": "44260f3d-53fc-4596-82ba-e8aa23c4ed82",
       "uid": "FOMZ980105JKA",
       "eventType": "language_selected",
-      "timestampUtc": "2026-12-09T20:00:26.433Z",
-      "timestampLocal": "2026-12-09T20:00:26.433Z",
+      "timestampUtc": "2026-12-09T20:00:27.352Z",
+      "timestampLocal": "2026-12-09T20:00:27.352Z",
       "timezone": "UTC+0",
       "ipAddress": "189.180.64.247",
       "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
       "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
       "referer": "https://coi-acuerdo.up.railway.app/",
-      "previousEventHash": "1b2462c57537b70860c10c295afcbcb859529e9d2acedd54e5395f838a8f6d7c",
+      "previousEventHash": "ed156a55e1cb2994077b5190b32ab7d68bb0c2190f35429b78520228942ae0c4",
       "documentHash": "b6f23380f19a8bda4e7f048aa39757c830c91eefd87faaf2b8c8fe226765ecd5",
       "metadata": {
         "language": "es"
       },
-      "eventHash": "bedbdf33d1e0821942c0c91ca134891064f5d62f456ac686a8ef3d9ef2386783"
+      "eventHash": "0b18f3497e87e7c3b48bf84ff1b24e63e7a6c26f44db061334f7ea7fe54524e5"
     },
     {
-      "eventId": "14398068-4bb6-4ab9-a44d-7b43bf177ac7",
+      "eventId": "07aec56a-f96f-4c7e-b491-6ff472fabf4b",
       "uid": "FOMZ980105JKA",
       "eventType": "document_created",
-      "timestampUtc": "2026-12-09T20:00:26.433Z",
-      "timestampLocal": "2026-12-09T20:00:26.433Z",
+      "timestampUtc": "2026-12-09T20:00:27.352Z",
+      "timestampLocal": "2026-12-09T20:00:27.352Z",
       "timezone": "UTC+0",
       "ipAddress": "189.180.64.247",
       "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
       "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
       "referer": "https://coi-acuerdo.up.railway.app/",
-      "previousEventHash": "bedbdf33d1e0821942c0c91ca134891064f5d62f456ac686a8ef3d9ef2386783",
+      "previousEventHash": "0b18f3497e87e7c3b48bf84ff1b24e63e7a6c26f44db061334f7ea7fe54524e5",
       "documentHash": "b6f23380f19a8bda4e7f048aa39757c830c91eefd87faaf2b8c8fe226765ecd5",
       "metadata": {
         "proveedor": "Zahira Merary flores moreno",
         "representante": "Zahira flores"
       },
-      "eventHash": "9a02402a00b206f82f7e9722bdc500e6999663c15debf0524179f25cfe5a3a25"
+      "eventHash": "ef7628ceaf7f904d5bc334836c3a7c41c4228db26d8698111bcd3b0d9e3e20c4"
     },
     {
-      "eventId": "1c74d8b7-f4db-44e0-af05-a27d0c283c4f",
+      "eventId": "f201fa8c-1c7a-49da-9dda-7262753a901a",
       "uid": "FOMZ980105JKA",
-      "eventType": "language_selected",
-      "timestampUtc": "2026-12-09T20:00:27.084Z",
-      "timestampLocal": "2026-12-09T20:00:27.084Z",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-09T20:00:32.043Z",
+      "timestampLocal": "2026-12-09T20:00:32.043Z",
       "timezone": "UTC+0",
       "ipAddress": "189.180.64.247",
       "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
       "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
       "referer": "https://coi-acuerdo.up.railway.app/",
-      "previousEventHash": "9a02402a00b206f82f7e9722bdc500e6999663c15debf0524179f25cfe5a3a25",
+      "previousEventHash": "ef7628ceaf7f904d5bc334836c3a7c41c4228db26d8698111bcd3b0d9e3e20c4",
       "documentHash": "b6f23380f19a8bda4e7f048aa39757c830c91eefd87faaf2b8c8fe226765ecd5",
-      "metadata": {
-        "language": "es"
-      },
-      "eventHash": "98b869f38697142422e86743f887fed87d383c5c5a503bc5c30fa8507b1d648d"
+      "eventHash": "4f54b4ddd27e6e60a438e3fe54853b5b2627a0733a0c075e7f946b236b238398"
     },
     {
-      "eventId": "d6c1cb8d-cb81-41e2-9912-25bb4cb5ce48",
+      "eventId": "e626100a-7753-4f08-a397-668af6c14631",
       "uid": "FOMZ980105JKA",
-      "eventType": "document_created",
-      "timestampUtc": "2026-12-09T20:00:27.084Z",
-      "timestampLocal": "2026-12-09T20:00:27.084Z",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-09T20:00:49.090Z",
+      "timestampLocal": "2026-12-09T20:00:49.090Z",
       "timezone": "UTC+0",
       "ipAddress": "189.180.64.247",
       "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
       "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
-      "referer": "https://coi-acuerdo.up.railway.app/",
-      "previousEventHash": "98b869f38697142422e86743f887fed87d383c5c5a503bc5c30fa8507b1d648d",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "4f54b4ddd27e6e60a438e3fe54853b5b2627a0733a0c075e7f946b236b238398",
       "documentHash": "b6f23380f19a8bda4e7f048aa39757c830c91eefd87faaf2b8c8fe226765ecd5",
+      "eventHash": "fde0d606cdb7d18a4e466f2dc117ad139b562f116b1beca3e0eaaa5337eccebf"
+    },
+    {
+      "eventId": "283dead7-8383-44fe-b741-362a21fbc453",
+      "uid": "FOMZ980105JKA",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-09T20:02:16.060Z",
+      "timestampLocal": "2026-12-09T14:02:16.060Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.180.64.247",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_8 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.35 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "fde0d606cdb7d18a4e466f2dc117ad139b562f116b1beca3e0eaaa5337eccebf",
+      "documentHash": "2662c9112498dd8816c6a02c21d25bddf3309b45790788a27d237ef822c50cb0",
+      "signatureHash": "76a86204116535fbb82c38af4d9ae7cadb8d77eeebcb17f404b38d7b0ebdc107",
       "metadata": {
-        "proveedor": "Zahira Merary flores moreno",
-        "representante": "Zahira flores"
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-09T14:02:10.104Z",
+        "tieneConflicto": false,
+        "conflicto": null
       },
-      "eventHash": "a762d4c8b23742ef0c40630c351c069a99f8d10400fa1dbb67383ea6511cd95c"
+      "eventHash": "14aa7fd14e16329fb355af887f9922a51db9bd8810fcd3860bd5f558bb6ed8b0"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 12,
+    "verifiedAt": "2026-12-09T20:02:16.472Z"
+  }
 }
