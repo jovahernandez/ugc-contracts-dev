@@ -3,8 +3,18 @@
   "declarationId": "9883e6fa-8e73-49c4-99e7-56d68ec61d59",
   "token": "5f6165fb-b6fa-4e30-bc7c-c2c170f25116",
   "createdAt": "2026-12-09T23:32:19.609Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "LUIS MANUEL CRUZ CAMPOS",
+    "nombre_representante_legal": "Luis Cruz",
+    "email": "luis.cc1519@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "LUIS MANUEL CRUZ CAMPOS",
+    "nombre_representante_legal": "Luis Cruz",
+    "email": "luis.cc1519@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "LUIS MANUEL CRUZ CAMPOS",
     "nombre_representante_legal": "Luis Cruz",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "4eabc4ae5b653008ab2a14d705ca0e6c187484955fd46f7b8dc7b7a9ba6aba34",
+  "auditTrail": [
+    {
+      "eventId": "8db6b490-02c8-4321-9acf-77d8951d2602",
+      "uid": "CUCL021015235",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T23:32:27.915Z",
+      "timestampLocal": "2026-12-09T23:32:27.915Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.135.59.189",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "4eabc4ae5b653008ab2a14d705ca0e6c187484955fd46f7b8dc7b7a9ba6aba34",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "42e64c4eb55356a94bb3bfa55b5ec72d7c235c4fab76be5ac86433bd36d42b79"
+    },
+    {
+      "eventId": "bb896556-91fc-4edb-9607-36f0fe07d111",
+      "uid": "CUCL021015235",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T23:32:27.915Z",
+      "timestampLocal": "2026-12-09T23:32:27.915Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.135.59.189",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "42e64c4eb55356a94bb3bfa55b5ec72d7c235c4fab76be5ac86433bd36d42b79",
+      "documentHash": "4eabc4ae5b653008ab2a14d705ca0e6c187484955fd46f7b8dc7b7a9ba6aba34",
+      "metadata": {
+        "proveedor": "LUIS MANUEL CRUZ CAMPOS",
+        "representante": "Luis Cruz"
+      },
+      "eventHash": "27d868653225d951e7feedd428b86f1bf8de1f625963c15cc8a70cdcbd330a11"
+    }
+  ]
 }
