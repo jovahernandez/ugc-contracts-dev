@@ -3,8 +3,18 @@
   "declarationId": "02a538e8-5a65-42ca-96b4-289efa358b84",
   "token": "5d93765b-36d3-458d-a2ba-f1a457d7f8dd",
   "createdAt": "2026-12-09T01:26:39.963Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "MARIA MAGDALENA GINER ROJAS",
+    "nombre_representante_legal": "MARIA MAGDALENA GINER ROJAS",
+    "email": "equipocornejo3@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "MARIA MAGDALENA GINER ROJAS",
+    "nombre_representante_legal": "MARIA MAGDALENA GINER ROJAS",
+    "email": "equipocornejo3@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "MARIA MAGDALENA GINER ROJAS",
     "nombre_representante_legal": "MARIA MAGDALENA GINER ROJAS",
@@ -18,5 +28,81 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "d6592f4aabd7e37af836308124f0a99b2f2946b0c712a83e56dfa78f65c9f5db",
+  "auditTrail": [
+    {
+      "eventId": "bb2b144c-0d5d-4968-8436-7a76cb0b974c",
+      "uid": "GIRM470601P8A",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T01:26:48.156Z",
+      "timestampLocal": "2026-12-09T01:26:48.156Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.172.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GIRM470601P8A&nombre_proveedor_razon_social=MARIA+MAGDALENA+GINER+ROJAS&nombre_representante_legal=MARIA+MAGDALENA+GINER+ROJAS&email=equipocornejo3%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "d6592f4aabd7e37af836308124f0a99b2f2946b0c712a83e56dfa78f65c9f5db",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "72597a682eda2787a0975f28d8e28717c1cd4f9e2de93e731caa8bad0266f7b2"
+    },
+    {
+      "eventId": "2760a655-9b24-4d8b-95b0-e95149fde080",
+      "uid": "GIRM470601P8A",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T01:26:48.156Z",
+      "timestampLocal": "2026-12-09T01:26:48.156Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.172.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GIRM470601P8A&nombre_proveedor_razon_social=MARIA+MAGDALENA+GINER+ROJAS&nombre_representante_legal=MARIA+MAGDALENA+GINER+ROJAS&email=equipocornejo3%40gmail.com",
+      "previousEventHash": "72597a682eda2787a0975f28d8e28717c1cd4f9e2de93e731caa8bad0266f7b2",
+      "documentHash": "d6592f4aabd7e37af836308124f0a99b2f2946b0c712a83e56dfa78f65c9f5db",
+      "metadata": {
+        "proveedor": "MARIA MAGDALENA GINER ROJAS",
+        "representante": "MARIA MAGDALENA GINER ROJAS"
+      },
+      "eventHash": "36940b16ff26e25d27cf6cbb22d2ee70c50912101c0ab8808db189d2038e6582"
+    },
+    {
+      "eventId": "a8477096-0c49-4002-b73b-0f8460d757b9",
+      "uid": "GIRM470601P8A",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T01:26:49.052Z",
+      "timestampLocal": "2026-12-09T01:26:49.052Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.172.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GIRM470601P8A&nombre_proveedor_razon_social=MARIA+MAGDALENA+GINER+ROJAS&nombre_representante_legal=MARIA+MAGDALENA+GINER+ROJAS&email=equipocornejo3%40gmail.com",
+      "previousEventHash": "36940b16ff26e25d27cf6cbb22d2ee70c50912101c0ab8808db189d2038e6582",
+      "documentHash": "d6592f4aabd7e37af836308124f0a99b2f2946b0c712a83e56dfa78f65c9f5db",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "538a4f0bfb4d8aee413f7475b94a44eb71b10e969dda8fbf0e917e9b60842ab3"
+    },
+    {
+      "eventId": "6ea98c9e-7e1f-43f2-8ba7-6fdf0739f5dc",
+      "uid": "GIRM470601P8A",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T01:26:49.052Z",
+      "timestampLocal": "2026-12-09T01:26:49.052Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.172.243",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GIRM470601P8A&nombre_proveedor_razon_social=MARIA+MAGDALENA+GINER+ROJAS&nombre_representante_legal=MARIA+MAGDALENA+GINER+ROJAS&email=equipocornejo3%40gmail.com",
+      "previousEventHash": "538a4f0bfb4d8aee413f7475b94a44eb71b10e969dda8fbf0e917e9b60842ab3",
+      "documentHash": "d6592f4aabd7e37af836308124f0a99b2f2946b0c712a83e56dfa78f65c9f5db",
+      "metadata": {
+        "proveedor": "MARIA MAGDALENA GINER ROJAS",
+        "representante": "MARIA MAGDALENA GINER ROJAS"
+      },
+      "eventHash": "3d770450360139eef3364edf131f8880e77063235d92a54b3d37a162761ff0f0"
+    }
+  ]
 }
