@@ -3,8 +3,18 @@
   "declarationId": "77b9f9bc-e5ef-4158-aa59-04482310e5e9",
   "token": "bca129d7-9427-4862-a496-fccf7931f281",
   "createdAt": "2026-12-09T16:32:40.789Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Andrea Gallardo González",
+    "nombre_representante_legal": "Andrea Gallardo Gonzalez",
+    "email": "andreagallgonz@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Andrea Gallardo González",
+    "nombre_representante_legal": "Andrea Gallardo Gonzalez",
+    "email": "andreagallgonz@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Andrea Gallardo González",
     "nombre_representante_legal": "Andrea Gallardo Gonzalez",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "f09c01bf8b4adf41a7ec13167eafd7e6c2316253348478d0fdb42dd0fdef9341",
+  "auditTrail": [
+    {
+      "eventId": "5373f2ab-0a18-4892-aab1-e4191a39dd14",
+      "uid": "GAGA970531UM8",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T16:32:50.330Z",
+      "timestampLocal": "2026-12-09T16:32:50.330Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.175.59.22",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "f09c01bf8b4adf41a7ec13167eafd7e6c2316253348478d0fdb42dd0fdef9341",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "f4774f0f5b71aa31b98342a886733925a55b60be13b40eb31346343e7baa616e"
+    },
+    {
+      "eventId": "3c37f95c-357e-4564-98f6-1f272b66d76c",
+      "uid": "GAGA970531UM8",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T16:32:50.330Z",
+      "timestampLocal": "2026-12-09T16:32:50.330Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.175.59.22",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "f4774f0f5b71aa31b98342a886733925a55b60be13b40eb31346343e7baa616e",
+      "documentHash": "f09c01bf8b4adf41a7ec13167eafd7e6c2316253348478d0fdb42dd0fdef9341",
+      "metadata": {
+        "proveedor": "Andrea Gallardo González",
+        "representante": "Andrea Gallardo Gonzalez"
+      },
+      "eventHash": "9d37f74504b726100cd08cde17681add2a67c8fe8d256425d514a20eb61ae50c"
+    }
+  ]
 }
