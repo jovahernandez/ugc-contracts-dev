@@ -3,8 +3,18 @@
   "declarationId": "8646d65e-b034-4b4d-9e84-be0b89bf6c83",
   "token": "f85f7e36-ab6a-4c76-a954-954b38fb2d61",
   "createdAt": "2026-12-09T17:49:22.474Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "EDELENY BERNARDO GALINDO",
+    "nombre_representante_legal": "NO",
+    "email": "edluager@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "EDELENY BERNARDO GALINDO",
+    "nombre_representante_legal": "NO",
+    "email": "edluager@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "EDELENY BERNARDO GALINDO",
     "nombre_representante_legal": "NO",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "20c0beee04a5dc23bae2920e6ee01e3b80422cf5a6c304e252b9b3b67d3164b7",
+  "auditTrail": [
+    {
+      "eventId": "645ed0a7-1442-48be-af64-30244f5e764a",
+      "uid": "BEGE001230U13",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T17:49:37.498Z",
+      "timestampLocal": "2026-12-09T17:49:37.498Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.97.168.201",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=BEGE001230U13&nombre_proveedor_razon_social=EDELENY+BERNARDO+GALINDO&nombre_representante_legal=NO&email=edluager%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "20c0beee04a5dc23bae2920e6ee01e3b80422cf5a6c304e252b9b3b67d3164b7",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "74902992e13a6f8789cb7e825f70febb5b98d9923dad55441939b2d3103c0c1c"
+    },
+    {
+      "eventId": "30dbda25-6457-46ba-8e41-4b4e75da3370",
+      "uid": "BEGE001230U13",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T17:49:37.499Z",
+      "timestampLocal": "2026-12-09T17:49:37.499Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.97.168.201",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=BEGE001230U13&nombre_proveedor_razon_social=EDELENY+BERNARDO+GALINDO&nombre_representante_legal=NO&email=edluager%40gmail.com",
+      "previousEventHash": "74902992e13a6f8789cb7e825f70febb5b98d9923dad55441939b2d3103c0c1c",
+      "documentHash": "20c0beee04a5dc23bae2920e6ee01e3b80422cf5a6c304e252b9b3b67d3164b7",
+      "metadata": {
+        "proveedor": "EDELENY BERNARDO GALINDO",
+        "representante": "NO"
+      },
+      "eventHash": "97541bd7f2341f42fe3511163e2ea61e0bd9010a6b4d3774bcfa52ce73903c07"
+    }
+  ]
 }
