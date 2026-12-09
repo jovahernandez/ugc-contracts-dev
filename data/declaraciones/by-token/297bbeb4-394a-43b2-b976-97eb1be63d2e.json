@@ -3,8 +3,18 @@
   "declarationId": "497889a5-7615-4bec-893b-78e7c67bc61d",
   "token": "297bbeb4-394a-43b2-b976-97eb1be63d2e",
   "createdAt": "2026-12-09T22:11:45.590Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
+    "nombre_representante_legal": "ARTURO PANDO DIAZ",
+    "email": "monicachavez.svm@outlook.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
+    "nombre_representante_legal": "ARTURO PANDO DIAZ",
+    "email": "monicachavez.svm@outlook.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
     "nombre_representante_legal": "ARTURO PANDO DIAZ",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "c9176a745faf83a7de3fae10e91944a6bfeb32e0682cc87f39cff1d4cbc88830",
+  "auditTrail": [
+    {
+      "eventId": "741c83e6-4fc4-4528-ac73-f145831e4a59",
+      "uid": "SVH0004065R4",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-09T22:11:55.853Z",
+      "timestampLocal": "2026-12-09T22:11:55.853Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.174.166",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=SVH0004065R4&nombre_proveedor_razon_social=SERVICIOS+VIDEOFILMICOS+HOSPITALARIOS&nombre_representante_legal=ARTURO+PANDO+DIAZ&email=monicachavez.svm%40outlook.com",
+      "previousEventHash": null,
+      "documentHash": "c9176a745faf83a7de3fae10e91944a6bfeb32e0682cc87f39cff1d4cbc88830",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "bb65276589de5626df71238b35e49233d6acc1a0400b3b9fa03eceb306a5b0cd"
+    },
+    {
+      "eventId": "0f87b478-8305-47fc-b5f0-396d0a9718db",
+      "uid": "SVH0004065R4",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-09T22:11:55.854Z",
+      "timestampLocal": "2026-12-09T22:11:55.854Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.174.166",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=SVH0004065R4&nombre_proveedor_razon_social=SERVICIOS+VIDEOFILMICOS+HOSPITALARIOS&nombre_representante_legal=ARTURO+PANDO+DIAZ&email=monicachavez.svm%40outlook.com",
+      "previousEventHash": "bb65276589de5626df71238b35e49233d6acc1a0400b3b9fa03eceb306a5b0cd",
+      "documentHash": "c9176a745faf83a7de3fae10e91944a6bfeb32e0682cc87f39cff1d4cbc88830",
+      "metadata": {
+        "proveedor": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
+        "representante": "ARTURO PANDO DIAZ"
+      },
+      "eventHash": "fd924d9d96a68f78af75ccb72df91ec05664814fb9caabfe42cab31d2231cd49"
+    }
+  ]
 }
