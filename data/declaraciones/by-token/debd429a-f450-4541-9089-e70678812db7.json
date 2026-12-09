@@ -3,7 +3,7 @@
   "declarationId": "5ed61916-0133-484a-8501-1d7806dcfe2a",
   "token": "debd429a-f450-4541-9089-e70678812db7",
   "createdAt": "2026-12-09T17:08:19.945Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "ANAYELI RODRIGUEZ VEGA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "ANAYELI RODRIGUEZ VEGA",
     "email": "danielvq9000@hotmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "50e6a95458467a9c652508a3912612a2ecef68d39ab0e6b9bfc2bb9dfde567ba",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-09T17:11:19.041Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/ROVA7905066AA",
+  "signatureMetadata": {
+    "ip": "189.203.38.236",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-09T17:11:22.437Z",
+    "signedAtLocal": "2026-12-09T11:11:22.437Z"
+  },
+  "documentHash": "d67061c1f9824eb4208a043a3438ab437847197e56aee34e6fbf0296de7efe26",
   "auditTrail": [
     {
       "eventId": "2c7cae2c-ec53-4aeb-b9e4-1ae6ac2c0f9b",
@@ -192,6 +200,49 @@
         "representante": "ANAYELI RODRIGUEZ VEGA"
       },
       "eventHash": "3766ced2a58c775284ea0e0468a919e8075d5870c510337de78f5df2312ea136"
+    },
+    {
+      "eventId": "940c8810-3ce0-4af6-a9cb-f7e89cf5bd39",
+      "uid": "ROVA7905066AA",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-09T17:10:17.715Z",
+      "timestampLocal": "2026-12-09T17:10:17.715Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.188.220.79",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=ROVA7905066AA&nombre_proveedor_razon_social=ANAYELI+RODRIGUEZ+VEGA&nombre_representante_legal=ANAYELI+RODRIGUEZ+VEGA&email=danielvq9000%40hotmail.com",
+      "previousEventHash": "3766ced2a58c775284ea0e0468a919e8075d5870c510337de78f5df2312ea136",
+      "documentHash": "50e6a95458467a9c652508a3912612a2ecef68d39ab0e6b9bfc2bb9dfde567ba",
+      "eventHash": "349216fcf0c0e4dc7ada0eff4f80a95991c709fac1bea3402a0621023671ed0b"
+    },
+    {
+      "eventId": "ef5c06d8-f922-438e-886a-969ae0859944",
+      "uid": "ROVA7905066AA",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-09T17:11:22.437Z",
+      "timestampLocal": "2026-12-09T11:11:22.437Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.203.38.236",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "349216fcf0c0e4dc7ada0eff4f80a95991c709fac1bea3402a0621023671ed0b",
+      "documentHash": "d67061c1f9824eb4208a043a3438ab437847197e56aee34e6fbf0296de7efe26",
+      "signatureHash": "7d8a3c47a42d0d4d3d76412e2f95e700a9d202da4bb4861884f0c50550b5fbf0",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-09T11:11:19.041Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "c31b619eb284413c6ab51bd48b6440e828210314c2e15931959c3c011e03c9ce"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 11,
+    "verifiedAt": "2026-12-09T17:11:22.686Z"
+  }
 }
