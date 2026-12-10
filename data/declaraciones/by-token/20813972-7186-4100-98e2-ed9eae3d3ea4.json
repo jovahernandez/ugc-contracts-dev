@@ -3,7 +3,7 @@
   "declarationId": "b2e66f26-390e-4e75-8258-c30b7cb40520",
   "token": "20813972-7186-4100-98e2-ed9eae3d3ea4",
   "createdAt": "2026-12-10T18:27:00.227Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "TAT KEI PRIVATE SECURITY",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "LUIS ALVA CASTRO",
     "email": "info@linceseguridad.com.mx"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "19880a58259610ed2a6134b82939e8ea571e4a8c961532ebc2a4cf3df6d19dd4",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-10T18:27:51.587Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/TKP2604205L7",
+  "signatureMetadata": {
+    "ip": "187.189.88.237",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-10T18:27:54.977Z",
+    "signedAtLocal": "2026-12-10T12:27:54.977Z"
+  },
+  "documentHash": "643d2f7992e84d34fd174e94408aa014aa6e558a8fc06c276c5e2197cf9ad21e",
   "auditTrail": [
     {
       "eventId": "2bc0525e-1b42-46fa-b663-820a9f8f1314",
@@ -214,6 +222,86 @@
         "representante": "LUIS ALVA CASTRO"
       },
       "eventHash": "506c61386cca2d3c93e368248de515cef0488ab94e9cc4cb4a8de6ccb9a28dfc"
+    },
+    {
+      "eventId": "135d430a-e6a5-40f3-9c18-31dd6a3b12a5",
+      "uid": "TKP2604205L7",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T18:27:19.799Z",
+      "timestampLocal": "2026-12-10T18:27:19.799Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.88.237",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TKP2604205L7&nombre_proveedor_razon_social=TAT+KEI+PRIVATE+SECURITY&nombre_representante_legal=LUIS+ALVA+CASTRO&email=info%40linceseguridad.com.mx",
+      "previousEventHash": "506c61386cca2d3c93e368248de515cef0488ab94e9cc4cb4a8de6ccb9a28dfc",
+      "documentHash": "19880a58259610ed2a6134b82939e8ea571e4a8c961532ebc2a4cf3df6d19dd4",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "7f6d47f95543c2e812b1d75645b4ba713c8ba705420920d514eadda5ec90a5f6"
+    },
+    {
+      "eventId": "1e084bd7-b816-4b96-bc5d-dd23caacdae0",
+      "uid": "TKP2604205L7",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T18:27:19.799Z",
+      "timestampLocal": "2026-12-10T18:27:19.799Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.88.237",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TKP2604205L7&nombre_proveedor_razon_social=TAT+KEI+PRIVATE+SECURITY&nombre_representante_legal=LUIS+ALVA+CASTRO&email=info%40linceseguridad.com.mx",
+      "previousEventHash": "7f6d47f95543c2e812b1d75645b4ba713c8ba705420920d514eadda5ec90a5f6",
+      "documentHash": "19880a58259610ed2a6134b82939e8ea571e4a8c961532ebc2a4cf3df6d19dd4",
+      "metadata": {
+        "proveedor": "TAT KEI PRIVATE SECURITY",
+        "representante": "LUIS ALVA CASTRO"
+      },
+      "eventHash": "a6d681d08466e888bfd8a5d5f580d2f938be92bba41544532beccc09773378da"
+    },
+    {
+      "eventId": "070abbb7-21d9-4dff-9cab-d77b750c0429",
+      "uid": "TKP2604205L7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T18:27:23.202Z",
+      "timestampLocal": "2026-12-10T18:27:23.202Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.88.237",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TKP2604205L7&nombre_proveedor_razon_social=TAT+KEI+PRIVATE+SECURITY&nombre_representante_legal=LUIS+ALVA+CASTRO&email=info%40linceseguridad.com.mx",
+      "previousEventHash": "a6d681d08466e888bfd8a5d5f580d2f938be92bba41544532beccc09773378da",
+      "documentHash": "19880a58259610ed2a6134b82939e8ea571e4a8c961532ebc2a4cf3df6d19dd4",
+      "eventHash": "10bd825ccf90f06b32ea14520c9696134e087384e8c752b8e3ab4e24f55a5bf8"
+    },
+    {
+      "eventId": "ceddcad9-4118-4758-a586-300d4c4ea3b9",
+      "uid": "TKP2604205L7",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-10T18:27:54.977Z",
+      "timestampLocal": "2026-12-10T12:27:54.977Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.189.88.237",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/20813972-7186-4100-98e2-ed9eae3d3ea4",
+      "previousEventHash": "10bd825ccf90f06b32ea14520c9696134e087384e8c752b8e3ab4e24f55a5bf8",
+      "documentHash": "643d2f7992e84d34fd174e94408aa014aa6e558a8fc06c276c5e2197cf9ad21e",
+      "signatureHash": "87953c3620530d8bd8a79f5ca9949eb338fe484a31c479c55786833cc158ee39",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-10T12:27:51.587Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "d7493092fa1245c2bb3cb16e152b83a5546dbeac411288dd74a639cabcad894b"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 14,
+    "verifiedAt": "2026-12-10T18:27:55.319Z"
+  }
 }
