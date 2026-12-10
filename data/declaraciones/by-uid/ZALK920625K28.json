@@ -3,8 +3,18 @@
   "declarationId": "0490033b-a14a-4ad9-8602-464321381e1e",
   "token": "e05c0b1b-1c07-43d5-87cd-4b3600ce66ee",
   "createdAt": "2026-12-10T23:18:38.874Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Karina Georgina Zavala Loria",
+    "nombre_representante_legal": "Karina Georgina Zavala Loria",
+    "email": "legal@beloud.mx"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Karina Georgina Zavala Loria",
+    "nombre_representante_legal": "Karina Georgina Zavala Loria",
+    "email": "legal@beloud.mx"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Karina Georgina Zavala Loria",
     "nombre_representante_legal": "Karina Georgina Zavala Loria",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "45d790a1694fb01d394c79e702318c6127ca8e23ea82ac5dc37abef6abd34b5c",
+  "auditTrail": [
+    {
+      "eventId": "56e57e77-2169-401d-a5a1-5b9f55f23bc1",
+      "uid": "ZALK920625K28",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T23:18:45.657Z",
+      "timestampLocal": "2026-12-10T23:18:45.657Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.145.130",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=ZALK920625K28&nombre_proveedor_razon_social=Karina+Georgina+Zavala+Loria+&nombre_representante_legal=Karina+Georgina+Zavala+Loria+&email=legal%40beloud.mx",
+      "previousEventHash": null,
+      "documentHash": "45d790a1694fb01d394c79e702318c6127ca8e23ea82ac5dc37abef6abd34b5c",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "792f67f9ed1c99f2ab319744b8cbe4a59216cfc6e1362d079bbf63a027bcff2a"
+    },
+    {
+      "eventId": "892f4209-6c69-42e3-869a-51f071cf7e5d",
+      "uid": "ZALK920625K28",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T23:18:45.657Z",
+      "timestampLocal": "2026-12-10T23:18:45.657Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.145.130",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=ZALK920625K28&nombre_proveedor_razon_social=Karina+Georgina+Zavala+Loria+&nombre_representante_legal=Karina+Georgina+Zavala+Loria+&email=legal%40beloud.mx",
+      "previousEventHash": "792f67f9ed1c99f2ab319744b8cbe4a59216cfc6e1362d079bbf63a027bcff2a",
+      "documentHash": "45d790a1694fb01d394c79e702318c6127ca8e23ea82ac5dc37abef6abd34b5c",
+      "metadata": {
+        "proveedor": "Karina Georgina Zavala Loria",
+        "representante": "Karina Georgina Zavala Loria"
+      },
+      "eventHash": "3a3bc8f67dcfc09cd7f978c1d2ddfaedb04f3df8aa10ff5aa4a8f0363ea74c37"
+    }
+  ]
 }
