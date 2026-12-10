@@ -3,8 +3,18 @@
   "declarationId": "e79e3b31-1edb-4a7b-b56c-6bd781932f43",
   "token": "a8f46673-02a1-4964-8c02-443ca3b9898f",
   "createdAt": "2026-12-10T01:09:37.394Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "María del Mar Ibarra Ruiseñor",
+    "nombre_representante_legal": "María del Mar Ibarra Ruiseñor",
+    "email": "mariadelmaribarrar@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "María del Mar Ibarra Ruiseñor",
+    "nombre_representante_legal": "María del Mar Ibarra Ruiseñor",
+    "email": "mariadelmaribarrar@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "María del Mar Ibarra Ruiseñor",
     "nombre_representante_legal": "María del Mar Ibarra Ruiseñor",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "3e5689d5bce0ff204c39be5893bbcabb09a0ab2b2ed565d4be64220caa19dd10",
+  "auditTrail": [
+    {
+      "eventId": "e0609879-eb93-4501-a514-c8b7e61d297f",
+      "uid": "IARM941019QC7",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T01:09:49.883Z",
+      "timestampLocal": "2026-12-10T01:09:49.883Z",
+      "timezone": "UTC+0",
+      "ipAddress": "104.29.201.220",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es;q=0.9,en-MX;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=IARM941019QC7&nombre_proveedor_razon_social=Mar%C3%ADa+del+Mar+Ibarra+Ruise%C3%B1or&nombre_representante_legal=Mar%C3%ADa+del+Mar+Ibarra+Ruise%C3%B1or&email=mariadelmaribarrar%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "3e5689d5bce0ff204c39be5893bbcabb09a0ab2b2ed565d4be64220caa19dd10",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "c05ca8128dcde181f402394e9d16158eb0c431931e72d012c33f4ed468669406"
+    },
+    {
+      "eventId": "f73266f4-d6ae-46e6-8bbf-a32b9110b8f0",
+      "uid": "IARM941019QC7",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T01:09:49.883Z",
+      "timestampLocal": "2026-12-10T01:09:49.883Z",
+      "timezone": "UTC+0",
+      "ipAddress": "104.29.201.220",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es;q=0.9,en-MX;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=IARM941019QC7&nombre_proveedor_razon_social=Mar%C3%ADa+del+Mar+Ibarra+Ruise%C3%B1or&nombre_representante_legal=Mar%C3%ADa+del+Mar+Ibarra+Ruise%C3%B1or&email=mariadelmaribarrar%40gmail.com",
+      "previousEventHash": "c05ca8128dcde181f402394e9d16158eb0c431931e72d012c33f4ed468669406",
+      "documentHash": "3e5689d5bce0ff204c39be5893bbcabb09a0ab2b2ed565d4be64220caa19dd10",
+      "metadata": {
+        "proveedor": "María del Mar Ibarra Ruiseñor",
+        "representante": "María del Mar Ibarra Ruiseñor"
+      },
+      "eventHash": "e94f475a6936cf32775a4543d303d99d42a5eaf141a0d2445fd79847e9f71c8f"
+    }
+  ]
 }
