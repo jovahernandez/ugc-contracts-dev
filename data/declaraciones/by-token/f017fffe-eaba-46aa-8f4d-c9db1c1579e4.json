@@ -3,8 +3,18 @@
   "declarationId": "8bcf0596-0f99-43fa-80b2-7a127a11ffbf",
   "token": "f017fffe-eaba-46aa-8f4d-c9db1c1579e4",
   "createdAt": "2026-12-10T19:18:15.540Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "ATELIER DINFLUENCE SA DE CV",
+    "nombre_representante_legal": "Mario Lopez Pena",
+    "email": "mario.lopez@atelierdinfluence.mx"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "ATELIER DINFLUENCE SA DE CV",
+    "nombre_representante_legal": "Mario Lopez Pena",
+    "email": "mario.lopez@atelierdinfluence.mx"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "ATELIER DINFLUENCE SA DE CV",
     "nombre_representante_legal": "Mario Lopez Pena",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "181ee171858866fb66e14ebd9942f7c45279dd877bdd433aceeddf411ffcaf03",
+  "auditTrail": [
+    {
+      "eventId": "27179e74-690b-4af2-b84d-2ffb5de744f1",
+      "uid": "ADI190522R74",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T19:18:24.041Z",
+      "timestampLocal": "2026-12-10T19:18:24.041Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.96.241",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=ADI190522R74&nombre_proveedor_razon_social=ATELIER+DINFLUENCE+SA+DE+CV&nombre_representante_legal=Mario+Lopez+Pena&email=mario.lopez%40atelierdinfluence.mx",
+      "previousEventHash": null,
+      "documentHash": "181ee171858866fb66e14ebd9942f7c45279dd877bdd433aceeddf411ffcaf03",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "18c11722279c5a82ec950647f9ad7ff9edf377948b3036e9ff3f8cbac7f43623"
+    },
+    {
+      "eventId": "fac3ffbe-8521-4308-824e-e0629004ec94",
+      "uid": "ADI190522R74",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T19:18:24.041Z",
+      "timestampLocal": "2026-12-10T19:18:24.041Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.96.241",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=ADI190522R74&nombre_proveedor_razon_social=ATELIER+DINFLUENCE+SA+DE+CV&nombre_representante_legal=Mario+Lopez+Pena&email=mario.lopez%40atelierdinfluence.mx",
+      "previousEventHash": "18c11722279c5a82ec950647f9ad7ff9edf377948b3036e9ff3f8cbac7f43623",
+      "documentHash": "181ee171858866fb66e14ebd9942f7c45279dd877bdd433aceeddf411ffcaf03",
+      "metadata": {
+        "proveedor": "ATELIER DINFLUENCE SA DE CV",
+        "representante": "Mario Lopez Pena"
+      },
+      "eventHash": "3d369f11f4ea8e6d8323feafbb34ed95f028e881f5e9025baf397cd7e34e0aa3"
+    }
+  ]
 }
