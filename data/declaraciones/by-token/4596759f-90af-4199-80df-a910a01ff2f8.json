@@ -3,8 +3,18 @@
   "declarationId": "04167a14-75dc-4b2d-80a2-9e607595e194",
   "token": "4596759f-90af-4199-80df-a910a01ff2f8",
   "createdAt": "2026-12-10T19:23:54.134Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
+    "nombre_representante_legal": "ARTURO PANDO DIAZ",
+    "email": "monicachavez.svm@outlook.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
+    "nombre_representante_legal": "ARTURO PANDO DIAZ",
+    "email": "monicachavez.svm@outlook.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
     "nombre_representante_legal": "ARTURO PANDO DIAZ",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "6f60c68bfe74108e766152654ea84b98360ec0c1eedd02d6a0719de850a3f8b0",
+  "auditTrail": [
+    {
+      "eventId": "06082019-77d4-44ea-af56-0f2c048a1400",
+      "uid": "SVH0004065R4",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T19:24:02.239Z",
+      "timestampLocal": "2026-12-10T19:24:02.239Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.188.220.125",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "6f60c68bfe74108e766152654ea84b98360ec0c1eedd02d6a0719de850a3f8b0",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "cd25cae124a57c89845ade2b23fa700725d3406f149f0be6cbf427cb96c7a5e5"
+    },
+    {
+      "eventId": "6d0e3f31-5a84-47a0-9237-68efb7b76c6a",
+      "uid": "SVH0004065R4",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T19:24:02.239Z",
+      "timestampLocal": "2026-12-10T19:24:02.239Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.188.220.125",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "cd25cae124a57c89845ade2b23fa700725d3406f149f0be6cbf427cb96c7a5e5",
+      "documentHash": "6f60c68bfe74108e766152654ea84b98360ec0c1eedd02d6a0719de850a3f8b0",
+      "metadata": {
+        "proveedor": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
+        "representante": "ARTURO PANDO DIAZ"
+      },
+      "eventHash": "d80afd6cdad5fd36b72218e4fac0c1b159449e2c0e1d930ad22ec0a8ee246b31"
+    }
+  ]
 }
