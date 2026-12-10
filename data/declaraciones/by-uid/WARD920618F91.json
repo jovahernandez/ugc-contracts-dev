@@ -3,7 +3,7 @@
   "declarationId": "62e0dddb-4e7e-4f1c-8fcd-d77f1bc4531d",
   "token": "5e86426b-9ed9-49ab-98a8-6e2a220a35bc",
   "createdAt": "2026-12-10T06:25:04.154Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Daniela Walker Reed",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "N/A",
     "email": "danywkr@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "024963544fdf1d241aa4009f5fa9ff7270f43b40c0cee6baca2af31433f8b50c",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-10T06:26:38.355Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/WARD920618F91",
+  "signatureMetadata": {
+    "ip": "187.189.215.112",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-10T06:26:41.683Z",
+    "signedAtLocal": "2026-12-10T00:26:41.683Z"
+  },
+  "documentHash": "55574ea02351caf45acf038d43490d7bcd19efcdf9a2e0f12d9b7a8a59e996be",
   "auditTrail": [
     {
       "eventId": "d9ae524a-1c7a-44bd-a1eb-9f7a98f65087",
@@ -66,6 +74,49 @@
         "representante": "N/A"
       },
       "eventHash": "4bf79948f3feb8119c2509303d6fe3bd3d08e9b6b3ce07a92ed2c92dbdffde2a"
+    },
+    {
+      "eventId": "5303256c-2c22-4850-980c-96484a65ae96",
+      "uid": "WARD920618F91",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T06:25:18.044Z",
+      "timestampLocal": "2026-12-10T06:25:18.044Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.215.112",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en-GB;q=0.9,en;q=0.8,es-MX;q=0.7,es;q=0.6,ja-JP;q=0.5,ja;q=0.4",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=WARD920618F91&nombre_proveedor_razon_social=Daniela+Walker+Reed&nombre_representante_legal=N%2FA&email=danywkr%40gmail.com",
+      "previousEventHash": "4bf79948f3feb8119c2509303d6fe3bd3d08e9b6b3ce07a92ed2c92dbdffde2a",
+      "documentHash": "024963544fdf1d241aa4009f5fa9ff7270f43b40c0cee6baca2af31433f8b50c",
+      "eventHash": "568cfdd25bcaacf5696542c8205ac6f005fdd6866528449961c5ffd8d77dc7c7"
+    },
+    {
+      "eventId": "d73e8dfa-ec44-42a4-a1d4-c3be1ea619f3",
+      "uid": "WARD920618F91",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-10T06:26:41.683Z",
+      "timestampLocal": "2026-12-10T00:26:41.683Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.189.215.112",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en-GB;q=0.9,en;q=0.8,es-MX;q=0.7,es;q=0.6,ja-JP;q=0.5,ja;q=0.4",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/5e86426b-9ed9-49ab-98a8-6e2a220a35bc",
+      "previousEventHash": "568cfdd25bcaacf5696542c8205ac6f005fdd6866528449961c5ffd8d77dc7c7",
+      "documentHash": "55574ea02351caf45acf038d43490d7bcd19efcdf9a2e0f12d9b7a8a59e996be",
+      "signatureHash": "d73095cc16fbd06fad7db2aa7ac50b091907e9c7d1e4df4273615dbd689844c5",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-10T00:26:38.355Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "ea5e7be190e20b93230dea37ffd428eb22ddbefdb6fed399d39e34c6427c7073"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-10T06:26:41.871Z"
+  }
 }
