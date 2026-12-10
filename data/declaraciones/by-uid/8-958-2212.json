@@ -3,7 +3,7 @@
   "declarationId": "a5fa6d92-b60d-4ff5-bd0c-0be4f4ad1676",
   "token": "160a33aa-acc2-46fa-b80c-999c5f48ded0",
   "createdAt": "2026-12-10T22:24:29.541Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "JULIANNE ARIELLE ROUX MORGAN",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Julianne Roux",
     "email": "info@julianneroux.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "cba76a99cb9080b7d7c6cd2e9f09eb455ba1d8df9a84f06cd389cf198565f1cc",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-10T22:30:28.832Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/8-958-2212",
+  "signatureMetadata": {
+    "ip": "201.226.60.121",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-10T22:30:35.012Z",
+    "signedAtLocal": "2026-12-10T17:30:35.012Z"
+  },
+  "documentHash": "454c66f53f196029025a00e7b9e29819361be6f6f7eabb06275984d7444e4e06",
   "auditTrail": [
     {
       "eventId": "10322183-b2e6-4b15-b65b-8068625f7161",
@@ -103,6 +111,64 @@
         "representante": "Julianne Roux"
       },
       "eventHash": "4d5dc3f27c96ca14721a6bfca7a4808c10bcaed8ff065755f0a927caee0fa98a"
+    },
+    {
+      "eventId": "c9aac5d7-f6b1-4e83-a3f5-8fbb257f91a5",
+      "uid": "8-958-2212",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T22:24:46.059Z",
+      "timestampLocal": "2026-12-10T22:24:46.059Z",
+      "timezone": "UTC+0",
+      "ipAddress": "186.188.248.22",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=8-958-2212&nombre_proveedor_razon_social=JULIANNE+ARIELLE+ROUX+MORGAN&nombre_representante_legal=Julianne+Roux&email=info%40julianneroux.com",
+      "previousEventHash": "4d5dc3f27c96ca14721a6bfca7a4808c10bcaed8ff065755f0a927caee0fa98a",
+      "documentHash": "cba76a99cb9080b7d7c6cd2e9f09eb455ba1d8df9a84f06cd389cf198565f1cc",
+      "eventHash": "d5d34afb0e4d3d7a427f936103d2ceecd153f13dca1d6013dd51a42d1099dda7"
+    },
+    {
+      "eventId": "7a0e8ed9-e4a5-4c9a-947d-eccc23d80338",
+      "uid": "8-958-2212",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T22:29:32.916Z",
+      "timestampLocal": "2026-12-10T22:29:32.916Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.226.60.121",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "d5d34afb0e4d3d7a427f936103d2ceecd153f13dca1d6013dd51a42d1099dda7",
+      "documentHash": "cba76a99cb9080b7d7c6cd2e9f09eb455ba1d8df9a84f06cd389cf198565f1cc",
+      "eventHash": "386010d11e84dde9e1f2512698c15860676d8b21f388ecea5873efb491d2e36e"
+    },
+    {
+      "eventId": "b915f88a-c3db-4af9-ac37-5edc02162c82",
+      "uid": "8-958-2212",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-10T22:30:35.012Z",
+      "timestampLocal": "2026-12-10T17:30:35.012Z",
+      "timezone": "UTC-5",
+      "ipAddress": "201.226.60.121",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "en-US,en;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "386010d11e84dde9e1f2512698c15860676d8b21f388ecea5873efb491d2e36e",
+      "documentHash": "454c66f53f196029025a00e7b9e29819361be6f6f7eabb06275984d7444e4e06",
+      "signatureHash": "bc7f1babbcc3856f47abe965d39d85beca2ffc57bdbf645226cc5034dd4f58a7",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-10T17:30:28.832Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "fb3cb2b9fdfb17252ca2d6a29251147df5c34af272ee009ce1bf267fa7dd3ef1"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-12-10T22:30:35.340Z"
+  }
 }
