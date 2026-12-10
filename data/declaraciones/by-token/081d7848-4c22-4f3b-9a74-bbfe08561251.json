@@ -3,8 +3,18 @@
   "declarationId": "bdac8555-edd8-4839-9032-0f944bc48026",
   "token": "081d7848-4c22-4f3b-9a74-bbfe08561251",
   "createdAt": "2026-12-10T06:01:27.819Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Gillian Sagardi Cruz",
+    "nombre_representante_legal": "Gillian Sagardi Cruz",
+    "email": "gilliansagardi@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Gillian Sagardi Cruz",
+    "nombre_representante_legal": "Gillian Sagardi Cruz",
+    "email": "gilliansagardi@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Gillian Sagardi Cruz",
     "nombre_representante_legal": "Gillian Sagardi Cruz",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "f20c1366056ed82866b13cf10a2e15df12fe9707ccad49269179138c7dbb58eb",
+  "auditTrail": [
+    {
+      "eventId": "92c010ce-c1b8-416e-aedf-55a04cdbbe15",
+      "uid": "SACG001031DF7",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T06:01:40.527Z",
+      "timestampLocal": "2026-12-10T06:01:40.527Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.145.10",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "f20c1366056ed82866b13cf10a2e15df12fe9707ccad49269179138c7dbb58eb",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "419b6f76949bbcdc62ab6f72c77b8d90019fe0d25aa28724cff2008919708d19"
+    },
+    {
+      "eventId": "111a03c5-6bc2-4252-b686-627fd6f344e5",
+      "uid": "SACG001031DF7",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T06:01:40.527Z",
+      "timestampLocal": "2026-12-10T06:01:40.527Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.145.10",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "419b6f76949bbcdc62ab6f72c77b8d90019fe0d25aa28724cff2008919708d19",
+      "documentHash": "f20c1366056ed82866b13cf10a2e15df12fe9707ccad49269179138c7dbb58eb",
+      "metadata": {
+        "proveedor": "Gillian Sagardi Cruz",
+        "representante": "Gillian Sagardi Cruz"
+      },
+      "eventHash": "52c0e425de45cdd339c63e08445981c09ae3813263bd3d28bec9a955acc0eec2"
+    }
+  ]
 }
