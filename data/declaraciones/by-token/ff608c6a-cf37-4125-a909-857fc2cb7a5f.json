@@ -3,8 +3,18 @@
   "declarationId": "0fb4114d-8b4d-4ef2-8781-c2718781a98b",
   "token": "ff608c6a-cf37-4125-a909-857fc2cb7a5f",
   "createdAt": "2026-12-10T23:13:39.092Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "ENRIQUE ALONSO DAVILA OSORIO",
+    "nombre_representante_legal": "Enrique Dávila Osorio",
+    "email": "danieladavilaco@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "ENRIQUE ALONSO DAVILA OSORIO",
+    "nombre_representante_legal": "Enrique Dávila Osorio",
+    "email": "danieladavilaco@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "ENRIQUE ALONSO DAVILA OSORIO",
     "nombre_representante_legal": "Enrique Dávila Osorio",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "a171d8cce79e26d87e26a0dc074b80fa9d0f3bbb391399b69fbb8a5ba04cee1d",
+  "auditTrail": [
+    {
+      "eventId": "328ea555-ac62-41a4-b0ca-728122aee8b3",
+      "uid": "DAOE600404978",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T23:13:54.367Z",
+      "timestampLocal": "2026-12-10T23:13:54.367Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.171.114.243",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=DAOE600404978&nombre_proveedor_razon_social=ENRIQUE+ALONSO+DAVILA+OSORIO&nombre_representante_legal=Enrique+D%C3%A1vila+Osorio&email=danieladavilaco%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "a171d8cce79e26d87e26a0dc074b80fa9d0f3bbb391399b69fbb8a5ba04cee1d",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "ea3dfe5f336ef4f6e588d5e98070cf8e22e4958c65b11ed04bb02a523a173f6a"
+    },
+    {
+      "eventId": "59dc73ca-4d60-4073-931d-090ffc24726d",
+      "uid": "DAOE600404978",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T23:13:54.367Z",
+      "timestampLocal": "2026-12-10T23:13:54.367Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.171.114.243",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=DAOE600404978&nombre_proveedor_razon_social=ENRIQUE+ALONSO+DAVILA+OSORIO&nombre_representante_legal=Enrique+D%C3%A1vila+Osorio&email=danieladavilaco%40gmail.com",
+      "previousEventHash": "ea3dfe5f336ef4f6e588d5e98070cf8e22e4958c65b11ed04bb02a523a173f6a",
+      "documentHash": "a171d8cce79e26d87e26a0dc074b80fa9d0f3bbb391399b69fbb8a5ba04cee1d",
+      "metadata": {
+        "proveedor": "ENRIQUE ALONSO DAVILA OSORIO",
+        "representante": "Enrique Dávila Osorio"
+      },
+      "eventHash": "2b1a581cb4cfbc7722eda7c812a22c8b7764b87798bba8495f27dea79a71cf5e"
+    }
+  ]
 }
