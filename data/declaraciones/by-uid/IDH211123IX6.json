@@ -3,8 +3,18 @@
   "declarationId": "4542fd4f-ea12-4b08-bc87-361b49d5810f",
   "token": "58cc64f1-7b72-4417-9c39-9cd5f2b76393",
   "createdAt": "2026-12-10T15:03:19.618Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "INNOVADORA DEPORTIVA HEIM SPORT",
+    "nombre_representante_legal": "Edna Carolina Albavera Marin",
+    "email": "c.albavera@essenntia.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "INNOVADORA DEPORTIVA HEIM SPORT",
+    "nombre_representante_legal": "Edna Carolina Albavera Marin",
+    "email": "c.albavera@essenntia.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "INNOVADORA DEPORTIVA HEIM SPORT",
     "nombre_representante_legal": "Edna Carolina Albavera Marin",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "31f8b319a6cffc0d130703f126ff1d76bf1bc8fd65b092c0767e4bc58d7f9aa3",
+  "auditTrail": [
+    {
+      "eventId": "a0c5304e-5757-4230-914e-4e00748095e3",
+      "uid": "IDH211123IX6",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T15:03:32.846Z",
+      "timestampLocal": "2026-12-10T15:03:32.846Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.131.94.127",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=IDH211123IX6&nombre_proveedor_razon_social=INNOVADORA+DEPORTIVA+HEIM+SPORT&nombre_representante_legal=Edna+Carolina+Albavera+Marin&email=c.albavera%40essenntia.com",
+      "previousEventHash": null,
+      "documentHash": "31f8b319a6cffc0d130703f126ff1d76bf1bc8fd65b092c0767e4bc58d7f9aa3",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "ad373f92fc6c5ac5ef795d74d691611aed878424bbde45bb5dfc768c220b5b4c"
+    },
+    {
+      "eventId": "448117d9-ffb9-4fe5-8f93-e2c3aee241d1",
+      "uid": "IDH211123IX6",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T15:03:32.846Z",
+      "timestampLocal": "2026-12-10T15:03:32.846Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.131.94.127",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+      "acceptLanguage": "es-419,es;q=0.9,es-ES;q=0.8,en;q=0.7,en-GB;q=0.6,en-US;q=0.5",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=IDH211123IX6&nombre_proveedor_razon_social=INNOVADORA+DEPORTIVA+HEIM+SPORT&nombre_representante_legal=Edna+Carolina+Albavera+Marin&email=c.albavera%40essenntia.com",
+      "previousEventHash": "ad373f92fc6c5ac5ef795d74d691611aed878424bbde45bb5dfc768c220b5b4c",
+      "documentHash": "31f8b319a6cffc0d130703f126ff1d76bf1bc8fd65b092c0767e4bc58d7f9aa3",
+      "metadata": {
+        "proveedor": "INNOVADORA DEPORTIVA HEIM SPORT",
+        "representante": "Edna Carolina Albavera Marin"
+      },
+      "eventHash": "fb0fec6a9e3144e85ca80d61e2799c187656ddc532d431391a921cb65e31867f"
+    }
+  ]
 }
