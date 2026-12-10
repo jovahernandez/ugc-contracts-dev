@@ -3,8 +3,18 @@
   "declarationId": "946b55c8-b5d4-4c05-9a18-a3a01b7f6f1e",
   "token": "00b32e17-2748-4f51-a548-70894fdd972f",
   "createdAt": "2026-12-10T18:31:58.263Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "JULIO DE JESUS ACUÑA TURRUBIATES",
+    "nombre_representante_legal": "JULIO DE JESUS ACUÑA TURRUBIATES",
+    "email": "nohemiwho@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "JULIO DE JESUS ACUÑA TURRUBIATES",
+    "nombre_representante_legal": "JULIO DE JESUS ACUÑA TURRUBIATES",
+    "email": "nohemiwho@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "JULIO DE JESUS ACUÑA TURRUBIATES",
     "nombre_representante_legal": "JULIO DE JESUS ACUÑA TURRUBIATES",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "1e896b7455a5a9abd677d77bb305b7f418a4bb3d88e688802a47f816bb68496f",
+  "auditTrail": [
+    {
+      "eventId": "c5d9478b-df5a-4054-ac79-e45c0f0e362b",
+      "uid": "AUTJ970220KE7",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T18:32:15.628Z",
+      "timestampLocal": "2026-12-10T18:32:15.628Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.13.203.83",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AUTJ970220KE7&nombre_proveedor_razon_social=JULIO+DE+JESUS+ACU%C3%91A+TURRUBIATES&nombre_representante_legal=JULIO+DE+JESUS+ACU%C3%91A+TURRUBIATES&email=nohemiwho%40gmail.com",
+      "previousEventHash": null,
+      "documentHash": "1e896b7455a5a9abd677d77bb305b7f418a4bb3d88e688802a47f816bb68496f",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "524d8a5490a9369c5414f09aa60eb4b59b361248a172e80921a02d81b455b2c3"
+    },
+    {
+      "eventId": "93a84c6e-c0fb-46e1-bc22-8919717d5b80",
+      "uid": "AUTJ970220KE7",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T18:32:15.628Z",
+      "timestampLocal": "2026-12-10T18:32:15.628Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.13.203.83",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AUTJ970220KE7&nombre_proveedor_razon_social=JULIO+DE+JESUS+ACU%C3%91A+TURRUBIATES&nombre_representante_legal=JULIO+DE+JESUS+ACU%C3%91A+TURRUBIATES&email=nohemiwho%40gmail.com",
+      "previousEventHash": "524d8a5490a9369c5414f09aa60eb4b59b361248a172e80921a02d81b455b2c3",
+      "documentHash": "1e896b7455a5a9abd677d77bb305b7f418a4bb3d88e688802a47f816bb68496f",
+      "metadata": {
+        "proveedor": "JULIO DE JESUS ACUÑA TURRUBIATES",
+        "representante": "JULIO DE JESUS ACUÑA TURRUBIATES"
+      },
+      "eventHash": "2fe57a99be7ae2d953ef0698dbf62ba5970960778d3a267255c0a380f1ee5f58"
+    }
+  ]
 }
