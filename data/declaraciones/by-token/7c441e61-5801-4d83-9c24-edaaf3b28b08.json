@@ -3,8 +3,18 @@
   "declarationId": "5d8ac718-df53-40d3-8a53-cee893d74f1f",
   "token": "7c441e61-5801-4d83-9c24-edaaf3b28b08",
   "createdAt": "2026-12-10T14:38:43.225Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "RIFA800830GR5",
+    "nombre_representante_legal": "ROSA MEXICANO",
+    "email": "contacto@rosamx.com.mx"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "RIFA800830GR5",
+    "nombre_representante_legal": "ROSA MEXICANO",
+    "email": "contacto@rosamx.com.mx"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "RIFA800830GR5",
     "nombre_representante_legal": "ROSA MEXICANO",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "d9f295133d3cde546a1b2b37bfbcfe6dca89741e059994db40e7103b72721c18",
+  "auditTrail": [
+    {
+      "eventId": "b33e4248-412d-4e0e-bf10-d9d0e9b2e468",
+      "uid": "RIFA800830GR5",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T14:39:16.463Z",
+      "timestampLocal": "2026-12-10T14:39:16.463Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.36.183",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RIFA800830GR5&nombre_proveedor_razon_social=RIFA800830GR5&nombre_representante_legal=ROSA+MEXICANO&email=contacto%40rosamx.com.mx",
+      "previousEventHash": null,
+      "documentHash": "d9f295133d3cde546a1b2b37bfbcfe6dca89741e059994db40e7103b72721c18",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "3fdafcd5c8596a77729fe7fc1fe76e50b5d4d295adc415f27d09a0637150b9e1"
+    },
+    {
+      "eventId": "19d105f6-a748-4bb9-8dba-94a3a990db44",
+      "uid": "RIFA800830GR5",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T14:39:16.463Z",
+      "timestampLocal": "2026-12-10T14:39:16.463Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.36.183",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RIFA800830GR5&nombre_proveedor_razon_social=RIFA800830GR5&nombre_representante_legal=ROSA+MEXICANO&email=contacto%40rosamx.com.mx",
+      "previousEventHash": "3fdafcd5c8596a77729fe7fc1fe76e50b5d4d295adc415f27d09a0637150b9e1",
+      "documentHash": "d9f295133d3cde546a1b2b37bfbcfe6dca89741e059994db40e7103b72721c18",
+      "metadata": {
+        "proveedor": "RIFA800830GR5",
+        "representante": "ROSA MEXICANO"
+      },
+      "eventHash": "3b18fa20ed0d16a308340c6efbf67744a8f5ebf1d7120af98d886cbb53f33018"
+    }
+  ]
 }
