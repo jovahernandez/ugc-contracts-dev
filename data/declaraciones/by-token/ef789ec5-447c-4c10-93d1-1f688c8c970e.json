@@ -3,8 +3,18 @@
   "declarationId": "abec03fd-a627-4fce-a7ce-df875538985b",
   "token": "ef789ec5-447c-4c10-93d1-1f688c8c970e",
   "createdAt": "2026-12-10T14:14:10.832Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Alejandra Hoyos Basurto",
+    "nombre_representante_legal": "Alejandra Hoyos Basurto",
+    "email": "aleho102@hotmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Alejandra Hoyos Basurto",
+    "nombre_representante_legal": "Alejandra Hoyos Basurto",
+    "email": "aleho102@hotmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Alejandra Hoyos Basurto",
     "nombre_representante_legal": "Alejandra Hoyos Basurto",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "2ed0a84e736c8bbfe0dadef8281ef8dfb0d085987b567887872a845c02dc1890",
+  "auditTrail": [
+    {
+      "eventId": "93049b11-efbf-41ce-8e49-8c9a34a65f00",
+      "uid": "HOBA760201SH0",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T14:14:23.733Z",
+      "timestampLocal": "2026-12-10T14:14:23.733Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.68.173.86",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=HOBA760201SH0&nombre_proveedor_razon_social=Alejandra+Hoyos+Basurto&nombre_representante_legal=Alejandra+Hoyos+Basurto&email=aleho102%40hotmail.com",
+      "previousEventHash": null,
+      "documentHash": "2ed0a84e736c8bbfe0dadef8281ef8dfb0d085987b567887872a845c02dc1890",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "9c74e8edf13bb229a2051bc0eb94d5155a853fff96c9638cf8a3348ecef7bc33"
+    },
+    {
+      "eventId": "58a85173-2833-4343-ae39-af578bf6b0d5",
+      "uid": "HOBA760201SH0",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T14:14:23.733Z",
+      "timestampLocal": "2026-12-10T14:14:23.733Z",
+      "timezone": "UTC+0",
+      "ipAddress": "200.68.173.86",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=HOBA760201SH0&nombre_proveedor_razon_social=Alejandra+Hoyos+Basurto&nombre_representante_legal=Alejandra+Hoyos+Basurto&email=aleho102%40hotmail.com",
+      "previousEventHash": "9c74e8edf13bb229a2051bc0eb94d5155a853fff96c9638cf8a3348ecef7bc33",
+      "documentHash": "2ed0a84e736c8bbfe0dadef8281ef8dfb0d085987b567887872a845c02dc1890",
+      "metadata": {
+        "proveedor": "Alejandra Hoyos Basurto",
+        "representante": "Alejandra Hoyos Basurto"
+      },
+      "eventHash": "28c872937ab39c08c03800ea7b4050d6abedda0a25f25a7a9492cdacd151b6f1"
+    }
+  ]
 }
