@@ -3,7 +3,7 @@
   "declarationId": "a3d36e7a-a0ea-4625-bf0d-ab7cf7db9416",
   "token": "bdab3c23-c52c-4945-9788-9928903db57c",
   "createdAt": "2026-12-10T20:18:36.836Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "BUUH ASSESSORIA E GESTAO DE TALENTOS LTDA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "André Vasconcelos Penteado",
     "email": "andre@buuh.com.br"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "1580616bf5e6dcafe07cff7240c341e5f13c2a89e83a91b393d7a8de25a6efae",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-10T20:19:12.831Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/22.612.375%2F0001-45",
+  "signatureMetadata": {
+    "ip": "187.34.19.27",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "signedAtUtc": "2026-12-10T20:19:18.436Z",
+    "signedAtLocal": "2026-12-10T17:19:18.436Z"
+  },
+  "documentHash": "792ba287fbc14949bdf51ebc9876bfd8e2bc4b1d546251af8db1fea6963bc5d4",
   "auditTrail": [
     {
       "eventId": "bd99a68f-9a0b-4897-a3ce-3d2414d43e0b",
@@ -177,6 +185,49 @@
         "representante": "André Vasconcelos Penteado"
       },
       "eventHash": "5e0343ce90d5996955f77f60fc91abb780cce946aa1f6015040aecdd8ea646bb"
+    },
+    {
+      "eventId": "dbb1bdb8-20c9-4b46-af69-2fcea38a4845",
+      "uid": "22.612.375/0001-45",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T20:18:53.973Z",
+      "timestampLocal": "2026-12-10T20:18:53.973Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.34.19.27",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "en-GB,en-US;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "5e0343ce90d5996955f77f60fc91abb780cce946aa1f6015040aecdd8ea646bb",
+      "documentHash": "1580616bf5e6dcafe07cff7240c341e5f13c2a89e83a91b393d7a8de25a6efae",
+      "eventHash": "597f5798a3f263e5e544c6438302ca447c18245aee2ca44693af78274baa3f72"
+    },
+    {
+      "eventId": "e1499489-e196-4a9b-a2dd-691b5022e827",
+      "uid": "22.612.375/0001-45",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-10T20:19:18.436Z",
+      "timestampLocal": "2026-12-10T17:19:18.436Z",
+      "timezone": "UTC-3",
+      "ipAddress": "187.34.19.27",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "en-GB,en-US;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "597f5798a3f263e5e544c6438302ca447c18245aee2ca44693af78274baa3f72",
+      "documentHash": "792ba287fbc14949bdf51ebc9876bfd8e2bc4b1d546251af8db1fea6963bc5d4",
+      "signatureHash": "f622e57b3f6d1f54b63d463f07036fdbd7c035d7a50b3653ae4e2d310832aba4",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-10T17:19:12.831Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "6a0cfce8c3caa65db5a5b56f36bc4a6263f1720effeaf09b323ad7bd897f061e"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 10,
+    "verifiedAt": "2026-12-10T20:19:18.703Z"
+  }
 }
