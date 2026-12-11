@@ -3,7 +3,7 @@
   "declarationId": "8afdfe54-7486-4a8e-afc5-2eb154ae0625",
   "token": "ef3c380b-01ac-4651-8832-9d1cfcf011bd",
   "createdAt": "2026-12-11T20:15:02.759Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Bertha Berenice Jiménez Ñeco",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Oscar Rivera carrasco",
     "email": "bertamichelle27@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "a771d575536b92239cd21fda3f5765e4a6dcde4000582c9c5b78c96e53ed58d4",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-11T20:16:10.904Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/JIXB830501B1A",
+  "signatureMetadata": {
+    "ip": "187.217.143.98",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+    "signedAtUtc": "2026-12-11T20:16:16.766Z",
+    "signedAtLocal": "2026-12-11T14:16:16.766Z"
+  },
+  "documentHash": "9d1e14ae4fd1b902cd84731e0dd258bd869a8bf8a6c68f2dab1f6b2a77ed7118",
   "auditTrail": [
     {
       "eventId": "ffb7a124-d86a-49a0-90df-945137390add",
@@ -267,6 +275,49 @@
         "representante": "Oscar Rivera carrasco"
       },
       "eventHash": "16939c75c5a36b03ba464cbbb48c2fa065d01e55dc700b01d263850bdd3a98aa"
+    },
+    {
+      "eventId": "64427399-ba54-43ec-933c-0d23ec8293d1",
+      "uid": "JIXB830501B1A",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T20:15:52.066Z",
+      "timestampLocal": "2026-12-11T20:15:52.066Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.217.143.98",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=JIXB830501B1A&nombre_proveedor_razon_social=Bertha+Berenice+Jim%C3%A9nez+%C3%91eco+&nombre_representante_legal=Oscar+Rivera+carrasco+&email=bertamichelle27%40gmail.com",
+      "previousEventHash": "16939c75c5a36b03ba464cbbb48c2fa065d01e55dc700b01d263850bdd3a98aa",
+      "documentHash": "a771d575536b92239cd21fda3f5765e4a6dcde4000582c9c5b78c96e53ed58d4",
+      "eventHash": "ef64eb420fec9880cd443dcb8b41489cafcb54e046bebedba1af964b5ec0e391"
+    },
+    {
+      "eventId": "b07b70f4-f3c8-4dfe-89b2-f1c3e7eb86a0",
+      "uid": "JIXB830501B1A",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-11T20:16:16.766Z",
+      "timestampLocal": "2026-12-11T14:16:16.766Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.217.143.98",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/ef3c380b-01ac-4651-8832-9d1cfcf011bd",
+      "previousEventHash": "ef64eb420fec9880cd443dcb8b41489cafcb54e046bebedba1af964b5ec0e391",
+      "documentHash": "9d1e14ae4fd1b902cd84731e0dd258bd869a8bf8a6c68f2dab1f6b2a77ed7118",
+      "signatureHash": "ef864c38659b4953f39d5eaf86502ddd9c13d5b0040ed07b211f729045afb2e6",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-11T14:16:10.904Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "9e595542dbbf18d1a7058d0674dd528b772dff83e58a82173970ba03ba8665df"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 15,
+    "verifiedAt": "2026-12-11T20:16:17.032Z"
+  }
 }
