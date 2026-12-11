@@ -3,7 +3,7 @@
   "declarationId": "87319fba-ee41-44ff-9943-74bfb3645524",
   "token": "1e9a793b-f385-43c8-87c1-45716dca0a17",
   "createdAt": "2026-12-11T00:44:29.911Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "LINDA QUINTANA FONSECA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "NO APLICA",
     "email": "contabilidad@xulolab.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "dd7359a67b8bc93998abee7b6d12b1a883e361863b28587299e2b7c6f06df6c8",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-11T00:50:14.765Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/QUFL021208EP6",
+  "signatureMetadata": {
+    "ip": "187.188.241.198",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-11T00:50:18.148Z",
+    "signedAtLocal": "2026-12-10T18:50:18.148Z"
+  },
+  "documentHash": "c9fa15617540a3d6ae30da874b230d791f6fc182c79671219f02f8a8472fab6d",
   "auditTrail": [
     {
       "eventId": "8624dd6f-bff8-4da6-b37a-65a39e113392",
@@ -66,6 +74,64 @@
         "representante": "NO APLICA"
       },
       "eventHash": "9cd957d1ad7f608805433ac4ca12f705e79490d4e9ffcbfde2ba4a39c62bb628"
+    },
+    {
+      "eventId": "222632fc-3f17-4ea9-bb93-9f92fa05a33c",
+      "uid": "QUFL021208EP6",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T00:44:48.558Z",
+      "timestampLocal": "2026-12-11T00:44:48.558Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.188.241.198",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=QUFL021208EP6&nombre_proveedor_razon_social=LINDA+QUINTANA+FONSECA&nombre_representante_legal=NO+APLICA&email=contabilidad%40xulolab.com",
+      "previousEventHash": "9cd957d1ad7f608805433ac4ca12f705e79490d4e9ffcbfde2ba4a39c62bb628",
+      "documentHash": "dd7359a67b8bc93998abee7b6d12b1a883e361863b28587299e2b7c6f06df6c8",
+      "eventHash": "bbde7e8e50cdcd04e3cd69e483c00eee2e4a2775d776c4169651cb4e36e1da16"
+    },
+    {
+      "eventId": "6b0ec547-5c49-4271-826f-eb1c5519cf0b",
+      "uid": "QUFL021208EP6",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T00:45:21.130Z",
+      "timestampLocal": "2026-12-11T00:45:21.130Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.188.241.198",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "bbde7e8e50cdcd04e3cd69e483c00eee2e4a2775d776c4169651cb4e36e1da16",
+      "documentHash": "dd7359a67b8bc93998abee7b6d12b1a883e361863b28587299e2b7c6f06df6c8",
+      "eventHash": "3c0add7e2ad20ddd2fbe23dbba01486f341c52af9d928b90ef9535b3b3ce3324"
+    },
+    {
+      "eventId": "7afbe9e2-4e9d-4e2f-aa2b-d022970ae40c",
+      "uid": "QUFL021208EP6",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-11T00:50:18.148Z",
+      "timestampLocal": "2026-12-10T18:50:18.148Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.188.241.198",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/1e9a793b-f385-43c8-87c1-45716dca0a17",
+      "previousEventHash": "3c0add7e2ad20ddd2fbe23dbba01486f341c52af9d928b90ef9535b3b3ce3324",
+      "documentHash": "c9fa15617540a3d6ae30da874b230d791f6fc182c79671219f02f8a8472fab6d",
+      "signatureHash": "77b3eecd3c42ad89bad9eb88179cca7fbde2bcbf1f3c13b14893d51c8988c382",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-10T18:50:14.765Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "7dfd6878b99b350de7f06ceba3ae6d3a76633155dbfde4940f6fe1193c9f3f06"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-12-11T00:50:18.459Z"
+  }
 }
