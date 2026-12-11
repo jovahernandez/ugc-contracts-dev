@@ -3,7 +3,7 @@
   "declarationId": "77652c91-ba1d-42f8-8a3e-61a13a0766f0",
   "token": "2bc5f559-36c0-4f80-8874-94dedc9da3ef",
   "createdAt": "2026-12-11T17:42:42.512Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "MARIANA GODINEZ ZAPIEN",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "PAOCME",
     "email": "asantander@paocme.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "6b7b4cdb8a7e13f0c40c59218c77b1fdffe323dc209506111c9294c956be91de",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-11T17:44:07.674Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/GOZM9705251J2",
+  "signatureMetadata": {
+    "ip": "201.119.118.238",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-11T17:44:10.824Z",
+    "signedAtLocal": "2026-12-11T11:44:10.824Z"
+  },
+  "documentHash": "b038d3aa91167fd53a186edee1994f2755571f92980a62c596946aacdae0f9f6",
   "auditTrail": [
     {
       "eventId": "5df7cd0f-0788-46a6-92c6-4ebcfade69a0",
@@ -66,6 +74,101 @@
         "representante": "PAOCME"
       },
       "eventHash": "bf82f51468c22cebe9d2db6a8bc505d242da49c29649310d55f0d999faccd306"
+    },
+    {
+      "eventId": "9f4ad8e8-4f1c-497e-a552-73912bf26f39",
+      "uid": "GOZM9705251J2",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-11T17:42:58.037Z",
+      "timestampLocal": "2026-12-11T17:42:58.037Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.119.118.238",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=PAOCME&email=asantander%40paocme.com",
+      "previousEventHash": "bf82f51468c22cebe9d2db6a8bc505d242da49c29649310d55f0d999faccd306",
+      "documentHash": "bcb207ecef0ea78cd78fd7b69bdbf7e42488f194ab096ac90daf4334e09fa08a",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "b225248cfb67c4cc2a1d974e7aee8cd90879fafded8a64164b74303eaecc7e49"
+    },
+    {
+      "eventId": "f1e606f3-9e99-4c16-a7d6-7dd43e8b575a",
+      "uid": "GOZM9705251J2",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-11T17:42:58.037Z",
+      "timestampLocal": "2026-12-11T17:42:58.037Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.119.118.238",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=PAOCME&email=asantander%40paocme.com",
+      "previousEventHash": "b225248cfb67c4cc2a1d974e7aee8cd90879fafded8a64164b74303eaecc7e49",
+      "documentHash": "bcb207ecef0ea78cd78fd7b69bdbf7e42488f194ab096ac90daf4334e09fa08a",
+      "metadata": {
+        "proveedor": "MARIANA GODINEZ ZAPIEN",
+        "representante": "PAOCME"
+      },
+      "eventHash": "a35d66894f0d902e846825631f60c7b24b77fd2317952119dfbd63c1a142c195"
+    },
+    {
+      "eventId": "c7394d24-a0cf-49a1-a7de-0507dd4cd98e",
+      "uid": "GOZM9705251J2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T17:43:01.384Z",
+      "timestampLocal": "2026-12-11T17:43:01.384Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.119.118.238",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=PAOCME&email=asantander%40paocme.com",
+      "previousEventHash": "a35d66894f0d902e846825631f60c7b24b77fd2317952119dfbd63c1a142c195",
+      "documentHash": "bcb207ecef0ea78cd78fd7b69bdbf7e42488f194ab096ac90daf4334e09fa08a",
+      "eventHash": "98045e807f3eb1a5806c57bbc389f6b8e582980c81b3881c663a4b7e8c6bc85f"
+    },
+    {
+      "eventId": "1da0a4de-4c36-404a-97c3-09930ef04579",
+      "uid": "GOZM9705251J2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T17:43:48.679Z",
+      "timestampLocal": "2026-12-11T17:43:48.679Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.119.118.238",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "98045e807f3eb1a5806c57bbc389f6b8e582980c81b3881c663a4b7e8c6bc85f",
+      "documentHash": "bcb207ecef0ea78cd78fd7b69bdbf7e42488f194ab096ac90daf4334e09fa08a",
+      "eventHash": "b798513fc68da471c90dfae2570bcdf5e9eb89c6527e622b62a0c721722815ad"
+    },
+    {
+      "eventId": "9725639f-2329-4190-a238-8f60bc4f5c68",
+      "uid": "GOZM9705251J2",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-11T17:44:10.824Z",
+      "timestampLocal": "2026-12-11T11:44:10.824Z",
+      "timezone": "UTC-6",
+      "ipAddress": "201.119.118.238",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/2bc5f559-36c0-4f80-8874-94dedc9da3ef",
+      "previousEventHash": "b798513fc68da471c90dfae2570bcdf5e9eb89c6527e622b62a0c721722815ad",
+      "documentHash": "b038d3aa91167fd53a186edee1994f2755571f92980a62c596946aacdae0f9f6",
+      "signatureHash": "b65ac53c5485d6b137d1ce7c38592c83a34b8f6f51b1e6f70e9d10ba274842ec",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-11T11:44:07.674Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "fc79134073af9c9d7bc050576c590550264aa18d39e6d28186d51c68d2cf259c"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-12-11T17:44:11.104Z"
+  }
 }
