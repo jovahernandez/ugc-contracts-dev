@@ -3,7 +3,7 @@
   "declarationId": "51c4e7cc-19dc-4f01-99c7-04842ff8b4c7",
   "token": "7bda22e8-1c93-405b-9798-b1552393bc9f",
   "createdAt": "2026-12-11T20:02:08.421Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "ESTRUCTURAS Y DISEÑOS TRAFALGATTI SA DE CV",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Monserrat Maya Rivera",
     "email": "contacto.comercial@inagency.mx"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "72e2307ae3c7d3bbb73bdac1d6acd733848f83b3bf0a1c369bb2e64b9bfdff6b",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-11T20:03:43.814Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/EDT220421FM1",
+  "signatureMetadata": {
+    "ip": "189.217.81.195",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-11T20:03:50.059Z",
+    "signedAtLocal": "2026-12-11T14:03:50.059Z"
+  },
+  "documentHash": "8728bc63e0150faa81b42df2fd4a402ce96dc8c11d6ecfae6d535173c106820c",
   "auditTrail": [
     {
       "eventId": "e64f70ba-4675-4330-9c1e-83bbae699106",
@@ -103,6 +111,49 @@
         "representante": "Monserrat Maya Rivera"
       },
       "eventHash": "0bf68520ac5ea0460d28ef2104a4080a49989eef902b85fbbbf4d45843d18cee"
+    },
+    {
+      "eventId": "6b8a5e74-fc92-4d95-a9ae-38fc7ce5c9e4",
+      "uid": "EDT220421FM1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T20:02:27.534Z",
+      "timestampLocal": "2026-12-11T20:02:27.534Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.217.81.195",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=EDT220421FM1&nombre_proveedor_razon_social=ESTRUCTURAS+Y+DISE%C3%91OS+TRAFALGATTI+SA+DE+CV&nombre_representante_legal=Monserrat+Maya+Rivera&email=contacto.comercial%40inagency.mx",
+      "previousEventHash": "0bf68520ac5ea0460d28ef2104a4080a49989eef902b85fbbbf4d45843d18cee",
+      "documentHash": "72e2307ae3c7d3bbb73bdac1d6acd733848f83b3bf0a1c369bb2e64b9bfdff6b",
+      "eventHash": "a1271e8129e038ca7fe9a8c6cd34dc8032c3af703f7db9c434de830266ef9768"
+    },
+    {
+      "eventId": "a176e28a-e3b8-4b37-8608-dad06a524adc",
+      "uid": "EDT220421FM1",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-11T20:03:50.059Z",
+      "timestampLocal": "2026-12-11T14:03:50.059Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.217.81.195",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/7bda22e8-1c93-405b-9798-b1552393bc9f",
+      "previousEventHash": "a1271e8129e038ca7fe9a8c6cd34dc8032c3af703f7db9c434de830266ef9768",
+      "documentHash": "8728bc63e0150faa81b42df2fd4a402ce96dc8c11d6ecfae6d535173c106820c",
+      "signatureHash": "74c6fd061d334bbbb9e5c26ec63a1f898be2d02f56b4cd313da931a0a5521553",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-11T14:03:43.814Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "e2f34640e68c57023f1143a186beb793e01e2e1c29316a3eaca1bd7dadab3a0d"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-11T20:03:50.431Z"
+  }
 }
