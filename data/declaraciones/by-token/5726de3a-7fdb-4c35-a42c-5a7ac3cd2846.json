@@ -3,7 +3,7 @@
   "declarationId": "12f8b1c8-d8d1-49a2-aae1-fc6376949aed",
   "token": "5726de3a-7fdb-4c35-a42c-5a7ac3cd2846",
   "createdAt": "2026-10-12T22:18:25.017Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Andrea Madero Rivero",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Andrea Madero Rivero",
     "email": "tambiensoymamamx@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "b8981a99358205f6015a117e23ad51c1c2695b36373238678c7df5e8c6ad64bc",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-11T16:00:58.137Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/MARA880511LE9",
+  "signatureMetadata": {
+    "ip": "189.172.56.100",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-11T16:01:03.873Z",
+    "signedAtLocal": "2026-12-11T10:01:03.873Z"
+  },
+  "documentHash": "33bff7ca9ec82a485333a94bafb6105e0b292b73bd782453bc15d5f4c74b2460",
   "auditTrail": [
     {
       "eventId": "3a7bb095-a889-4520-a7fb-20f75f52fb4c",
@@ -66,6 +74,64 @@
         "representante": "Andrea Madero Rivero"
       },
       "eventHash": "b6b2dd0ade69b6dc9471774ab22369f9a7e82fcac78eac39e6806d1ec672eb9b"
+    },
+    {
+      "eventId": "f9f49632-b8ef-436a-8443-297f033ef89c",
+      "uid": "MARA880511LE9",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-10-12T22:18:36.439Z",
+      "timestampLocal": "2026-10-12T22:18:36.439Z",
+      "timezone": "UTC+0",
+      "ipAddress": "209.35.185.85",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "b6b2dd0ade69b6dc9471774ab22369f9a7e82fcac78eac39e6806d1ec672eb9b",
+      "documentHash": "b8981a99358205f6015a117e23ad51c1c2695b36373238678c7df5e8c6ad64bc",
+      "eventHash": "0958d092441ab6f138e663e4f63c3be66b2a8252e756bbd19117fd05b05340b1"
+    },
+    {
+      "eventId": "1e2fd37b-c2fb-40cc-bb79-f22b43ac5939",
+      "uid": "MARA880511LE9",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T15:59:49.747Z",
+      "timestampLocal": "2026-12-11T15:59:49.747Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.172.56.100",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "0958d092441ab6f138e663e4f63c3be66b2a8252e756bbd19117fd05b05340b1",
+      "documentHash": "b8981a99358205f6015a117e23ad51c1c2695b36373238678c7df5e8c6ad64bc",
+      "eventHash": "32f71f1ba88118f51f0a8aa0206d1350f5c83a3cf334de56e7b8c2ac50202878"
+    },
+    {
+      "eventId": "75de1614-a2a3-458c-abff-752f35e47682",
+      "uid": "MARA880511LE9",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-11T16:01:03.873Z",
+      "timestampLocal": "2026-12-11T10:01:03.873Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.172.56.100",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/5726de3a-7fdb-4c35-a42c-5a7ac3cd2846",
+      "previousEventHash": "32f71f1ba88118f51f0a8aa0206d1350f5c83a3cf334de56e7b8c2ac50202878",
+      "documentHash": "33bff7ca9ec82a485333a94bafb6105e0b292b73bd782453bc15d5f4c74b2460",
+      "signatureHash": "81c93cc7386fdbce9acd802b102662de076def062d0065c80b5f096b38a24fae",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-11T10:00:58.137Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "1240bbf3da2e2e131377a0fab52e8ac80b0a51bd6565f0311ad5a8c3aa228d69"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-12-11T16:01:04.325Z"
+  }
 }
