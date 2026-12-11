@@ -3,7 +3,7 @@
   "declarationId": "0388c3a0-6200-40b8-ac97-19f34fd4c3da",
   "token": "bd5fcb3e-6d81-4c6f-9638-bf7c2375d455",
   "createdAt": "2026-12-10T16:55:47.117Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "APO240312HT2",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Priscila alejandra garcia de leon",
     "email": "valeriasosaguajardo@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "94566ab6f8fc73b64c00151b8b967bc7db110fc8d1cbe6f7ef3db365cf3a6b41",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-11T01:20:54.516Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/APO240312HT2",
+  "signatureMetadata": {
+    "ip": "187.190.170.250",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-11T01:20:57.924Z",
+    "signedAtLocal": "2026-12-10T19:20:57.924Z"
+  },
+  "documentHash": "55c3abc66fdd93014b0010a400032140482e11d35f1ed424713aa1677dea027f",
   "auditTrail": [
     {
       "eventId": "a6d02ccf-4af5-4c7a-adb7-2741bb65856c",
@@ -251,6 +259,64 @@
         "representante": "Priscila alejandra garcia de leon"
       },
       "eventHash": "fd5ea5af11ede176ccd6c24e788d7346f37af7c344a0820e733e28afd935c98e"
+    },
+    {
+      "eventId": "5774976e-31eb-48ea-929d-edfd711bad4e",
+      "uid": "APO240312HT2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T18:45:07.519Z",
+      "timestampLocal": "2026-12-10T18:45:07.519Z",
+      "timezone": "UTC+0",
+      "ipAddress": "45.166.101.188",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.5",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "fd5ea5af11ede176ccd6c24e788d7346f37af7c344a0820e733e28afd935c98e",
+      "documentHash": "94566ab6f8fc73b64c00151b8b967bc7db110fc8d1cbe6f7ef3db365cf3a6b41",
+      "eventHash": "de1aaef0384423504fc4bd101485b15a406b1db73524b31482eb452e74815613"
+    },
+    {
+      "eventId": "1773125c-64b8-408e-bbc1-d6bdbcc1a0f4",
+      "uid": "APO240312HT2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-11T01:20:33.293Z",
+      "timestampLocal": "2026-12-11T01:20:33.293Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.170.250",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "de1aaef0384423504fc4bd101485b15a406b1db73524b31482eb452e74815613",
+      "documentHash": "94566ab6f8fc73b64c00151b8b967bc7db110fc8d1cbe6f7ef3db365cf3a6b41",
+      "eventHash": "fb525f96a97fef0fcf76e8e77457572c32344b284cf81de8032e111616637a7f"
+    },
+    {
+      "eventId": "dad8f0d9-a7c6-4f41-867a-00388590d99e",
+      "uid": "APO240312HT2",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-11T01:20:57.924Z",
+      "timestampLocal": "2026-12-10T19:20:57.924Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.190.170.250",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/158.0.8127.86 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "fb525f96a97fef0fcf76e8e77457572c32344b284cf81de8032e111616637a7f",
+      "documentHash": "55c3abc66fdd93014b0010a400032140482e11d35f1ed424713aa1677dea027f",
+      "signatureHash": "e057655b1909e15ad66f5ba4384afdb281911dcf922118a3b94290c92e46fbbb",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-10T19:20:54.516Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "540be400e55fb136108af410cac4d22072cb38930f2aaf333b92b1547ac2a33b"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 15,
+    "verifiedAt": "2026-12-11T01:20:58.170Z"
+  }
 }
