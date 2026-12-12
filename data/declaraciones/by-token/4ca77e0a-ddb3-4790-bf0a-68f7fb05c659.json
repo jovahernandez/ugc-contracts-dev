@@ -3,8 +3,18 @@
   "declarationId": "784bde30-ede9-41b1-8f1d-993f84e82a34",
   "token": "4ca77e0a-ddb3-4790-bf0a-68f7fb05c659",
   "createdAt": "2026-12-12T00:08:58.466Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "MARIANA GODINEZ ZAPIEN",
+    "nombre_representante_legal": "Paola Fernanda Calderón Mendiola",
+    "email": "asantander@paocme.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "MARIANA GODINEZ ZAPIEN",
+    "nombre_representante_legal": "Paola Fernanda Calderón Mendiola",
+    "email": "asantander@paocme.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "MARIANA GODINEZ ZAPIEN",
     "nombre_representante_legal": "Paola Fernanda Calderón Mendiola",
@@ -18,5 +28,81 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "473f58c4e3df8536c3a74ba729a5a1b0a75793d6e3a6619ff045d06595c044d9",
+  "auditTrail": [
+    {
+      "eventId": "469d6b04-ae5e-4480-804d-a24c7e0d3971",
+      "uid": "GOZM9705251J2",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-12T00:09:13.911Z",
+      "timestampLocal": "2026-12-12T00:09:13.911Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.29.90",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=Paola+Fernanda+Calder%C3%B3n+Mendiola&email=asantander%40paocme.com",
+      "previousEventHash": null,
+      "documentHash": "1f9c072cdc9da12bf560aef5b3716625ddfd6087e7d4a2a1188789f0298facb5",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "fbc7528f1fa755b669b80287878a0ee9ffd8997df2b3b76aadebcb3838cea778"
+    },
+    {
+      "eventId": "f79d5f0d-bd8a-4246-830a-3a18c231c4e6",
+      "uid": "GOZM9705251J2",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-12T00:09:13.911Z",
+      "timestampLocal": "2026-12-12T00:09:13.911Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.29.90",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=Paola+Fernanda+Calder%C3%B3n+Mendiola&email=asantander%40paocme.com",
+      "previousEventHash": "fbc7528f1fa755b669b80287878a0ee9ffd8997df2b3b76aadebcb3838cea778",
+      "documentHash": "1f9c072cdc9da12bf560aef5b3716625ddfd6087e7d4a2a1188789f0298facb5",
+      "metadata": {
+        "proveedor": "MARIANA GODINEZ ZAPIEN",
+        "representante": "Paola Fernanda Calderón Mendiola"
+      },
+      "eventHash": "53c903ff00d72ca301c5f233956e0b06c792a6de007fb10f72080fafcf201f8e"
+    },
+    {
+      "eventId": "b4625740-4f91-49ee-9bfc-ea744b0d5f5a",
+      "uid": "GOZM9705251J2",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-12T00:09:15.553Z",
+      "timestampLocal": "2026-12-12T00:09:15.553Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.29.90",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=Paola+Fernanda+Calder%C3%B3n+Mendiola&email=asantander%40paocme.com",
+      "previousEventHash": "53c903ff00d72ca301c5f233956e0b06c792a6de007fb10f72080fafcf201f8e",
+      "documentHash": "473f58c4e3df8536c3a74ba729a5a1b0a75793d6e3a6619ff045d06595c044d9",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "753f100a600837af816ead46fd0117e6cedbcf50bbedac0d5f9b05c19ddc29cf"
+    },
+    {
+      "eventId": "3443126d-0769-4836-8da7-08d5015ad6b9",
+      "uid": "GOZM9705251J2",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-12T00:09:15.553Z",
+      "timestampLocal": "2026-12-12T00:09:15.553Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.29.90",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=Paola+Fernanda+Calder%C3%B3n+Mendiola&email=asantander%40paocme.com",
+      "previousEventHash": "753f100a600837af816ead46fd0117e6cedbcf50bbedac0d5f9b05c19ddc29cf",
+      "documentHash": "473f58c4e3df8536c3a74ba729a5a1b0a75793d6e3a6619ff045d06595c044d9",
+      "metadata": {
+        "proveedor": "MARIANA GODINEZ ZAPIEN",
+        "representante": "Paola Fernanda Calderón Mendiola"
+      },
+      "eventHash": "3eb43ed67cc66b0fbcd837cc03e1a0cf9d795ed2cc13f0274b7c19d0c3be6dcb"
+    }
+  ]
 }
