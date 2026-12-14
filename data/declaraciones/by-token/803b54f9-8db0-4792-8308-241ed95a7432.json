@@ -3,7 +3,7 @@
   "declarationId": "537aecac-48ec-48d9-89c8-49d69a447470",
   "token": "803b54f9-8db0-4792-8308-241ed95a7432",
   "createdAt": "2026-12-14T02:48:56.892Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "SERVICIOS VIDEOFILMICOS HOSPITALARIOS",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "ARTURO PANDO DIAZ",
     "email": "monicachavez.svm@outlook.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "d39063339ce65aae0b492e3ed601bcebf529d18125a67b18ada79a211f72e40f",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-14T15:59:33.258Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/SVH0004065R4",
+  "signatureMetadata": {
+    "ip": "187.190.190.220",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 EdgA/158.0.0.0",
+    "signedAtUtc": "2026-12-14T15:59:36.685Z",
+    "signedAtLocal": "2026-12-14T09:59:36.685Z"
+  },
+  "documentHash": "d12494ac0c7a403bae5e693de11b32fe133c109a89aabe33b4ba7ce1482b3a09",
   "auditTrail": [
     {
       "eventId": "76c5682a-2406-4a84-81ca-3428d16f33f6",
@@ -140,6 +148,64 @@
         "representante": "ARTURO PANDO DIAZ"
       },
       "eventHash": "b0eabc998fad4b637c89fd795966776b4b9475bc8dcc2887efa56fd4a05e8776"
+    },
+    {
+      "eventId": "d165b57b-2e65-4551-a33b-61e68253ce4d",
+      "uid": "SVH0004065R4",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-14T02:49:17.388Z",
+      "timestampLocal": "2026-12-14T02:49:17.388Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.104.30",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=SVH0004065R4&nombre_proveedor_razon_social=SERVICIOS+VIDEOFILMICOS+HOSPITALARIOS&nombre_representante_legal=ARTURO+PANDO+DIAZ&email=monicachavez.svm%40outlook.com",
+      "previousEventHash": "b0eabc998fad4b637c89fd795966776b4b9475bc8dcc2887efa56fd4a05e8776",
+      "documentHash": "d39063339ce65aae0b492e3ed601bcebf529d18125a67b18ada79a211f72e40f",
+      "eventHash": "18928812a0c434692e480e500168f16dce2064e0790ce0f4da96df4a8def9c55"
+    },
+    {
+      "eventId": "6e96e1b1-286f-4eac-8c42-cd0ef3b909bc",
+      "uid": "SVH0004065R4",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-14T15:57:31.446Z",
+      "timestampLocal": "2026-12-14T15:57:31.446Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.190.220",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 EdgA/158.0.0.0",
+      "acceptLanguage": "es-US,es-419;q=0.9,es-ES;q=0.8,es;q=0.7,es-MX;q=0.6",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "18928812a0c434692e480e500168f16dce2064e0790ce0f4da96df4a8def9c55",
+      "documentHash": "d39063339ce65aae0b492e3ed601bcebf529d18125a67b18ada79a211f72e40f",
+      "eventHash": "0542974711e43a4c51d6e609a86729c3bb89b2f7da18717269820255287d3f86"
+    },
+    {
+      "eventId": "98e4fd7d-2418-4e4e-aa56-314c2a83ce95",
+      "uid": "SVH0004065R4",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-14T15:59:36.685Z",
+      "timestampLocal": "2026-12-14T09:59:36.685Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.190.190.220",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 EdgA/158.0.0.0",
+      "acceptLanguage": "es-US,es-419;q=0.9,es-ES;q=0.8,es;q=0.7,es-MX;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/803b54f9-8db0-4792-8308-241ed95a7432",
+      "previousEventHash": "0542974711e43a4c51d6e609a86729c3bb89b2f7da18717269820255287d3f86",
+      "documentHash": "d12494ac0c7a403bae5e693de11b32fe133c109a89aabe33b4ba7ce1482b3a09",
+      "signatureHash": "62b48b280ed4054fdd88dd432c41acccd971276fd86700f5a59d69b743987e6b",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-14T09:59:33.258Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "422a4f5d5b77d83252cad900f283ef81df6883f401735d013ceaf1e944e1b6e1"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 9,
+    "verifiedAt": "2026-12-14T15:59:37.043Z"
+  }
 }
