@@ -3,8 +3,18 @@
   "declarationId": "69502539-900c-429e-96c5-f65d390de4de",
   "token": "136cb145-2715-4824-978f-6cb3166623f3",
   "createdAt": "2026-12-14T23:07:39.742Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "ALEJANDRA RIOS FUENTES",
+    "nombre_representante_legal": "ALEJANDRA RIOS FUENTES",
+    "email": "contacto@rosamx.com.mx"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "ALEJANDRA RIOS FUENTES",
+    "nombre_representante_legal": "ALEJANDRA RIOS FUENTES",
+    "email": "contacto@rosamx.com.mx"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "ALEJANDRA RIOS FUENTES",
     "nombre_representante_legal": "ALEJANDRA RIOS FUENTES",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "9a5281dc3287969774768a7d83f91de7a1dbf7ec7965182dd7ce66edf7913f55",
+  "auditTrail": [
+    {
+      "eventId": "a8a31d9f-613a-417f-aa66-e607130e04cc",
+      "uid": "RIFA800830GR5",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-14T23:07:49.682Z",
+      "timestampLocal": "2026-12-14T23:07:49.682Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.36.183",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RIFA800830GR5&nombre_proveedor_razon_social=ALEJANDRA+RIOS+FUENTES&nombre_representante_legal=ALEJANDRA+RIOS+FUENTES&email=contacto%40rosamx.com.mx",
+      "previousEventHash": null,
+      "documentHash": "9a5281dc3287969774768a7d83f91de7a1dbf7ec7965182dd7ce66edf7913f55",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "1e5f413fd857461c50e032c60f4ddb89be97804413dccc3ba868b68bb2fb1c2d"
+    },
+    {
+      "eventId": "0d167c50-1b61-4a4a-981d-206561ade44e",
+      "uid": "RIFA800830GR5",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-14T23:07:49.682Z",
+      "timestampLocal": "2026-12-14T23:07:49.682Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.36.183",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=RIFA800830GR5&nombre_proveedor_razon_social=ALEJANDRA+RIOS+FUENTES&nombre_representante_legal=ALEJANDRA+RIOS+FUENTES&email=contacto%40rosamx.com.mx",
+      "previousEventHash": "1e5f413fd857461c50e032c60f4ddb89be97804413dccc3ba868b68bb2fb1c2d",
+      "documentHash": "9a5281dc3287969774768a7d83f91de7a1dbf7ec7965182dd7ce66edf7913f55",
+      "metadata": {
+        "proveedor": "ALEJANDRA RIOS FUENTES",
+        "representante": "ALEJANDRA RIOS FUENTES"
+      },
+      "eventHash": "eb112dc2e1fbcdff471a501ce519de99921c9d864a23e6af17ae47eee45970a8"
+    }
+  ]
 }
