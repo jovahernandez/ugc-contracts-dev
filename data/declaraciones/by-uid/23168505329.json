@@ -3,7 +3,7 @@
   "declarationId": "dec670d3-6f5b-4640-841d-f8be2906d8a5",
   "token": "96ff677a-138d-415a-b274-70ec5926caf2",
   "createdAt": "2026-12-14T16:51:29.779Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "CLAUDIO DANIEL NUNEZ",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "CLAUDIO DANIEL NUNEZ",
     "email": "cdn@romanello.com.ar"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "84a25760ccb4d2efd3b1dafae78dea5bf1194d8a53b43025925e5ce76d4537d4",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-14T17:57:32.252Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/23168505329",
+  "signatureMetadata": {
+    "ip": "190.111.255.135",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-14T17:57:38.011Z",
+    "signedAtLocal": "2026-12-14T14:57:38.011Z"
+  },
+  "documentHash": "88746f89c464ca0b761f4feb71a85a01511a2491131ffe90004ac66c93225c65",
   "auditTrail": [
     {
       "eventId": "8337e13b-bba8-4d8d-b48e-a5452496a502",
@@ -66,6 +74,49 @@
         "representante": "CLAUDIO DANIEL NUNEZ"
       },
       "eventHash": "6ffce5d50309bf2b424b56332cf36dc12cb3ae86e36b2d911095f5a0caa92976"
+    },
+    {
+      "eventId": "4d924e2a-b829-4bff-990b-c4c106f1930b",
+      "uid": "23168505329",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-14T17:54:18.179Z",
+      "timestampLocal": "2026-12-14T17:54:18.179Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.111.255.135",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=23168505329&nombre_proveedor_razon_social=CLAUDIO+DANIEL+NU%C3%91EZ&nombre_representante_legal=CLAUDIO+DANIEL+NU%C3%91EZ&email=cdn%40romanello.com.ar",
+      "previousEventHash": "6ffce5d50309bf2b424b56332cf36dc12cb3ae86e36b2d911095f5a0caa92976",
+      "documentHash": "84a25760ccb4d2efd3b1dafae78dea5bf1194d8a53b43025925e5ce76d4537d4",
+      "eventHash": "cd4e40a3e5dc24b5189aa31271bc7732aeb1f7a9318b2b89c79c2b3b8376c0e1"
+    },
+    {
+      "eventId": "7656455f-58df-438f-a3f8-58107907835e",
+      "uid": "23168505329",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-14T17:57:38.012Z",
+      "timestampLocal": "2026-12-14T14:57:38.012Z",
+      "timezone": "UTC-3",
+      "ipAddress": "190.111.255.135",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/96ff677a-138d-415a-b274-70ec5926caf2",
+      "previousEventHash": "cd4e40a3e5dc24b5189aa31271bc7732aeb1f7a9318b2b89c79c2b3b8376c0e1",
+      "documentHash": "88746f89c464ca0b761f4feb71a85a01511a2491131ffe90004ac66c93225c65",
+      "signatureHash": "063fc9dc4016d1ebdd84d1f64d8e764553928d8bfecfc625eab99efbd78bcdde",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-14T14:57:32.252Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "5036c4fec70e44e6980eb5c2b97d659d46abaf33bfd17e80463c549a36bbbcf0"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-14T17:57:38.393Z"
+  }
 }
