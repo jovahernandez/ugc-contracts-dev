@@ -3,8 +3,18 @@
   "declarationId": "e519ab52-fe6c-4487-92a7-5705d5bb6c9d",
   "token": "b306dba7-95ff-49b6-ba06-2ab06c500175",
   "createdAt": "2026-12-14T22:09:22.657Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "Alexandra Mendez Giménez",
+    "nombre_representante_legal": "Alexandra mendez",
+    "email": "alexandramendezof.2312@gmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "Alexandra Mendez Giménez",
+    "nombre_representante_legal": "Alexandra mendez",
+    "email": "alexandramendezof.2312@gmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "Alexandra Mendez Giménez",
     "nombre_representante_legal": "Alexandra mendez",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "8c969877bdc900e21b7823217762c9eff5cbe66ca4a8812b7330fed63aeee4f0",
+  "auditTrail": [
+    {
+      "eventId": "cf24ac67-32dc-4435-a41f-f238e8e8578f",
+      "uid": "29276398-0",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-14T22:09:29.909Z",
+      "timestampLocal": "2026-12-14T22:09:29.909Z",
+      "timezone": "UTC+0",
+      "ipAddress": "172.225.84.153",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": null,
+      "documentHash": "8c969877bdc900e21b7823217762c9eff5cbe66ca4a8812b7330fed63aeee4f0",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "a6175f1e6b89e7629b78b5b040072d125cdaf486c3d08f56bd449f86cd60787d"
+    },
+    {
+      "eventId": "bc8768fe-7d69-4783-b8a8-e351a3dc57fa",
+      "uid": "29276398-0",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-14T22:09:29.910Z",
+      "timestampLocal": "2026-12-14T22:09:29.910Z",
+      "timezone": "UTC+0",
+      "ipAddress": "172.225.84.153",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "a6175f1e6b89e7629b78b5b040072d125cdaf486c3d08f56bd449f86cd60787d",
+      "documentHash": "8c969877bdc900e21b7823217762c9eff5cbe66ca4a8812b7330fed63aeee4f0",
+      "metadata": {
+        "proveedor": "Alexandra Mendez Giménez",
+        "representante": "Alexandra mendez"
+      },
+      "eventHash": "b91d68df0cf9daf217781ba3c23e4003d07dc25de863004cf3d32ea12fc8ab17"
+    }
+  ]
 }
