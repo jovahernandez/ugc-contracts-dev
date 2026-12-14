@@ -3,7 +3,7 @@
   "declarationId": "0e40169a-cc9b-4de6-a80d-d9db8f927399",
   "token": "7544ea3b-58f1-49bb-8f91-8d62f1c3ab36",
   "createdAt": "2026-12-14T17:38:07.473Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Giuseppe Gamba Bertasio",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "María Elena Rosas",
     "email": "giuseppegambab@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "cc613e2cab19c65fd94c94a0b6369a4d51931cf10061ccdfaad58eb0dd298e28",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-14T17:38:48.731Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/GABG871220PH2",
+  "signatureMetadata": {
+    "ip": "189.203.53.77",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-14T17:38:52.209Z",
+    "signedAtLocal": "2026-12-14T11:38:52.209Z"
+  },
+  "documentHash": "35421c9b5014b21790ac6b087abb1c46efd8dbc48ed8dff13f168c877bc143b0",
   "auditTrail": [
     {
       "eventId": "b057a85d-69f7-4603-b0d2-be5c026e2b03",
@@ -103,6 +111,49 @@
         "representante": "María Elena Rosas"
       },
       "eventHash": "cf1d74628047ec264fd00e1fa0b07215e6450c746edc4419852d0e90eac6cd7a"
+    },
+    {
+      "eventId": "dea61ac7-70dc-43af-ace3-56eca0f6aacf",
+      "uid": "GABG871220PH2",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-14T17:38:21.000Z",
+      "timestampLocal": "2026-12-14T17:38:21.000Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.203.53.77",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "cf1d74628047ec264fd00e1fa0b07215e6450c746edc4419852d0e90eac6cd7a",
+      "documentHash": "cc613e2cab19c65fd94c94a0b6369a4d51931cf10061ccdfaad58eb0dd298e28",
+      "eventHash": "088fca3d258d2d71bc2b9c8c6b8c5d93386e690884ab7284f6c6cc632d389a45"
+    },
+    {
+      "eventId": "b9eca9ae-e2bd-4d81-9a9f-e1b539bd9c1f",
+      "uid": "GABG871220PH2",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-14T17:38:52.209Z",
+      "timestampLocal": "2026-12-14T11:38:52.209Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.203.53.77",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "088fca3d258d2d71bc2b9c8c6b8c5d93386e690884ab7284f6c6cc632d389a45",
+      "documentHash": "35421c9b5014b21790ac6b087abb1c46efd8dbc48ed8dff13f168c877bc143b0",
+      "signatureHash": "0e55dd0c352233fac027d91ce492c5d5437a7380de35a7ac95b522301e89eb6b",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-14T11:38:48.731Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "c3431df6a95b08e8c269a09dda80e96660bb72545e0e734233ae1ceec092df06"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-14T17:38:52.488Z"
+  }
 }
