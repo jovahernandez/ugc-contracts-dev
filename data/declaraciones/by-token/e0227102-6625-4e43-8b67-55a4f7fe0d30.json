@@ -3,8 +3,18 @@
   "declarationId": "c96e00dc-d593-4531-936c-dd8c35d29dbc",
   "token": "e0227102-6625-4e43-8b67-55a4f7fe0d30",
   "createdAt": "2026-12-15T18:52:02.742Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "MMS de Madureira Audio",
+    "nombre_representante_legal": "Mauricio Madureira",
+    "email": "mauricio@hidrofoniaaudio.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "MMS de Madureira Audio",
+    "nombre_representante_legal": "Mauricio Madureira",
+    "email": "mauricio@hidrofoniaaudio.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "MMS de Madureira Audio",
     "nombre_representante_legal": "Mauricio Madureira",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "1b9e92d8e4e98e700a211c3d22a5c230cae6c1f2d3968a3c947accc2569f9805",
+  "auditTrail": [
+    {
+      "eventId": "a709a2f9-c10b-4061-a6e2-d99a2723047c",
+      "uid": "10.886.619/0001-07",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-15T18:52:10.212Z",
+      "timestampLocal": "2026-12-15T18:52:10.212Z",
+      "timezone": "UTC+0",
+      "ipAddress": "177.33.30.77",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:162.0) Gecko/20100101 Firefox/162.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=10.886.619%2F0001-07&nombre_proveedor_razon_social=MMS+de+Madureira+Audio&nombre_representante_legal=Mauricio+Madureira&email=mauricio%40hidrofoniaaudio.com",
+      "previousEventHash": null,
+      "documentHash": "1b9e92d8e4e98e700a211c3d22a5c230cae6c1f2d3968a3c947accc2569f9805",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "6f3c45c8d4931a7898bf30a03afb68e4209522e01d1b3559de9bfa5bc8194186"
+    },
+    {
+      "eventId": "2e165b8c-30a9-4076-b835-39623df428ed",
+      "uid": "10.886.619/0001-07",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-15T18:52:10.212Z",
+      "timestampLocal": "2026-12-15T18:52:10.212Z",
+      "timezone": "UTC+0",
+      "ipAddress": "177.33.30.77",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:162.0) Gecko/20100101 Firefox/162.0",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=10.886.619%2F0001-07&nombre_proveedor_razon_social=MMS+de+Madureira+Audio&nombre_representante_legal=Mauricio+Madureira&email=mauricio%40hidrofoniaaudio.com",
+      "previousEventHash": "6f3c45c8d4931a7898bf30a03afb68e4209522e01d1b3559de9bfa5bc8194186",
+      "documentHash": "1b9e92d8e4e98e700a211c3d22a5c230cae6c1f2d3968a3c947accc2569f9805",
+      "metadata": {
+        "proveedor": "MMS de Madureira Audio",
+        "representante": "Mauricio Madureira"
+      },
+      "eventHash": "194a5b50fe0f7c57190a62356e03ca2cac0fd7421cdd3ceff3bf60136f9facbc"
+    }
+  ]
 }
