@@ -3,8 +3,18 @@
   "declarationId": "d7febad0-3b6f-45b8-9733-86bbd8184358",
   "token": "2798b378-6966-45e0-b4c3-ef521997288a",
   "createdAt": "2026-12-15T22:21:40.304Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "JORGE EDUARDO BARON BERNAL",
+    "nombre_representante_legal": "JORGE EDUARDO BARON BERNAL",
+    "email": "administracion@jorgebarontelevision.com.co"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "JORGE EDUARDO BARON BERNAL",
+    "nombre_representante_legal": "JORGE EDUARDO BARON BERNAL",
+    "email": "administracion@jorgebarontelevision.com.co"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "JORGE EDUARDO BARON BERNAL",
     "nombre_representante_legal": "JORGE EDUARDO BARON BERNAL",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "d27e15406ce082aed1eb788b76dc33dce2112ca34c47b77f8187cb4e79342e7a",
+  "auditTrail": [
+    {
+      "eventId": "f6806b6e-90f4-44ae-b48d-5b74839208a2",
+      "uid": "1000954077-1",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-15T22:21:47.883Z",
+      "timestampLocal": "2026-12-15T22:21:47.883Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.144.34.58",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=1000954077-1&nombre_proveedor_razon_social=JORGE+EDUARDO+BARON+BERNAL&nombre_representante_legal=JORGE+EDUARDO+BARON+BERNAL&email=administracion%40jorgebarontelevision.com.co",
+      "previousEventHash": null,
+      "documentHash": "d27e15406ce082aed1eb788b76dc33dce2112ca34c47b77f8187cb4e79342e7a",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "7390aa233701e5ceebab63bd86d64507d89c3286522357b1da1e9e46d486bcc8"
+    },
+    {
+      "eventId": "b1b48edc-1d9c-4f96-b3fc-ea75e94b8f22",
+      "uid": "1000954077-1",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-15T22:21:47.884Z",
+      "timestampLocal": "2026-12-15T22:21:47.884Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.144.34.58",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=1000954077-1&nombre_proveedor_razon_social=JORGE+EDUARDO+BARON+BERNAL&nombre_representante_legal=JORGE+EDUARDO+BARON+BERNAL&email=administracion%40jorgebarontelevision.com.co",
+      "previousEventHash": "7390aa233701e5ceebab63bd86d64507d89c3286522357b1da1e9e46d486bcc8",
+      "documentHash": "d27e15406ce082aed1eb788b76dc33dce2112ca34c47b77f8187cb4e79342e7a",
+      "metadata": {
+        "proveedor": "JORGE EDUARDO BARON BERNAL",
+        "representante": "JORGE EDUARDO BARON BERNAL"
+      },
+      "eventHash": "6d035e2b8a7e461c6a2337bfc425dbbb89671f61288ac432e463f112c05c060b"
+    }
+  ]
 }
