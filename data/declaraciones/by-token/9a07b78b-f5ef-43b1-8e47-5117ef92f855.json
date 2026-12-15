@@ -3,7 +3,7 @@
   "declarationId": "3e48d50d-a9e9-4340-a99d-f427305da903",
   "token": "9a07b78b-f5ef-43b1-8e47-5117ef92f855",
   "createdAt": "2026-12-15T23:09:33.552Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Estamos ready sas",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Laura rodriguez",
     "email": "hola.ready000@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "bed7d041e7e0d467ce4907ab2fa6f4e6c128c6538a02aa6813919c43b05a4d4f",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-15T23:11:44.291Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/901977812",
+  "signatureMetadata": {
+    "ip": "181.63.38.209",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "signedAtUtc": "2026-12-15T23:11:47.713Z",
+    "signedAtLocal": "2026-12-15T18:11:47.713Z"
+  },
+  "documentHash": "88e2e54cea24c128e8aec44187cff6838cafc034d4d243cd1a5aa3692508a353",
   "auditTrail": [
     {
       "eventId": "1a1c7fc9-346e-4852-9465-de4300b7ba0b",
@@ -214,6 +222,79 @@
         "representante": "Laura rodriguez"
       },
       "eventHash": "334dd562770a3da832d032a4e97dcb846ca818deca42fad14ca1bd21ef22cc5a"
+    },
+    {
+      "eventId": "262d19c6-954c-4106-ac5f-03d3686bc2b7",
+      "uid": "901977812",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T23:09:54.399Z",
+      "timestampLocal": "2026-12-15T23:09:54.399Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "334dd562770a3da832d032a4e97dcb846ca818deca42fad14ca1bd21ef22cc5a",
+      "documentHash": "bed7d041e7e0d467ce4907ab2fa6f4e6c128c6538a02aa6813919c43b05a4d4f",
+      "eventHash": "b2256de45fc67f863b62289a05e3f6f6d79fa092c84ba3fd364b1c61267e282d"
+    },
+    {
+      "eventId": "bc659fe3-8ab9-41bf-9c57-5b3324a0bc15",
+      "uid": "901977812",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T23:10:18.582Z",
+      "timestampLocal": "2026-12-15T23:10:18.582Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "b2256de45fc67f863b62289a05e3f6f6d79fa092c84ba3fd364b1c61267e282d",
+      "documentHash": "bed7d041e7e0d467ce4907ab2fa6f4e6c128c6538a02aa6813919c43b05a4d4f",
+      "eventHash": "a16d3552c72163fdb82b10c2421dca337e1e5ce46fe8e2e87b61cb4530d11471"
+    },
+    {
+      "eventId": "d13a519f-68be-460f-9997-6efc02738e03",
+      "uid": "901977812",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T23:10:43.660Z",
+      "timestampLocal": "2026-12-15T23:10:43.660Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "a16d3552c72163fdb82b10c2421dca337e1e5ce46fe8e2e87b61cb4530d11471",
+      "documentHash": "bed7d041e7e0d467ce4907ab2fa6f4e6c128c6538a02aa6813919c43b05a4d4f",
+      "eventHash": "2d065377af96766b0426e676ed88fe9bbe8895b5c91db3b615931429f96973a9"
+    },
+    {
+      "eventId": "f124c32a-1164-406f-9582-d1005f389fa2",
+      "uid": "901977812",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-15T23:11:47.713Z",
+      "timestampLocal": "2026-12-15T18:11:47.713Z",
+      "timezone": "UTC-5",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "2d065377af96766b0426e676ed88fe9bbe8895b5c91db3b615931429f96973a9",
+      "documentHash": "88e2e54cea24c128e8aec44187cff6838cafc034d4d243cd1a5aa3692508a353",
+      "signatureHash": "4e4502a388d712cc034a2e6c4b42b720a450e3fac7dc9873440e258910eedcb1",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T18:11:44.291Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "3d7d28743b555a858fa0eafd746ad132c50c7903b5340f9214dd0d86104e8216"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 14,
+    "verifiedAt": "2026-12-15T23:11:48.097Z"
+  }
 }
