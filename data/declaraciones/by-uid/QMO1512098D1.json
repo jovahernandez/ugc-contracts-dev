@@ -3,7 +3,7 @@
   "declarationId": "ac328615-8b5b-44f2-b17b-d08ab8d9e52e",
   "token": "0cd0a60b-b542-4f00-9533-aef4575b98a2",
   "createdAt": "2026-12-15T23:12:59.881Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "QRT MODELOS S.C",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Diego Alfonso Rojas Fragoso",
     "email": "sharon@quetarojas.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "1034e19570f93c273fac6bcde5bd19efcec2f3f1b11122177179281469ec21be",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-15T23:32:58.277Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/QMO1512098D1",
+  "signatureMetadata": {
+    "ip": "189.146.197.43",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-15T23:33:01.610Z",
+    "signedAtLocal": "2026-12-15T17:33:01.610Z"
+  },
+  "documentHash": "407de4df71875d49affa4a1fe3202027a870cff92074728472264aa4962f207b",
   "auditTrail": [
     {
       "eventId": "3fd18c56-c3b2-4f0b-bb6f-0d90722b59de",
@@ -155,6 +163,64 @@
         "representante": "Diego Alfonso Rojas Fragoso"
       },
       "eventHash": "9940ca7240726e88e2fd5f74b12cf23de85c2f1598946d3977ebb449ab465a13"
+    },
+    {
+      "eventId": "1a436cdb-10e2-463e-8faa-bfd3e57f82ab",
+      "uid": "QMO1512098D1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T23:13:17.493Z",
+      "timestampLocal": "2026-12-15T23:13:17.493Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.146.24.36",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=QMO1512098D1&nombre_proveedor_razon_social=QRT+MODELOS+S.C&nombre_representante_legal=Diego+Alfonso+Rojas+Fragoso&email=sharon%40quetarojas.com",
+      "previousEventHash": "9940ca7240726e88e2fd5f74b12cf23de85c2f1598946d3977ebb449ab465a13",
+      "documentHash": "1034e19570f93c273fac6bcde5bd19efcec2f3f1b11122177179281469ec21be",
+      "eventHash": "ea9889cb2efb0fe2aa5479577f440778642509975aec5952f42124b46ac353c4"
+    },
+    {
+      "eventId": "68724629-9498-417c-94d1-e7439e12952b",
+      "uid": "QMO1512098D1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T23:13:37.566Z",
+      "timestampLocal": "2026-12-15T23:13:37.566Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.146.24.36",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "ea9889cb2efb0fe2aa5479577f440778642509975aec5952f42124b46ac353c4",
+      "documentHash": "1034e19570f93c273fac6bcde5bd19efcec2f3f1b11122177179281469ec21be",
+      "eventHash": "f7b3b8a374534a32e5b9b8032b3d873b5d5073e32b9a55b3eec267773a16e466"
+    },
+    {
+      "eventId": "b3d9fc04-171e-49f3-a7b6-1e06f70d9283",
+      "uid": "QMO1512098D1",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-15T23:33:01.610Z",
+      "timestampLocal": "2026-12-15T17:33:01.610Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.146.197.43",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/0cd0a60b-b542-4f00-9533-aef4575b98a2",
+      "previousEventHash": "f7b3b8a374534a32e5b9b8032b3d873b5d5073e32b9a55b3eec267773a16e466",
+      "documentHash": "407de4df71875d49affa4a1fe3202027a870cff92074728472264aa4962f207b",
+      "signatureHash": "5307f1936d0e8d6af12e19396b438d34d115b6ad7a77afc82a20aa4034dc25f7",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T17:32:58.277Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "70518badcb793652a7595cfda04884dee0057da43e6c37261c1396fb1112223e"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 10,
+    "verifiedAt": "2026-12-15T23:33:01.948Z"
+  }
 }
