@@ -3,8 +3,18 @@
   "declarationId": "e7a3664a-d840-4684-a0db-557b843dd112",
   "token": "dbf935a7-be07-4d50-9fb8-abd1170c2b55",
   "createdAt": "2026-12-15T23:04:30.497Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "MARIANA GODINEZ ZAPIEN",
+    "nombre_representante_legal": "MARIANA GODINEZ ZAPIEN",
+    "email": "asantander@paocme.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "MARIANA GODINEZ ZAPIEN",
+    "nombre_representante_legal": "MARIANA GODINEZ ZAPIEN",
+    "email": "asantander@paocme.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "MARIANA GODINEZ ZAPIEN",
     "nombre_representante_legal": "MARIANA GODINEZ ZAPIEN",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "fc259d00c58ecdfbac22fbc300d7ff72d83fd79c3b78321b85e28ac84684eb72",
+  "auditTrail": [
+    {
+      "eventId": "216edc43-2c86-4d74-a678-f9f03633d460",
+      "uid": "GOZM9705251J2",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-15T23:04:37.419Z",
+      "timestampLocal": "2026-12-15T23:04:37.419Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.28.22",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=MARIANA+GODINEZ+ZAPIEN&email=asantander%40paocme.com",
+      "previousEventHash": null,
+      "documentHash": "fc259d00c58ecdfbac22fbc300d7ff72d83fd79c3b78321b85e28ac84684eb72",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "89cab4ba6dedeff9278f9da6e9694b55d7744d2f45a76a945bd203c62fddb846"
+    },
+    {
+      "eventId": "767a3f0e-dc37-4e76-ab76-227db3dcbee8",
+      "uid": "GOZM9705251J2",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-15T23:04:37.419Z",
+      "timestampLocal": "2026-12-15T23:04:37.419Z",
+      "timezone": "UTC+0",
+      "ipAddress": "201.141.28.22",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GOZM9705251J2&nombre_proveedor_razon_social=MARIANA+GODINEZ+ZAPIEN&nombre_representante_legal=MARIANA+GODINEZ+ZAPIEN&email=asantander%40paocme.com",
+      "previousEventHash": "89cab4ba6dedeff9278f9da6e9694b55d7744d2f45a76a945bd203c62fddb846",
+      "documentHash": "fc259d00c58ecdfbac22fbc300d7ff72d83fd79c3b78321b85e28ac84684eb72",
+      "metadata": {
+        "proveedor": "MARIANA GODINEZ ZAPIEN",
+        "representante": "MARIANA GODINEZ ZAPIEN"
+      },
+      "eventHash": "69504b90837c9624d10e4a2b1b4c47410ca95d83be477e08550ba166a60d7a7d"
+    }
+  ]
 }
