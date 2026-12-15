@@ -3,7 +3,7 @@
   "declarationId": "1576039b-51f0-40bf-9c72-6175ada59fad",
   "token": "c67f1c29-27da-41c3-b052-d56a3766c5f0",
   "createdAt": "2026-12-15T21:43:10.196Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "DIXA ODERAY HERNANDEZ MAGALLON DE TACK",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "DIXA ODERAY HERNANDEZ MAGALLON DE TACK",
     "email": "dixadetack@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "d92a05dab52d73307244236aaf8a8fd144229670ed87bbd2a6be72c203ab3be5",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-15T21:47:46.516Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/8%C2%AD261%C2%AD30%20DV%2053",
+  "signatureMetadata": {
+    "ip": "190.33.223.76",
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+    "signedAtUtc": "2026-12-15T21:47:49.851Z",
+    "signedAtLocal": "2026-12-15T16:47:49.851Z"
+  },
+  "documentHash": "cc3679d86c6b2b8f9c76306770a03791a572476e314c2242840aca4f114c87c3",
   "auditTrail": [
     {
       "eventId": "540d4d9c-6db0-4509-a4a4-79f7515470f4",
@@ -66,6 +74,49 @@
         "representante": "DIXA ODERAY HERNANDEZ MAGALLON DE TACK"
       },
       "eventHash": "23992f98ba0c3975541c2555e76e6006a03eb41c5adcf3adaf373cc796a7c51b"
+    },
+    {
+      "eventId": "442a631e-3d25-4467-8964-de55a946e716",
+      "uid": "8­261­30 DV 53",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T21:43:21.562Z",
+      "timestampLocal": "2026-12-15T21:43:21.562Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.33.223.76",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en-US;q=0.7,en;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=8%C2%AD261%C2%AD30+DV+53&nombre_proveedor_razon_social=DIXA+ODERAY+HERNANDEZ+MAGALLON+DE+TACK&nombre_representante_legal=DIXA+ODERAY+HERNANDEZ+MAGALLON+DE+TACK&email=dixadetack%40gmail.com",
+      "previousEventHash": "23992f98ba0c3975541c2555e76e6006a03eb41c5adcf3adaf373cc796a7c51b",
+      "documentHash": "d92a05dab52d73307244236aaf8a8fd144229670ed87bbd2a6be72c203ab3be5",
+      "eventHash": "0af963d2d2ca807bea3e70e4aea67fb71a5b36a5772e5068b4c1ea8424d98e5d"
+    },
+    {
+      "eventId": "58aea41a-5757-4319-95db-afbd2d1945d4",
+      "uid": "8­261­30 DV 53",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-15T21:47:49.851Z",
+      "timestampLocal": "2026-12-15T16:47:49.851Z",
+      "timezone": "UTC-5",
+      "ipAddress": "190.33.223.76",
+      "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "acceptLanguage": "es-US,es-419;q=0.9,es;q=0.8,en-US;q=0.7,en;q=0.6",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/c67f1c29-27da-41c3-b052-d56a3766c5f0",
+      "previousEventHash": "0af963d2d2ca807bea3e70e4aea67fb71a5b36a5772e5068b4c1ea8424d98e5d",
+      "documentHash": "cc3679d86c6b2b8f9c76306770a03791a572476e314c2242840aca4f114c87c3",
+      "signatureHash": "b7ba623b04c113891d8b0759687c4e280af9554e5224050a2431550dd68c46ef",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T16:47:46.516Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "065aa2b7e470846bef468eb5d4dc1059ca09668e55eca506e2043cd42fbc5846"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 4,
+    "verifiedAt": "2026-12-15T21:47:50.096Z"
+  }
 }
