@@ -3,8 +3,18 @@
   "declarationId": "fd5ad1ba-8856-4c3b-a4b9-2e8848a61055",
   "token": "b4c7999f-5312-41e9-8147-6f58a22ec727",
   "createdAt": "2026-12-15T20:58:37.240Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "pt",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "LE LOUP ASSESSORIA E COMUNICACAO LTDA",
+    "nombre_representante_legal": "THAIS DE ANGELO BARBOSA",
+    "email": "financeiro@leloupstudio.com.br"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "LE LOUP ASSESSORIA E COMUNICACAO LTDA",
+    "nombre_representante_legal": "THAIS DE ANGELO BARBOSA",
+    "email": "financeiro@leloupstudio.com.br"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "LE LOUP ASSESSORIA E COMUNICACAO LTDA",
     "nombre_representante_legal": "THAIS DE ANGELO BARBOSA",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "51f58df88a14bbb18021a803e8ee4a14e48359f6b70f78c8ab2d3816d5ac830e",
+  "auditTrail": [
+    {
+      "eventId": "7004f6d8-4236-4d13-8f4d-7e99f51e7a06",
+      "uid": "33.192.112/0001-40",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-15T20:58:45.394Z",
+      "timestampLocal": "2026-12-15T20:58:45.394Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.35.247.238",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=33.192.112%2F0001-40&nombre_proveedor_razon_social=LE+LOUP+ASSESSORIA+E+COMUNICACAO+LTDA&nombre_representante_legal=THAIS+DE+ANGELO+BARBOSA&email=financeiro%40leloupstudio.com.br",
+      "previousEventHash": null,
+      "documentHash": "51f58df88a14bbb18021a803e8ee4a14e48359f6b70f78c8ab2d3816d5ac830e",
+      "metadata": {
+        "language": "pt"
+      },
+      "eventHash": "ad7679b9d79216ba09d9d980571fd3a121e2fa13043ac8ac21ef2855ae40657e"
+    },
+    {
+      "eventId": "08e92c2c-1092-4cab-8e8a-f66cd481209d",
+      "uid": "33.192.112/0001-40",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-15T20:58:45.395Z",
+      "timestampLocal": "2026-12-15T20:58:45.395Z",
+      "timezone": "UTC+0",
+      "ipAddress": "191.35.247.238",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=33.192.112%2F0001-40&nombre_proveedor_razon_social=LE+LOUP+ASSESSORIA+E+COMUNICACAO+LTDA&nombre_representante_legal=THAIS+DE+ANGELO+BARBOSA&email=financeiro%40leloupstudio.com.br",
+      "previousEventHash": "ad7679b9d79216ba09d9d980571fd3a121e2fa13043ac8ac21ef2855ae40657e",
+      "documentHash": "51f58df88a14bbb18021a803e8ee4a14e48359f6b70f78c8ab2d3816d5ac830e",
+      "metadata": {
+        "proveedor": "LE LOUP ASSESSORIA E COMUNICACAO LTDA",
+        "representante": "THAIS DE ANGELO BARBOSA"
+      },
+      "eventHash": "faf09e33af2de699d52a5d6ecee48c4e83f110d02670a506f8943679288b5117"
+    }
+  ]
 }
