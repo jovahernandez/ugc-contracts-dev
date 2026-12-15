@@ -3,8 +3,18 @@
   "declarationId": "08b2dd0a-f1fa-4a00-af81-1129b35b9cbb",
   "token": "1a631e42-dbaa-488c-9e62-b4871c35e701",
   "createdAt": "2026-12-15T16:45:41.820Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "María de Lourdes Torio Sosa",
+    "nombre_representante_legal": "María de Lourdes Torio Sosa",
+    "email": "lulutorio@hotmail.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "María de Lourdes Torio Sosa",
+    "nombre_representante_legal": "María de Lourdes Torio Sosa",
+    "email": "lulutorio@hotmail.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "María de Lourdes Torio Sosa",
     "nombre_representante_legal": "María de Lourdes Torio Sosa",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "226cb900384b729a15198b5bf980ccb903c70f782c8b592470f4daeef51ec924",
+  "auditTrail": [
+    {
+      "eventId": "a6f1fa74-7aca-4f04-8283-31cce933a229",
+      "uid": "TOSL8910119Q3",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-15T16:46:04.787Z",
+      "timestampLocal": "2026-12-15T16:46:04.787Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.131.69.133",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TOSL8910119Q3&nombre_proveedor_razon_social=Mar%C3%ADa+de+Lourdes+Torio+Sosa&nombre_representante_legal=Mar%C3%ADa+de+Lourdes+Torio+Sosa&email=lulutorio%40hotmail.com",
+      "previousEventHash": null,
+      "documentHash": "226cb900384b729a15198b5bf980ccb903c70f782c8b592470f4daeef51ec924",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "9e7f58c2632da93bb35291851a41490b057de80ef43a2e3584ed30613280168a"
+    },
+    {
+      "eventId": "5901c174-1591-4ac2-a0c9-8461d0ca1642",
+      "uid": "TOSL8910119Q3",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-15T16:46:04.787Z",
+      "timestampLocal": "2026-12-15T16:46:04.787Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.131.69.133",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-MX,es;q=0.9,en;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=TOSL8910119Q3&nombre_proveedor_razon_social=Mar%C3%ADa+de+Lourdes+Torio+Sosa&nombre_representante_legal=Mar%C3%ADa+de+Lourdes+Torio+Sosa&email=lulutorio%40hotmail.com",
+      "previousEventHash": "9e7f58c2632da93bb35291851a41490b057de80ef43a2e3584ed30613280168a",
+      "documentHash": "226cb900384b729a15198b5bf980ccb903c70f782c8b592470f4daeef51ec924",
+      "metadata": {
+        "proveedor": "María de Lourdes Torio Sosa",
+        "representante": "María de Lourdes Torio Sosa"
+      },
+      "eventHash": "623f00b932ff613ea10c703f855d5784694cd9a2ed60e1e8f5df9927f9da060b"
+    }
+  ]
 }
