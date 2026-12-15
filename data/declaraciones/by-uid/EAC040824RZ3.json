@@ -3,7 +3,7 @@
   "declarationId": "8bbc970d-7235-4184-8ba1-b4ea16f90810",
   "token": "aa082d36-1e21-4473-b61f-67236450b654",
   "createdAt": "2026-12-09T22:10:19.368Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "EDITORIAL ACONTCER S.A. DE C.V.",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Francisco José De la Peña de León",
     "email": "redaccion_elheraldo@yahoo.com.mx"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "1be3bcfef3f96ab28cded5fc54489d4975dfe86de6cde5336b16471efb0fc28b",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-15T16:25:52.029Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/EAC040824RZ3",
+  "signatureMetadata": {
+    "ip": "187.190.170.198",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-15T16:25:55.410Z",
+    "signedAtLocal": "2026-12-15T10:25:55.410Z"
+  },
+  "documentHash": "0b1de74e65c1d02daa0019bedaed4b91eda5529bd284a457b7a0076b8310312c",
   "auditTrail": [
     {
       "eventId": "b4aa59ec-0408-4a6e-aea6-3fbbcd537fa4",
@@ -251,6 +259,116 @@
         "representante": "Francisco José De la Peña de León"
       },
       "eventHash": "8a02f22a9d20558c8260aba8a6ecd9e9533325b2ce6319df72240404f9502f72"
+    },
+    {
+      "eventId": "1a369c85-0ccd-4a27-89f1-7bc311e26820",
+      "uid": "EAC040824RZ3",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-10T16:36:34.921Z",
+      "timestampLocal": "2026-12-10T16:36:34.921Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.229.233.213",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=EAC040824RZ3&nombre_proveedor_razon_social=EDITORIAL+ACONTCER+S.A.+DE+C.V.+&nombre_representante_legal=Francisco+De+Jesus+De+La+Pe%C3%B1a+Davila&email=redaccion_elheraldo%40yahoo.com.mx",
+      "previousEventHash": "8a02f22a9d20558c8260aba8a6ecd9e9533325b2ce6319df72240404f9502f72",
+      "documentHash": "3f612fe48c37e2c0234a1a861c0d9b4a4f474aef2ba80fac7bc5a873b0d75de8",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "659f14e29a4a768b6df3684ead5dac5ec71478eb96b1c01364889b98207c7daf"
+    },
+    {
+      "eventId": "146f91e0-28d7-4aa5-a7ff-b1a1d8609376",
+      "uid": "EAC040824RZ3",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-10T16:36:34.921Z",
+      "timestampLocal": "2026-12-10T16:36:34.921Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.229.233.213",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=EAC040824RZ3&nombre_proveedor_razon_social=EDITORIAL+ACONTCER+S.A.+DE+C.V.+&nombre_representante_legal=Francisco+De+Jesus+De+La+Pe%C3%B1a+Davila&email=redaccion_elheraldo%40yahoo.com.mx",
+      "previousEventHash": "659f14e29a4a768b6df3684ead5dac5ec71478eb96b1c01364889b98207c7daf",
+      "documentHash": "3f612fe48c37e2c0234a1a861c0d9b4a4f474aef2ba80fac7bc5a873b0d75de8",
+      "metadata": {
+        "proveedor": "EDITORIAL ACONTCER S.A. DE C.V.",
+        "representante": "Francisco José De la Peña de León"
+      },
+      "eventHash": "64d256f1808a2386e3f0e504d3fe7a317e2a3b5147044e7a26a7102a5c2d6f05"
+    },
+    {
+      "eventId": "d0396c00-cd08-433f-8ff5-da258eb6dd05",
+      "uid": "EAC040824RZ3",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T16:36:41.371Z",
+      "timestampLocal": "2026-12-10T16:36:41.371Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.229.233.213",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "acceptLanguage": "en-US,en;q=0.9,es;q=0.8",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "64d256f1808a2386e3f0e504d3fe7a317e2a3b5147044e7a26a7102a5c2d6f05",
+      "documentHash": "3f612fe48c37e2c0234a1a861c0d9b4a4f474aef2ba80fac7bc5a873b0d75de8",
+      "eventHash": "b51ad749e57c2ec3f1737cca91425761104ff1215ea7e99d82dfa04f49f56b20"
+    },
+    {
+      "eventId": "0edef2b6-3794-43ad-a634-dfff5173dd6b",
+      "uid": "EAC040824RZ3",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-10T17:36:28.402Z",
+      "timestampLocal": "2026-12-10T17:36:28.402Z",
+      "timezone": "UTC+0",
+      "ipAddress": "23.23.253.54",
+      "userAgent": "Mozilla/5.0 (compatible)",
+      "acceptLanguage": "unknown",
+      "referer": "direct",
+      "previousEventHash": "b51ad749e57c2ec3f1737cca91425761104ff1215ea7e99d82dfa04f49f56b20",
+      "documentHash": "3f612fe48c37e2c0234a1a861c0d9b4a4f474aef2ba80fac7bc5a873b0d75de8",
+      "eventHash": "5e0963dfeba5ee1b207bdd306058b42be6350825e59d84c46c340c19a167ebe0"
+    },
+    {
+      "eventId": "e7343a44-f757-49b0-bed2-cf80c984c1fd",
+      "uid": "EAC040824RZ3",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T16:25:05.088Z",
+      "timestampLocal": "2026-12-15T16:25:05.088Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.190.170.198",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "5e0963dfeba5ee1b207bdd306058b42be6350825e59d84c46c340c19a167ebe0",
+      "documentHash": "3f612fe48c37e2c0234a1a861c0d9b4a4f474aef2ba80fac7bc5a873b0d75de8",
+      "eventHash": "31fdec5ee702d8ca335ab992d5bb6c0fc0cd254c8c3b48b3320afc09a7161fc1"
+    },
+    {
+      "eventId": "74383b2c-d98a-4b61-92e3-44166463079b",
+      "uid": "EAC040824RZ3",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-15T16:25:55.410Z",
+      "timestampLocal": "2026-12-15T10:25:55.410Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.190.170.198",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "es-MX,es-419;q=0.9,es;q=0.8",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "31fdec5ee702d8ca335ab992d5bb6c0fc0cd254c8c3b48b3320afc09a7161fc1",
+      "documentHash": "0b1de74e65c1d02daa0019bedaed4b91eda5529bd284a457b7a0076b8310312c",
+      "signatureHash": "1d5ca38920ededda7bc2c31c8bb48ec7eb058f052f9c20523c099c05ab1ea3f4",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T10:25:52.029Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "06c99e8d379261fac56ae1491557788756060023f6fb71fb7d5cc645a33f84f7"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 18,
+    "verifiedAt": "2026-12-15T16:25:55.747Z"
+  }
 }
