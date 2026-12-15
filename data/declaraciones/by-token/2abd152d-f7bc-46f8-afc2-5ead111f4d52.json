@@ -3,7 +3,7 @@
   "declarationId": "15a65a74-4e5b-4390-8f74-17d939b21282",
   "token": "2abd152d-f7bc-46f8-afc2-5ead111f4d52",
   "createdAt": "2026-12-15T19:59:37.705Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "QRT MODELOS S.C",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Diego Alfonso Rojas Fragoso",
     "email": "sharon@quetarojas.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "41ed49966a6f82f9a4ef78d47016c6ad3f0af3fe11c90f99fb1ff398df9ed19c",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-15T20:19:51.057Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/QMO1512098D1",
+  "signatureMetadata": {
+    "ip": "189.146.24.36",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-15T20:19:56.755Z",
+    "signedAtLocal": "2026-12-15T14:19:56.755Z"
+  },
+  "documentHash": "f4c82311e0ecfa4df8a7823b5cdf8f55a954eeefaf0aa3893a54bbd87a3835b7",
   "auditTrail": [
     {
       "eventId": "502c71f8-991b-413b-9985-fd203360ff3a",
@@ -140,6 +148,49 @@
         "representante": "Diego Alfonso Rojas Fragoso"
       },
       "eventHash": "c1867b2346cdbd50017bf76d625cad4660f74402dfb5f4635c32438c9fbea080"
+    },
+    {
+      "eventId": "5d84f8cf-4d62-44a3-bb66-3fbd85672e90",
+      "uid": "QMO1512098D1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T20:00:50.191Z",
+      "timestampLocal": "2026-12-15T20:00:50.191Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.146.197.43",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "c1867b2346cdbd50017bf76d625cad4660f74402dfb5f4635c32438c9fbea080",
+      "documentHash": "41ed49966a6f82f9a4ef78d47016c6ad3f0af3fe11c90f99fb1ff398df9ed19c",
+      "eventHash": "70bec3bbd2af8b49f3f7299459e76ea53b23f9a9dbd16f256a299fa6f3749c56"
+    },
+    {
+      "eventId": "e28ed1c3-6d2e-497a-8975-bd02c043dcc8",
+      "uid": "QMO1512098D1",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-15T20:19:56.755Z",
+      "timestampLocal": "2026-12-15T14:19:56.755Z",
+      "timezone": "UTC-6",
+      "ipAddress": "189.146.24.36",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/2abd152d-f7bc-46f8-afc2-5ead111f4d52",
+      "previousEventHash": "70bec3bbd2af8b49f3f7299459e76ea53b23f9a9dbd16f256a299fa6f3749c56",
+      "documentHash": "f4c82311e0ecfa4df8a7823b5cdf8f55a954eeefaf0aa3893a54bbd87a3835b7",
+      "signatureHash": "fba43360e62e9eaf3f42f5c35a694004ceb91cee5f9a128a8ed75396e6aa2c89",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T14:19:51.057Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "134c88a58dd5a5a37a5207736775e206b0919558781cdc2064d1fb1ee0bb3401"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 8,
+    "verifiedAt": "2026-12-15T20:19:57.256Z"
+  }
 }
