@@ -3,8 +3,18 @@
   "declarationId": "ac328615-8b5b-44f2-b17b-d08ab8d9e52e",
   "token": "0cd0a60b-b542-4f00-9533-aef4575b98a2",
   "createdAt": "2026-12-15T23:12:59.881Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "QRT MODELOS S.C",
+    "nombre_representante_legal": "Diego Alfonso Rojas Fragoso",
+    "email": "sharon@quetarojas.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "QRT MODELOS S.C",
+    "nombre_representante_legal": "Diego Alfonso Rojas Fragoso",
+    "email": "sharon@quetarojas.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "QRT MODELOS S.C",
     "nombre_representante_legal": "Diego Alfonso Rojas Fragoso",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "712386b5b28688d763cd60369eb7efb0384d36b61442a465c66c88a681577628",
+  "auditTrail": [
+    {
+      "eventId": "3fd18c56-c3b2-4f0b-bb6f-0d90722b59de",
+      "uid": "QMO1512098D1",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-15T23:13:07.395Z",
+      "timestampLocal": "2026-12-15T23:13:07.395Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.146.24.36",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=QMO1512098D1&nombre_proveedor_razon_social=QRT+MODELOS+S.C&nombre_representante_legal=Diego+Alfonso+Rojas+Fragoso&email=sharon%40quetarojas.com",
+      "previousEventHash": null,
+      "documentHash": "712386b5b28688d763cd60369eb7efb0384d36b61442a465c66c88a681577628",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "cd15fa4486b60ff2bf79746f0bd1429328b874b833562174184549befb71bcf5"
+    },
+    {
+      "eventId": "018a364b-0f35-42ee-8d6a-389b843b02a7",
+      "uid": "QMO1512098D1",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-15T23:13:07.395Z",
+      "timestampLocal": "2026-12-15T23:13:07.395Z",
+      "timezone": "UTC+0",
+      "ipAddress": "189.146.24.36",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=QMO1512098D1&nombre_proveedor_razon_social=QRT+MODELOS+S.C&nombre_representante_legal=Diego+Alfonso+Rojas+Fragoso&email=sharon%40quetarojas.com",
+      "previousEventHash": "cd15fa4486b60ff2bf79746f0bd1429328b874b833562174184549befb71bcf5",
+      "documentHash": "712386b5b28688d763cd60369eb7efb0384d36b61442a465c66c88a681577628",
+      "metadata": {
+        "proveedor": "QRT MODELOS S.C",
+        "representante": "Diego Alfonso Rojas Fragoso"
+      },
+      "eventHash": "1983642a68e7cd84e7ee4bdd2633ce01135b71d0039123821e3205c7e466cbfa"
+    }
+  ]
 }
