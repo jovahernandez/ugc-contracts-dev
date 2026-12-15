@@ -3,7 +3,7 @@
   "declarationId": "d7febad0-3b6f-45b8-9733-86bbd8184358",
   "token": "2798b378-6966-45e0-b4c3-ef521997288a",
   "createdAt": "2026-12-15T22:21:40.304Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "JORGE EDUARDO BARON BERNAL",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "JORGE EDUARDO BARON BERNAL",
     "email": "administracion@jorgebarontelevision.com.co"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "d27e15406ce082aed1eb788b76dc33dce2112ca34c47b77f8187cb4e79342e7a",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-15T22:31:09.379Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/1000954077-1",
+  "signatureMetadata": {
+    "ip": "190.144.34.58",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-15T22:31:12.845Z",
+    "signedAtLocal": "2026-12-15T17:31:12.845Z"
+  },
+  "documentHash": "e7fe302c0a54a0d9ceca336f9c67447e722aba0cae1f094b895f6de52158d2b6",
   "auditTrail": [
     {
       "eventId": "f6806b6e-90f4-44ae-b48d-5b74839208a2",
@@ -66,6 +74,64 @@
         "representante": "JORGE EDUARDO BARON BERNAL"
       },
       "eventHash": "6d035e2b8a7e461c6a2337bfc425dbbb89671f61288ac432e463f112c05c060b"
+    },
+    {
+      "eventId": "d6c0ec75-6569-46e9-b5ee-79516f7534af",
+      "uid": "1000954077-1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T22:21:54.022Z",
+      "timestampLocal": "2026-12-15T22:21:54.022Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.144.34.58",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=1000954077-1&nombre_proveedor_razon_social=JORGE+EDUARDO+BARON+BERNAL&nombre_representante_legal=JORGE+EDUARDO+BARON+BERNAL&email=administracion%40jorgebarontelevision.com.co",
+      "previousEventHash": "6d035e2b8a7e461c6a2337bfc425dbbb89671f61288ac432e463f112c05c060b",
+      "documentHash": "d27e15406ce082aed1eb788b76dc33dce2112ca34c47b77f8187cb4e79342e7a",
+      "eventHash": "060c49ccfac9d0024ca8449667cb7aa371d1cf469a28b48b2ac503b3c7523136"
+    },
+    {
+      "eventId": "8cc3d56f-ecf3-452e-ad8c-c7c33c0b12f4",
+      "uid": "1000954077-1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T22:22:08.593Z",
+      "timestampLocal": "2026-12-15T22:22:08.593Z",
+      "timezone": "UTC+0",
+      "ipAddress": "190.144.34.58",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "060c49ccfac9d0024ca8449667cb7aa371d1cf469a28b48b2ac503b3c7523136",
+      "documentHash": "d27e15406ce082aed1eb788b76dc33dce2112ca34c47b77f8187cb4e79342e7a",
+      "eventHash": "c05e55fc36cec9752cdef11942dda73951ab48be499270be10568ee718cd5e6f"
+    },
+    {
+      "eventId": "fd1fc391-12ce-4c7d-b0a4-0a9df59272d3",
+      "uid": "1000954077-1",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-15T22:31:12.845Z",
+      "timestampLocal": "2026-12-15T17:31:12.845Z",
+      "timezone": "UTC-5",
+      "ipAddress": "190.144.34.58",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-ES,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/2798b378-6966-45e0-b4c3-ef521997288a",
+      "previousEventHash": "c05e55fc36cec9752cdef11942dda73951ab48be499270be10568ee718cd5e6f",
+      "documentHash": "e7fe302c0a54a0d9ceca336f9c67447e722aba0cae1f094b895f6de52158d2b6",
+      "signatureHash": "18194944381cfd5eb4b2c630bdd333e1217b8e37fc9a157b5548bd69706c432a",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T17:31:09.379Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "b64406e3b77909a57475b58b4fc8224e653f2548d0c3caa00979f0c61609e669"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 5,
+    "verifiedAt": "2026-12-15T22:31:13.210Z"
+  }
 }
