@@ -3,8 +3,18 @@
   "declarationId": "746d9718-536d-4750-a204-db41e21c7ac9",
   "token": "88cda726-99ac-4118-aac0-f2544ac24eee",
   "createdAt": "2026-12-15T21:03:01.141Z",
-  "status": "pending_language",
-  "proveedor": null,
+  "status": "pending_signature",
+  "language": "es",
+  "proveedor": {
+    "nombre_proveedor_razon_social": "GOLDN MEDIA DIVISION SA DE CV",
+    "nombre_representante_legal": "Alejandro Lopez Claros",
+    "email": "alejo@goldnmedialatam.com"
+  },
+  "proveedorData": {
+    "nombre_proveedor_razon_social": "GOLDN MEDIA DIVISION SA DE CV",
+    "nombre_representante_legal": "Alejandro Lopez Claros",
+    "email": "alejo@goldnmedialatam.com"
+  },
   "expectedProveedor": {
     "nombre_proveedor_razon_social": "GOLDN MEDIA DIVISION SA DE CV",
     "nombre_representante_legal": "Alejandro Lopez Claros",
@@ -18,5 +28,44 @@
   "signedAt": null,
   "signedPdfUrl": null,
   "signatureMetadata": null,
-  "documentHash": null
+  "documentHash": "b499886685fc7b1e74c088888f3e5e2a650963b302dbe70db28903cfa8ece5a7",
+  "auditTrail": [
+    {
+      "eventId": "9543f09a-e8c1-4555-b816-d5abfc7ae83c",
+      "uid": "GMD220719J45",
+      "eventType": "language_selected",
+      "timestampUtc": "2026-12-15T21:03:10.520Z",
+      "timestampLocal": "2026-12-15T21:03:10.520Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.202.158.17",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GMD220719J45&nombre_proveedor_razon_social=GOLDN+MEDIA+DIVISION+SA+DE+CV&nombre_representante_legal=Alejandro+Lopez+Claros&email=alejo%40goldnmedialatam.com",
+      "previousEventHash": null,
+      "documentHash": "b499886685fc7b1e74c088888f3e5e2a650963b302dbe70db28903cfa8ece5a7",
+      "metadata": {
+        "language": "es"
+      },
+      "eventHash": "f79415b67cced8c1491055400cca0fb630592bbfbe64d7eae150aafb199a73e9"
+    },
+    {
+      "eventId": "085666d1-8ad3-42d3-b6c1-0d6736d5f80c",
+      "uid": "GMD220719J45",
+      "eventType": "document_created",
+      "timestampUtc": "2026-12-15T21:03:10.520Z",
+      "timestampLocal": "2026-12-15T21:03:10.520Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.202.158.17",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=GMD220719J45&nombre_proveedor_razon_social=GOLDN+MEDIA+DIVISION+SA+DE+CV&nombre_representante_legal=Alejandro+Lopez+Claros&email=alejo%40goldnmedialatam.com",
+      "previousEventHash": "f79415b67cced8c1491055400cca0fb630592bbfbe64d7eae150aafb199a73e9",
+      "documentHash": "b499886685fc7b1e74c088888f3e5e2a650963b302dbe70db28903cfa8ece5a7",
+      "metadata": {
+        "proveedor": "GOLDN MEDIA DIVISION SA DE CV",
+        "representante": "Alejandro Lopez Claros"
+      },
+      "eventHash": "f979a911daeb5ebc0ee4b6c32dfad3e0948d2af0f9c935f4395e5d810a38b366"
+    }
+  ]
 }
