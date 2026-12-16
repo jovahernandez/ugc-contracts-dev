@@ -3,7 +3,7 @@
   "declarationId": "4f4b841d-3fd3-4ea5-8615-e1ff293711db",
   "token": "2303ad51-9b53-44fe-8fcd-b70b2a8d52ca",
   "createdAt": "2026-12-15T16:12:13.223Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "SPORT CITY SA DE CV",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "MARIA GABRIELA VALDES ZAMBRANO",
     "email": "jose.ramos@marti.com.mx"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "15ad502973c4b0fe8ab08fce9000bf56689ca5ae7a606f24733a3e00601eef97",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-16T19:51:27.856Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/SCI011114UY7",
+  "signatureMetadata": {
+    "ip": "187.191.44.90",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-16T19:51:31.184Z",
+    "signedAtLocal": "2026-12-16T13:51:31.184Z"
+  },
+  "documentHash": "d783c998a62d3d21a004a3a3068a6f3bf1a9274dc747f588677e903796d7ecc2",
   "auditTrail": [
     {
       "eventId": "8c4c5acf-8b11-4513-85e8-6a616158ad92",
@@ -66,6 +74,109 @@
         "representante": "MARIA GABRIELA VALDES ZAMBRANO"
       },
       "eventHash": "9e039986993b8735050f462748eb358d3099b6f2ff3ececd545baf70931eccb9"
+    },
+    {
+      "eventId": "fea4a2e3-a5de-4216-9617-114faef29097",
+      "uid": "SCI011114UY7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T16:12:28.702Z",
+      "timestampLocal": "2026-12-15T16:12:28.702Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.44.90",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=SCI011114UY7&nombre_proveedor_razon_social=SPORT+CITY+SA+DE+CV&nombre_representante_legal=MARIA+GABRIELA+VALDES+ZAMBRANO&email=jose.ramos%40marti.com.mx",
+      "previousEventHash": "9e039986993b8735050f462748eb358d3099b6f2ff3ececd545baf70931eccb9",
+      "documentHash": "15ad502973c4b0fe8ab08fce9000bf56689ca5ae7a606f24733a3e00601eef97",
+      "eventHash": "76ca70e2c577f629df19d2a0c33f33eb8fdcbd434f9855ef1494b504d9b755a6"
+    },
+    {
+      "eventId": "cd10ff02-02cb-4df2-89ac-0790d1bcc666",
+      "uid": "SCI011114UY7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T17:12:40.307Z",
+      "timestampLocal": "2026-12-15T17:12:40.307Z",
+      "timezone": "UTC+0",
+      "ipAddress": "3.224.234.70",
+      "userAgent": "Mozilla/5.0 (compatible)",
+      "acceptLanguage": "unknown",
+      "referer": "direct",
+      "previousEventHash": "76ca70e2c577f629df19d2a0c33f33eb8fdcbd434f9855ef1494b504d9b755a6",
+      "documentHash": "15ad502973c4b0fe8ab08fce9000bf56689ca5ae7a606f24733a3e00601eef97",
+      "eventHash": "ef5b5fb76c89600299f02cb5fa8ea8cbec0ec83bc6561ead8976725068a3c9e6"
+    },
+    {
+      "eventId": "44ddd5ff-a7d2-4644-984c-06e83ca880a4",
+      "uid": "SCI011114UY7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T18:40:55.572Z",
+      "timestampLocal": "2026-12-15T18:40:55.572Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.44.90",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "ef5b5fb76c89600299f02cb5fa8ea8cbec0ec83bc6561ead8976725068a3c9e6",
+      "documentHash": "15ad502973c4b0fe8ab08fce9000bf56689ca5ae7a606f24733a3e00601eef97",
+      "eventHash": "18f1834b19ac304411e735ff7b31d9313370c5a071024a36b1548f37371ea5e7"
+    },
+    {
+      "eventId": "b144853d-e91f-4f05-9b5e-dbe05a439092",
+      "uid": "SCI011114UY7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-15T18:41:54.951Z",
+      "timestampLocal": "2026-12-15T18:41:54.951Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.44.90",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "18f1834b19ac304411e735ff7b31d9313370c5a071024a36b1548f37371ea5e7",
+      "documentHash": "15ad502973c4b0fe8ab08fce9000bf56689ca5ae7a606f24733a3e00601eef97",
+      "eventHash": "692121df1d1ff8595284d9348d8eb8c8f68124c4712b98ac142fb3d56bf4ba29"
+    },
+    {
+      "eventId": "9fb20f79-ca0d-44cf-8bb7-3672ad1c7477",
+      "uid": "SCI011114UY7",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-16T19:44:12.978Z",
+      "timestampLocal": "2026-12-16T19:44:12.978Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.191.44.90",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "692121df1d1ff8595284d9348d8eb8c8f68124c4712b98ac142fb3d56bf4ba29",
+      "documentHash": "15ad502973c4b0fe8ab08fce9000bf56689ca5ae7a606f24733a3e00601eef97",
+      "eventHash": "02f04a1f7f5986c3a260080b1ca9585d90523e2bb6ec60b589cb7ad5289aaba6"
+    },
+    {
+      "eventId": "276631a4-4b11-4843-836c-cc7451bbee6e",
+      "uid": "SCI011114UY7",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-16T19:51:31.184Z",
+      "timestampLocal": "2026-12-16T13:51:31.184Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.191.44.90",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/2303ad51-9b53-44fe-8fcd-b70b2a8d52ca",
+      "previousEventHash": "02f04a1f7f5986c3a260080b1ca9585d90523e2bb6ec60b589cb7ad5289aaba6",
+      "documentHash": "d783c998a62d3d21a004a3a3068a6f3bf1a9274dc747f588677e903796d7ecc2",
+      "signatureHash": "937ed32a5ba0b92ef1a5a41ac9ab29fe31437a46ea49f249b1d620bcbad0b36d",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-16T13:51:27.856Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "07ac9dab3bc58c2a5cfb79b5d9c533994b39d9a1cefda020c9877df6c5c7cd51"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 8,
+    "verifiedAt": "2026-12-16T19:51:31.454Z"
+  }
 }
