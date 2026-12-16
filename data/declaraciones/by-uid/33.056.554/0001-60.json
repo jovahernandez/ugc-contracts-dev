@@ -3,7 +3,7 @@
   "declarationId": "372bec1f-6e4a-4734-9513-9c15bd8ce00d",
   "token": "cce225e8-e077-4aed-bbdf-ba27cf951dc5",
   "createdAt": "2026-12-16T01:45:29.713Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "pt",
   "proveedor": {
     "nombre_proveedor_razon_social": "L. DE SOUSA REISINGER LTDA",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "LUARA DE SOUSA REISINGER",
     "email": "financeiro@leloupstudio.com.br"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "dce46b1f94abb0999d03c6fc5bf100993b8374e2a7afcc92be6e104524c05226",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-16T01:46:05.574Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/33.056.554%2F0001-60",
+  "signatureMetadata": {
+    "ip": "177.60.40.188",
+    "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+    "signedAtUtc": "2026-12-16T01:46:11.231Z",
+    "signedAtLocal": "2026-12-15T22:46:11.231Z"
+  },
+  "documentHash": "5742520f75de1bb70d7247b85305487b6f9b49f5cb065b1f880fec07963a3460",
   "auditTrail": [
     {
       "eventId": "08cd590c-3230-4086-894a-e3bd4a31fef8",
@@ -118,6 +126,49 @@
         "representante": "LUARA DE SOUSA REISINGER"
       },
       "eventHash": "8a766b13fa0e5b4e6ff782d468887983c2d911fd3cf6fae3b2ea95b4ba159734"
+    },
+    {
+      "eventId": "80d29a30-5242-49fc-be8e-c37453caca36",
+      "uid": "33.056.554/0001-60",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-16T01:45:43.815Z",
+      "timestampLocal": "2026-12-16T01:45:43.815Z",
+      "timezone": "UTC+0",
+      "ipAddress": "177.60.40.188",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "8a766b13fa0e5b4e6ff782d468887983c2d911fd3cf6fae3b2ea95b4ba159734",
+      "documentHash": "dce46b1f94abb0999d03c6fc5bf100993b8374e2a7afcc92be6e104524c05226",
+      "eventHash": "48826d54d10f0ece1d451622ded70f7e38de23c8ccfd9dc7d4d2180a9e0f68b5"
+    },
+    {
+      "eventId": "0484e3ea-1f03-4bf0-88f5-a77904713fb7",
+      "uid": "33.056.554/0001-60",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-16T01:46:11.231Z",
+      "timestampLocal": "2026-12-15T22:46:11.231Z",
+      "timezone": "UTC-3",
+      "ipAddress": "177.60.40.188",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+      "acceptLanguage": "pt-BR,pt;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "48826d54d10f0ece1d451622ded70f7e38de23c8ccfd9dc7d4d2180a9e0f68b5",
+      "documentHash": "5742520f75de1bb70d7247b85305487b6f9b49f5cb065b1f880fec07963a3460",
+      "signatureHash": "2cde14ff4d2b427d8be1738dd797750eda4afb60615e464d5393f66b7f96bbaf",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T22:46:05.574Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "a702c849e2dc05dde0cc15817e5841ea1197159b6cbcd041a8143b65459eaf42"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 7,
+    "verifiedAt": "2026-12-16T01:46:11.615Z"
+  }
 }
