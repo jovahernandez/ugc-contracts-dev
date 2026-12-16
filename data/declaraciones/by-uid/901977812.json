@@ -3,7 +3,7 @@
   "declarationId": "c7598700-3738-4afd-a0b0-871d766da0fb",
   "token": "e2e474b9-8146-4e62-9179-ea00b9eeb51e",
   "createdAt": "2026-12-16T12:01:16.444Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Estamos ready sas",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Laura rodriguez",
     "email": "hola.ready000@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "4b3dce4c40b54938faea47ef9f21113aa4202858f57fe04b41d75ddcb684ecff",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-16T12:03:23.734Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/901977812",
+  "signatureMetadata": {
+    "ip": "181.63.38.209",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "signedAtUtc": "2026-12-16T12:03:27.069Z",
+    "signedAtLocal": "2026-12-16T07:03:27.069Z"
+  },
+  "documentHash": "e5bcf2650443e7ca4b674632bea485a5f3b2f7546f2e140e658d9e3295caca89",
   "auditTrail": [
     {
       "eventId": "6e9933bd-4121-4f9b-a76c-8f6f1908bc6b",
@@ -177,6 +185,64 @@
         "representante": "Laura rodriguez"
       },
       "eventHash": "5b6bb592bf6d1818df1ae6abb9179a2c0f471ef8bec43889edc5356b9ea07aa9"
+    },
+    {
+      "eventId": "51208518-c3d8-440a-9854-4e12724bdf46",
+      "uid": "901977812",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-16T12:01:35.515Z",
+      "timestampLocal": "2026-12-16T12:01:35.515Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "5b6bb592bf6d1818df1ae6abb9179a2c0f471ef8bec43889edc5356b9ea07aa9",
+      "documentHash": "4b3dce4c40b54938faea47ef9f21113aa4202858f57fe04b41d75ddcb684ecff",
+      "eventHash": "38b147dcadab2896074c3a2995d3b7e4a52b8c28d109bfd075a1dd57df40d8a3"
+    },
+    {
+      "eventId": "d07d66c8-f9fb-492b-8e0d-a11da662a232",
+      "uid": "901977812",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-16T12:02:02.706Z",
+      "timestampLocal": "2026-12-16T12:02:02.706Z",
+      "timezone": "UTC+0",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://anothergroup-proveedores.portalhib2b.com/",
+      "previousEventHash": "38b147dcadab2896074c3a2995d3b7e4a52b8c28d109bfd075a1dd57df40d8a3",
+      "documentHash": "4b3dce4c40b54938faea47ef9f21113aa4202858f57fe04b41d75ddcb684ecff",
+      "eventHash": "891b17350bdf6afec1df3c6c20a0a1ce2fda96d34de9893a3ce2eb43115181d1"
+    },
+    {
+      "eventId": "b9bbd0aa-0988-40bc-b301-574cda154534",
+      "uid": "901977812",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-16T12:03:27.069Z",
+      "timestampLocal": "2026-12-16T07:03:27.069Z",
+      "timezone": "UTC-5",
+      "ipAddress": "181.63.38.209",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/",
+      "previousEventHash": "891b17350bdf6afec1df3c6c20a0a1ce2fda96d34de9893a3ce2eb43115181d1",
+      "documentHash": "e5bcf2650443e7ca4b674632bea485a5f3b2f7546f2e140e658d9e3295caca89",
+      "signatureHash": "83946a447a50ab72c3da28d72f9a8fe54a45a568a1faa3125cf97025c0bf1522",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-16T07:03:23.734Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "4d71ba764a04ed2eaca00d08ce4b9637153fe71e8eeda7b5694b50c8e3d570b3"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 11,
+    "verifiedAt": "2026-12-16T12:03:27.309Z"
+  }
 }
