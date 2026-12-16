@@ -3,7 +3,7 @@
   "declarationId": "e9fe8be5-664d-4724-b2c1-d6b9dfc4a3ee",
   "token": "b424123f-9f06-40ab-8195-70c6b5885ed5",
   "createdAt": "2026-12-16T02:54:21.785Z",
-  "status": "pending_signature",
+  "status": "signed",
   "language": "es",
   "proveedor": {
     "nombre_proveedor_razon_social": "Valeria Álvarez ruiz",
@@ -25,10 +25,18 @@
     "nombre_representante_legal": "Valeria Álvarez Ruiz",
     "email": "varviajando@gmail.com"
   },
-  "signedAt": null,
-  "signedPdfUrl": null,
-  "signatureMetadata": null,
-  "documentHash": "623a959d69b0396a86222823a0a967ddfbe01d7b4af61c283b3aab72fe2d123b",
+  "personaAutorizada": null,
+  "tieneConflicto": false,
+  "conflicto": null,
+  "signedAt": "2026-12-16T02:55:09.217Z",
+  "signedPdfUrl": " https://coi-acuerdo.up.railway.app/declaracion/download/AARV9905223W1",
+  "signatureMetadata": {
+    "ip": "187.189.33.181",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "signedAtUtc": "2026-12-16T02:55:12.550Z",
+    "signedAtLocal": "2026-12-15T20:55:12.550Z"
+  },
+  "documentHash": "019e73cd7abf5ad9c93e62066757024bafa29773e62254a72638ccf2daef8ce5",
   "auditTrail": [
     {
       "eventId": "12ddc86c-e35b-474c-98fa-d1c12a0d83f7",
@@ -103,6 +111,49 @@
         "representante": "Valeria Álvarez Ruiz"
       },
       "eventHash": "562473578cba866bb58b6f2468bfae05f8b27aa963d49e7b76f77a054ab2e65d"
+    },
+    {
+      "eventId": "49056bea-7c97-40c5-81ac-916e3a23ebc0",
+      "uid": "AARV9905223W1",
+      "eventType": "document_viewed",
+      "timestampUtc": "2026-12-16T02:54:35.366Z",
+      "timestampLocal": "2026-12-16T02:54:35.366Z",
+      "timezone": "UTC+0",
+      "ipAddress": "187.189.33.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion?uid=AARV9905223W1&nombre_proveedor_razon_social=Valeria+%C3%81lvarez+ruiz&nombre_representante_legal=Valeria+%C3%81lvarez+Ruiz+&email=varviajando%40gmail.com",
+      "previousEventHash": "562473578cba866bb58b6f2468bfae05f8b27aa963d49e7b76f77a054ab2e65d",
+      "documentHash": "623a959d69b0396a86222823a0a967ddfbe01d7b4af61c283b3aab72fe2d123b",
+      "eventHash": "a6b49376417a1e1fdbb41381a12fe371f4818197895a78ee1093ecf5137ce371"
+    },
+    {
+      "eventId": "dabc9a3d-9f9f-4153-986c-e879dc90be62",
+      "uid": "AARV9905223W1",
+      "eventType": "signature_completed",
+      "timestampUtc": "2026-12-16T02:55:12.550Z",
+      "timestampLocal": "2026-12-15T20:55:12.550Z",
+      "timezone": "UTC-6",
+      "ipAddress": "187.189.33.181",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "acceptLanguage": "es-419,es;q=0.9",
+      "referer": "https://coi-acuerdo.up.railway.app/declaracion/firmar/b424123f-9f06-40ab-8195-70c6b5885ed5",
+      "previousEventHash": "a6b49376417a1e1fdbb41381a12fe371f4818197895a78ee1093ecf5137ce371",
+      "documentHash": "019e73cd7abf5ad9c93e62066757024bafa29773e62254a72638ccf2daef8ce5",
+      "signatureHash": "a45ebf9a51e5fac9750ef86e01cf7c5075c750755ece8fdfcdb62f643c07e252",
+      "metadata": {
+        "personaAutorizada": null,
+        "conversionMethod": "cloudconvert",
+        "signedAtLocal": "2026-12-15T20:55:09.217Z",
+        "tieneConflicto": false,
+        "conflicto": null
+      },
+      "eventHash": "00851d1b2a7e9492b50fabc3b58e2ae8653ca797870f052f88b171c160017c66"
     }
-  ]
+  ],
+  "auditTrailVerification": {
+    "chainValid": true,
+    "eventCount": 6,
+    "verifiedAt": "2026-12-16T02:55:12.801Z"
+  }
 }
